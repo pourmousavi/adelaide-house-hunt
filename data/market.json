@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-29T16:50:39.192Z",
+  "generatedAt": "2026-11-30T02:25:59.128Z",
   "model": "gemini-flash-latest",
-  "headline": "Elevated borrowing costs confront tight supply across Adelaide's blue-ribbon eastern suburbs",
-  "outlook": "Buyer demand across premier eastern enclaves such as Linden Park, Glenunga, and Beaumont remains underpinned by extremely fast turnover—reflected in a low median of 7 days on market across current listings—even as the cash rate sits at an elevated 4.85% and mortgage rates average 6.2%. Suburb median prices through 2026 show persistent strength in areas like Toorak Gardens ($2,920,000) and Glenunga ($2,271,111), while pockets such as Tusmore ($2,050,000) and St Georges ($2,060,000) demonstrate more varied price performance on thin transaction volumes. With annual inflation sitting at 3.9% and broader macroeconomic reporting highlighting sluggish growth, the future path of local property values is subject to considerable uncertainty, particularly given the broad spread in cash rate projections ranging from 3.41% to 5.83% over the coming year.",
-  "timing": "For a family seeking a long-term home in these tightly held catchments, purchasing should be dictated by borrowing capacity and finding an appropriate property rather than attempting to pick market inflections. Given that properties are selling rapidly with only 3 recorded price reductions out of 127 active listings, waiting carries the risk of continued lack of suitable stock, whereas committing at current 6.2% mortgage rates creates cash-flow stress if rates fail to ease. Buyers should consider moving when an appropriate home emerges, provided the family mortgage can comfortably endure potential upside interest rate scenarios shown in forecast bands up to 5.83%.",
+  "headline": "Adelaide Eastern Suburbs Hold Tight Amid 4.85% Cash Rate and Broader Macro Headwinds",
+  "outlook": "Purchasing conditions in Adelaide's premium eastern ring—including Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont—present a stark contrast between tight on-the-ground liquidity and macro headwinds. Suburb trends show sustained price resilience across several pockets in 2026, with medians reaching $1.95m in Linden Park, $2.27m in Glenunga, and $2.92m in Toorak Gardens, accompanied by an aggressive 7-day median time on market and minimal price discounting (just 3 discounted listings out of 127 active). However, this localized momentum exists alongside substantial broader stress: the RBA cash rate sits at 4.85%, mortgage rates are averaging 6.2%, and unemployment has edged up to 4.9% amid flat consumer spending and stagflation warnings. Because recent premium turnover has occurred on relatively small sample sizes (such as Tusmore's pullback to $2.05m across just 8 recorded sales), localized metrics carry inherent statistical volatility, making future price trajectory highly uncertain.",
+  "timing": "For a family seeking a long-term home, attempting to precisely time this market is fraught with uncertainty given RBA forecast bands ranging widely between 3.41% and 5.83% over the next year. With properties moving rapidly in just 7 days, buyers who require specific school zones or layouts must be prepared to act decisively when suitable stock arises, but strictly within prudent financial guardrails. Rather than stretching borrowing capacities under the assumption that rates will swiftly drop toward the 4.6%–4.8% baseline projections, families should stress-test their mortgage serviceability against the upper cash rate band (near 5.8%) and prioritize property suitability and holding power over speculative price movements.",
   "risks": [
-    "Extended restrictive monetary policy, with the cash rate potentially reaching up to 5.83% under upper forecast bands, curbing purchasing power.",
-    "Thin transaction volumes in tightly traded suburbs like Tusmore and Toorak Gardens magnifying volatility and valuation risks.",
-    "Persistent consumer price inflation (currently 3.9%) and rising living costs squeezing disposable family incomes.",
-    "Macroeconomic slowdown and rising unemployment (currently 4.9%) weakening broader buyer demand."
+    "Prolonged restrictive monetary policy, with the RBA cash rate potentially reaching an upper forecast bound of 5.83% if CPI remains elevated above 3.9%.",
+    "Broader macroeconomic weakness and rising unemployment (currently 4.9%) eventually spilling over into high-value owner-occupier segments.",
+    "Measurement risk caused by low transaction volumes across micro-markets like Tusmore and Beaumont distorting median price indicators.",
+    "Worsening borrowing capacity constraints if family spending pressures and sticky inflation restrict credit limits."
   ],
   "watch": [
-    "RBA cash rate decisions and revisions to inflation forecasts over 2027.",
-    "Shifts in median days on market (presently 7 days) indicating any cooling in buyer urgency.",
-    "Changes in eastern suburb listing volumes and frequency of price reductions from current low levels.",
-    "Movements in standard variable mortgage rates beyond the current 6.2% benchmark."
+    "RBA cash rate determinations and shifts in the quarterly inflation trajectory toward the 3.36% forecast.",
+    "Any upward drift in Adelaide eastern listing duration beyond the current 7-day median.",
+    "Changes in vendor discounting behavior and the proportion of listings with price cuts (currently 3 of 127).",
+    "South Australian unemployment figures and household spending data for signs of broader credit contraction."
   ],
   "disclaimer": "Not financial advice."
 }

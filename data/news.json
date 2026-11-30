@@ -1,11 +1,42 @@
 {
-  "generatedAt": "2026-11-29T16:50:39.192Z",
+  "generatedAt": "2026-11-30T02:25:59.128Z",
   "items": [
+    {
+      "title": "Household spending flat in October amid soaring cost crisis",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVENYSWM2ODVIMk4wUnZoQ0dCOHNrbEljM0xGanRPTWFSczdNMGUzQWR5MjA0WFFwQ0x2TFV2aTFQOE9sTU1sdmF4QXVhSjhtR2VmUDFUUWR5VjNORG5KQVgxV2YybDhYVEpCMHFlemk3UXRTSjFEYnNkZFA3dUF4THh4OUdpc1V4WEtpYlFsY1YwLVFRTzI2YUZ5SlkyTkVtRGVLZ0NwZExGQTVnYTl1MVR5MUhvbGgxRGVEUGpHS3V1aU9ZaVZ5RDh2RGZ5cFdJVzBWNmtZX0V2dw?oc=5",
+      "source": "The West Australian",
+      "date": "2026-11-30T00:55:00.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.75
+    },
+    {
+      "title": "Australia Household Spending Hit by RBA, Ekes Out Rise on Rugby",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaF9iUFRYR19WYWQ2Um5PVlRFUVdVT2dqOGRpVXRoWFZDZTFFcFZfYUI2N1lQVzF2YXl5VXRTWThGQ3NjVDRXV01JcmxuemIyYWJ2dloxa2t3aElEQ0JJdlZ2bEZRbUhJdEtsY1pKVnEwZGt1OGF0Mi1uRXJzRGlDNmhrMy16cUFoY2pqUFhsUGszbHRIUlNHZ0Rhd0lRMDdXYWRVYXA3Rm1lcHBwQ2FfSFpLWQ?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-11-30T00:50:00.000Z",
+      "category": "rba",
+      "topics": [
+        "rates"
+      ],
+      "importance": 2.25
+    },
+    {
+      "title": "Fighting inflation is everyone's job. If Australians reacted to hefty price increases, we’d all be better off",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUS1xZ18zaFREdF9YdVM2YmFOUVdsbWIxSHBoQ2N1UzVKX3FjOF9uaElFYWV5bDJwUnoydFFLZ1VISXAxaGE5MkRHa0FPeEtuSGFCakxoTEZmQWJiZ3Z3MzlIbjNFOXFxeS1yRU5pMUFJc0hfVXlpU2FJMUtNZHJVSFRIYklScHh1TDZpc1pPZzVMWE1MeTdCT19taw?oc=5",
+      "source": "Crikey",
+      "date": "2026-11-30T00:25:43.000Z",
+      "category": "economy",
+      "topics": [
+        "inflation"
+      ],
+      "importance": 2.25
+    },
     {
       "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTlJacWUyTkFRbkh5d2djVGRPMEd1VHRfT2pNM3FvclVKZGhVbWxXY0ZlNGExOUdQaEVWV1U4UzNWM2o2UUdkWEFrSXR4aE5tRFVTYWlQT29Lcnp1blFFT3Q3ekhMdkhleTlhZjJ6M3dBV05NemxCUDFpSkZEZlc2R2h0M2NVc2psY29uQjVmM0t1WGJyMXR0bDF3UTh2a05LUkVHNGdJLVBYZE1jbi1STHQ5a2w1cF9KV2FncA?oc=5",
       "source": "FXEmpire",
-      "date": "2026-11-29T13:14:59.000Z",
+      "date": "2026-11-30T00:18:51.000Z",
       "category": "rba",
       "topics": [
         "rates",
@@ -14,20 +45,80 @@
       "importance": 2.25
     },
     {
-      "title": "Labor’s Victorian rout puts Chalmers’ budget narrative under fire",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM25ycWh5amlVV2ZMbXVJUlA2X09rRmZ3a245RXB6Z2xlV05YamRHRXBYQVB0NVZoakZGcHd3dUFUNTRnWHJnU2ZFdklGa3o4THAtLTUtUHQ4RmN2SmhHakVwdjY3cm9mNDZvSVpNT1dLT283SmJCUWNmM2pHSmFyRXBBblAta0VnaG5LUkVKZGVxZnFqNFRfeWtwdjBoaWVIc1BfaWhkODZIQ196cjJXcjRBbU5kNWhDOVAxeQ?oc=5",
-      "source": "AFR",
-      "date": "2026-11-29T06:06:00.000Z",
+      "title": "OPEC+ delays production decision as soaring shipping costs threaten global inflation",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnlYeXRmSjFvQWNKM0ZkTHFmaDFUX3d5OWpIVklJZFMzVlF2c3hFSUd1NEZYQXdrbjlJSC05M1ZydF93UkxwcThFNy1sUFNhcWV5aG9Jd3hhRTBKTjdqRks4cHowOXlESldBWi1rbWFOcVE1ZGdlYTVKd2VWZWtvN1BHNGFpLVRIZnU1cFhRSHFzSWN0aDNlNlJkaHVBdWdLbXZRaXhOOTRNRmpIQ0V5aVVCSW56THZGWWJ2OHBn?oc=5",
+      "source": "Proactive Investors Australia",
+      "date": "2026-11-29T23:37:54.000Z",
       "category": "economy",
       "topics": [
-        "budget"
+        "inflation"
       ],
       "importance": 2.25
     },
     {
+      "title": "Inflation now Australian businesses' biggest worry, survey finds",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTnVOMUJCQUZoUWdheHZIaXRwY1oyZUhDZHNzRmFScFVFUnl1UnVjYnJ4OHF1c0JjbXktTFpnRUFsYUR4OXRfci1zWWVWQ3ZtUm4xUW1lTmc4T1VTdDhCVVBHaDUwVzlDTDZCS2xXRGNncVo4U244aVJiVGtMaGhKdDJhWjI2RkpIX0JHYmxRdGJKS19ZUWZhSmtXTUJrczBnWnB0dHNoUFZxNWNz?oc=5",
+      "source": "Mortgage Professional America",
+      "date": "2026-11-29T21:57:09.000Z",
+      "category": "economy",
+      "topics": [
+        "inflation"
+      ],
+      "importance": 2.25
+    },
+    {
+      "title": "Media distortions about inflation surge to a new record high",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUd5Rkx0ZjkwMDc0TTlxLXJsTG1Ka24tTXpveE4yb2FpMzNsVkZGeWRtdVppUlBOY3p6ZTZDUXMzemNENEd1RjR3TXpxUng3QlF1c2F1eVE0eWpoY3NTd2NwSWpVdDNQRUMwNW1tcG40S0lzd0pWREJjeTJGWkNNbVNGdms3VDdDdjdRRm1FYzJiTEZqakxORnp1bnNmZ0t4UXh1NVhDWGpZb3N2VzdUaU5IU3BBNUpPYWR0Y3NzQXd2T3c?oc=5",
+      "source": "Independent Australia",
+      "date": "2026-11-29T21:02:38.000Z",
+      "category": "economy",
+      "topics": [
+        "inflation"
+      ],
+      "importance": 2.25
+    },
+    {
+      "title": "Petrol prices fall, but diesel keeps the pressure on Australia’s economy",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0tjYjh5TzVra3dnYjlReWVHazU1blBxbGtyZ2lOLUZwNkZOcEhIQ1g0c2NaY2FSTzBEemh1eXFGNHBSMFl1ZDhKQThVTHdSWm5xQWdVcVJmQnpPcVh5S3Q1M0tlaEVSTG0tLS14NGJucG9acGRJRG5xZ1l2SXB1b0VBNHJfQnJzTS1aQmhPZmhnbl9jNkI5WHp3d2Fwd1JFdW9SWUlhS3RCUQ?oc=5",
+      "source": "The Times Australia",
+      "date": "2026-11-29T19:34:53.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.75
+    },
+    {
+      "title": "Is now a good chance to snag a low-rate car loan, ahead of an expected interest rate rise?",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa0xPOVN0VzlsdDUtWDNGMVpWeUFxVkNGNFpaaUZoYWRrT2ppcV94anlVWGthZUNsWEVnQXIyMkt3czZuM2l6eWJXZ3Y5aWp2cThvdXVfOG9idnk2bnZaNVR6bjBHdWd5V1Ayam95cmVTOTBUU2s2U2kwdUpyYnRmNFg4MWlFQQ?oc=5",
+      "source": "Drive",
+      "date": "2026-11-29T17:58:52.000Z",
+      "category": "rba",
+      "topics": [
+        "rates"
+      ],
+      "importance": 2.25
+    },
+    {
+      "title": "Titans of business sound alarm over economy: Dick Smith says recession is imminent, Gerry Harvey issues mass bankruptcy warning and Gina Rinehart says our woes are government-made",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTJqVGlkbDJQR2tDTmlLbzgxZktwWlhVbjJyZVoxZ285eGZCakNKNkIyZmg5ZG13bWszTkJlbUZtQXhaaXNXSHAxb2lHUTNMUG0wZHBHUUxrX0FyWGdSaFBKNzJvZ3Y0WmdIMFkzVll3eHNGbHZDREVwM3FOUTdmOWFQWklZT3k5eHRzTGZvNV84OEk1dGp3VHluLWcyV014Z3ZtZElwMlhvbEZLU2dUT0k3d9IBuAFBVV95cUxOMzJkc2N3OUtLVXg3V0tUWllOUkJ5T19MSmU5SkQ3ZHJ4OVNMWHFhUzZ6eFYtRDJ3bno0RllvS3RCVW4xN0R3Sl8zM0JBNHg2YU9tZnB2dVhxQTY0RXRZYzdUemhNYUhfSDk0Y3QzcU8zX2p0VDZrNEV0Wjd5dEhlZVN2dkZuOGEteHZTNXpsNndXQWtoQ0liWFI0UG9XajRSaExjcnFDR250c044NEVOMnhDbV8xdWha?oc=5",
+      "source": "Daily Mail",
+      "date": "2026-11-29T14:11:46.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.75
+    },
+    {
+      "title": "Australia’s economy hits stagflation",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdXZzNlJvR1RmQW5iZjVEYVNCV3Nxbk5uQU10SnNVY0tQd2ZPd0ZERG5HajFsdlBPUHlSLVFUeGhoUm5Ed2RFd3VhcVM2TjF5a2tYbWl5VWRSVHFGSG9tUi1BWUIwWGgtckU0MFZuWkVING1nV1QxbUJaMVU4QlRfYUVvUQ?oc=5",
+      "source": "MacroBusiness",
+      "date": "2026-11-29T12:00:36.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.75
+    },
+    {
       "title": "Economic gloom ‘hurt Victorian Labor’ in warning sign for Albanese",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDc2NjJBcUpjdTk1T0xPTUhEVzdPdDRrT3h5V3BteUFWMk5XX3Z2OUY1WmxNNmExek1GRnEycHpOcG13emNuLUlSVDR5YUVSWXZNMGJramJST2ZqelQ0Z2Vld0lEMS1mRDk3bmlzbkhKQ0xRWjZpLThFN3QxUTBsck9rMFNZSmU5ZVV6LTdxbWN1bUk4OGpWQXdSek5hTU5BUVppQ3hnVEd3UDlyVzdzOUxIWUZRcDRRM0RUWU9KZ1IyVlZwdUU4?oc=5",
-      "source": "The Age",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONU1TTTVNYzdlY2hMQmdISjRwcjVOQVZ3b1ZsdGhrT3Y2NUpSWFBITFJsVkJReEpfRUFYRnBZSTNaSERBeHEzM1NtWU1ZRXpJWkxpaHgzZTNHRERwUmluc0l5Y1B5empzTjF0blRjNTNFcnRsVDB4WDVIZk5fZmZhOEp5RFA5aEItVzV1WXdjX0R3SFgwRmRHS2lzRGV1OG9TRHRFUFJJVjg5cHdxNFY1SG56RmctZWxweVZQanJ5S3lJMEU?oc=5",
+      "source": "SMH.com.au",
       "date": "2026-11-29T05:38:41.000Z",
       "category": "economy",
       "topics": [],
@@ -79,33 +170,13 @@
       "importance": 2.25
     },
     {
-      "title": "Cormann warns Australia risks recession over spending",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTTViU3B6ZFNzWGlmdDVTd2xRejlXWG52dmNiMmlNUE9vazIzTlY5UUxiSjJRS1hZM2M0aFBtUkUxa29uUG51N3hmY3pXSHJwMmFFeWYzeTBSR2Z0TUNUc2FXVWZ4MF8zeTZmTFFfUXZ0cy1wNi1ZY1NLOWpEN0dFODEzZnZiVUhSZ0lBY1ladUoxQXVkLWtQOWthMmRTd3c5U0NLUjUwWnBfMFd6Tm9fc01jdjJUY3pSZ3JGc2pFWjJMSEsyYzA1enprYjY1elNLeG5oQVpwcVRiR1VXVEZwUFNuT0V6M0lRSTVoRGJtWDc3Zw?oc=5",
-      "source": "The West Australian",
-      "date": "2026-11-28T12:49:00.000Z",
-      "category": "economy",
-      "topics": [],
-      "importance": 0.75
-    },
-    {
       "title": "That sinking feeling: Albo under siege as Labor limps into summer",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMVBteGdDazF4ZnBFcktLVHE4WXhFaFhXUkxkTE5DbE0zelRBM0wxRjFWYTBsd2cxeDIwYy1NYnJLVV93eUl0S2VKbE14Zlk1d293a3NKOWVySGs2a1V2Qk81dGJhaC1Gel94RlpyME10bWhkX2U5NGpfbVM2YllVV24tQzNLNW5GclQ2SlF5ZzVwRHNva2VscDFGbUFZdlFPQkQ3dTU0YjZVUkQyUGtBZm51OGYyUFlpSFZLUWE4V1FjSks4NDVNVkhaLTFPZ1pwSlhFTVdYWkVXVVBGcmZjanE0UE8?oc=5",
       "source": "The Australian",
       "date": "2026-11-28T01:21:00.000Z",
       "category": "economy",
       "topics": [],
-      "importance": 0.75
-    },
-    {
-      "title": "Our inflation is homegrown in Canberra",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQREhWSHk0ZzJQY3ZQVWxlSVVPZHNFcDdGMTlWUVB0R0ptdTVvb0pqMlA0TlpmSXVtWjZTM3ZJQ0Y5SE84TGJOMDl1c1JuQmcwa1JSVklXUFExaC1kVHBfOGZLZTI2VHNubHF6YkVDeXdZaEZTbV9ubHRBaVJVcnVXbnRB?oc=5",
-      "source": "The Spectator Australia",
-      "date": "2026-11-28T00:55:43.000Z",
-      "category": "economy",
-      "topics": [
-        "inflation"
-      ],
-      "importance": 2.25
+      "importance": 0.5
     },
     {
       "title": "Economic reality has brought the Treasurer crashing back to Earth",
@@ -114,7 +185,7 @@
       "date": "2026-11-27T23:52:32.000Z",
       "category": "economy",
       "topics": [],
-      "importance": 0.75
+      "importance": 0.5
     },
     {
       "title": "Buy before the bounce: why Adelaide is tipped to lead the recovery",
@@ -125,7 +196,7 @@
       "topics": [
         "adelaide"
       ],
-      "importance": 1.25
+      "importance": 1
     },
     {
       "title": "Labor on the brink, teetering between competing demons",
@@ -134,48 +205,16 @@
       "date": "2026-11-27T20:31:00.000Z",
       "category": "economy",
       "topics": [],
-      "importance": 0.75
+      "importance": 0.5
     },
     {
-      "title": "Exclusive poll: Jim’s got us in a state of despair",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUmROdEZiM1ZNQld4U2tRbXdrVHlkTDBTNU1XRW9CQmZVd1RxbUpHM2ktQ1RSZmUyY2h2dGZLeTVmdTc1ZzBRb2JPWTJkQll4aTlIYWF6OEh4ZW1VX21ld0VLc3NEdFRaTlByYjFYUVJRWWFBRXdMbWdRZ253QlpLY1phQ1hBRm8teGJzV0ZPT011M0dwU3habU9OcVB1cmRsZ3RDNDd2V3NUQjFiOXFNeFVsakVmQkQtcmJrXzlLOGdHNE54Rm9hdy1CR1pyaU5SMGZvOUdSdFlPc1JkVzhJdjBZRmVmR2JDUUJOcnJoRFQ5MHRlMlE?oc=5",
-      "source": "The Daily Telegraph",
-      "date": "2026-11-27T19:15:51.000Z",
-      "category": "economy",
-      "topics": [],
-      "importance": 0.75
-    },
-    {
-      "title": "Why Did Australia’s Inflation Hit 4.9% in October as Power, Fuel and Rents Rose?",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT3BqY2NqbmFuX3F0YkxxY1RqRU9PNEtiMjh5QXM4SjFyQllTelpVWW44SnkzRXRRS1Y0ZVhQMlhHc25menNpcUNueUhnb3pFTHFzUW9lVk1jVEcyN0JkeUYxUERJQkc1aWxldS1Tc2oxZVpYeHF1TTV0d0ZGU2Vrb1pjQzhYMVdGbk1zV0lQc2NqcmRyNE1naW03dEJNRlM1VENJS1lOWnp1b3pMWHR4U2JjOF9McE1I?oc=5",
-      "source": "Kalkine",
-      "date": "2026-11-27T11:56:00.000Z",
-      "category": "property",
+      "title": "Savings account rate increases after RBA cash rate hike: November 2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kbWZtdUQ4U0pTMjVoZ2FzVW1pU1pXODUtdW9EZ1J5WUNEaWZKem5Ud3lPNWJtLWU0RWNGLTc0ZW14cnZOalh6bmlaZm9DUk9tbVhmM1ZtaU1FOUgtc3pqTWFDSEhjQUlEODdoQWFn?oc=5",
+      "source": "Savings.com.au",
+      "date": "2026-11-27T08:00:00.000Z",
+      "category": "rba",
       "topics": [
-        "inflation",
-        "housing"
-      ],
-      "importance": 2.5
-    },
-    {
-      "title": "Chanticleer podcast explores Australia’s inflation shock hit to the economy and Jensen Huang’s stunning comeback",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYlhZZng4dG1kVDZxRTM0bnJzLUxwcG9wMEVMclo1Z05PWTRNNmwtaDhfMlVzSng2d091Tk5GVV85ZjVRWVc3blplTEtOcS1tOXZQME5SdFVkZmZ5SmRxQUZrNmItOHRYckUyZmhEY2NodjgwZ1hVQzRHdnRMakdRb1cxSGlyQjByRFNkeHlteTVKUWczOEQ2c3JaaEVwY2I1MGNocUl2UHlEa2tPRkxvSUY0a3Y4WFE?oc=5",
-      "source": "AFR",
-      "date": "2026-11-27T07:04:00.000Z",
-      "category": "economy",
-      "topics": [
-        "inflation"
-      ],
-      "importance": 2
-    },
-    {
-      "title": "Australia's inflation pressures as unemployment rises",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTFA4YmxPN3RNaHRVM05FLXNOR1ptcUR1aWdFY19fc3h1SEV3c3Q1NHF2YjBLNE13bk1WUXVnRWg4WFctWXNRLW1MUFp3cktzbFJSRFBIaFBiMXc0YkFIV0FKVFNQaVBpc1JERmZfQUlSb2VLNzBwenVyWWc4QjVaeVBTczBYejlGdk1qUzJZMjFMQmpzRWZ4cEtHbjVZaFFD?oc=5",
-      "source": "Australian Conveyancer",
-      "date": "2026-11-27T06:39:11.000Z",
-      "category": "economy",
-      "topics": [
-        "inflation"
+        "rates"
       ],
       "importance": 2
     },
@@ -198,17 +237,6 @@
       "category": "economy",
       "topics": [],
       "importance": 0.5
-    },
-    {
-      "title": "Inflation tops business worries as price expectations climb: CommBank",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcHFxcW8yUHFmM296QjBzWTZZRXhDSjU4amNQMVVWY0N1cWVFUXBPTUw3WVZwd0c2UkNaN0hkYzYwLVlicVU5YkZuZlBwWWZuSDloaDBiUS1td3BaM1I0UVdVQ0xXcmJ2TmpoZXJzSkRvQVc4X3NMOTBkZFhhOG1EQUJCNWpuNDFGZmZXTmNFczQ0d0JEYkFWRlJwY1NVTWNHVEF4elBaZ1g5R0dTT3J0NGYtbTRTRklua0lveVhGRGhmMkVBV1VjRQ?oc=5",
-      "source": "Australian Broker News",
-      "date": "2026-11-27T05:57:34.000Z",
-      "category": "economy",
-      "topics": [
-        "inflation"
-      ],
-      "importance": 2
     },
     {
       "title": "Safety risks and 'blank screen' in defibrillators prompt SA ambos warning",
@@ -234,57 +262,13 @@
       "importance": 2
     },
     {
-      "title": "Pressures mounting as economy remains in slow lane",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmhWd1h2ZUJXUmtJak1zdXVlU3pwMlFtTTQxYjRFVDJyRmlVLXpBRDNkTWVMUmctWV96S2FMaVJLRFI1MWdtREV5S0hrclhOS3BoNDJLdXBLWnNudVhwZlFON1RCSFplR2dyX0duZ1I1aVdiRmtDNWVaVVpvTWt4emw0Q05zSkE?oc=5",
-      "source": "Yahoo News Australia",
-      "date": "2026-11-27T03:57:00.000Z",
+      "title": "‘Will only get worse’: Retail giant warns of recession",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaDFlV1BnY3lCbDZSM0JVWC1yWFJ2N1FUaXFhYkhmWlRRMFN0czNQLUJrcDNXU0luWXZBTkgyeENNMXhiSnZEUWZrRjE4VXBsTXdxZVRqRHZUX2hDbEFMejI5eDdyRXVFN05NZVJpSUVKbnFFT1ZzcU5LVkt3MzNvNTFqRGRpcGJzWUgxRUpBNVZyTDdVYmkzcmcwek84M0lONHE4Y0wzb1FzZ0xZYm41MmZYQ2ZBVndnOExSWGc2V2F2RDEya05BUG5UM0d5R0VSN21Rc09JM25SajIyWGI2bnFuVTVVeU5Fak01ZzhIb1d3RDgyTXJPbFdoOVI0TGZoN0FISg?oc=5",
+      "source": "Adelaide Now",
+      "date": "2026-11-27T03:20:06.000Z",
       "category": "economy",
       "topics": [],
       "importance": 0.5
-    },
-    {
-      "title": "Path for Australian Interest Rates Harder to See",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Z6ZWFCcUxNN3R6VVNiSlhtOVA1X09kWjRBallPUThTLUEzeU5IOUZ1eVBLbjUzRUZVdnN1aFAwdktJcUwtNXE3OTZxMnpWaWI1WUJrVFZ0QzhzLW1haFh0LWVHUWtjbHhtUTliWFRMa2RURWl5eGY3U0lTUDYyRDl2WWNRM2lWX2xtTkJvdlRUN2xNRlpRSEZPS29pUQ?oc=5",
-      "source": "WSJ",
-      "date": "2026-11-27T03:44:00.000Z",
-      "category": "economy",
-      "topics": [
-        "rates"
-      ],
-      "importance": 2
-    },
-    {
-      "title": "Inflation jumps: what it means for your finances",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUNaVXE4cENhMTVRZVhZMm43bDBkSWM4dmtMNmxhWlVLV1RVdjhwTVZXeElEUnk3SmZyTm1nTzl4UU10aHZTMnIzTlJJUlktWEc0MnQtenhqMlNPV1oyRkpUMUtYMW5NWWZLMzZDZmFMVnRndm5MSHdOOUV5VVl4Vg?oc=5",
-      "source": "Money magazine",
-      "date": "2026-11-27T02:57:00.000Z",
-      "category": "economy",
-      "topics": [
-        "inflation"
-      ],
-      "importance": 2
-    },
-    {
-      "title": "IMF tells RBA to stand ready for more hikes, even after 125bp of tightening this year",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjQ1bEk2eGFRMDVtWXNDQnRLT3RLYjhYWGk5anhaMWRFUkVwWmVETzJLTTJGUkN2bHc0MEpJaFQzYVlnWmRNMkM0bU5CcElTWmdrQmdjZ1EtY0stYi1MVFVka2JEdXJaVlhKU0F5QURPNFVRR29sVWc4SXowZnNpMEdaTm52NGJGUjVfNDFKZWR3SVdGU0RFWnB4a2Z5VENfX2dWMzJtUDAtRnBZTGVOZXpmLUVSdXY4U05PRVJmbDh4b2c?oc=5",
-      "source": "investingLive",
-      "date": "2026-11-27T02:06:36.000Z",
-      "category": "rba",
-      "topics": [
-        "rates"
-      ],
-      "importance": 2
-    },
-    {
-      "title": "IMF Urges RBA to Be Ready to Tighten Further If Prices Worsen",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTBoTFFjZjg1bUNUMWl0R3VRSDJxZm85OHFPTW1rTEQ2MjRWR20wakhpa3FoU014ZjlDTEhISE1qVXlZbnFBQUVBYkxCcWY1RmlleUZSQW9DdnpXVEw3c19XODFrb3VvcDZhbVY3SUl2cFVBaWJ4R3FGLWFIU0M2SF9vSmhBUWFqQWRFTnQtZXVDTFRFTTFFajhSSWJfRm51Qnp6WThNVnVheDdSaG44NG9n?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-11-27T01:10:00.000Z",
-      "category": "rba",
-      "topics": [
-        "rates"
-      ],
-      "importance": 2
     },
     {
       "title": "Here’s where experts say Jim Chalmers should look for spending cuts",
@@ -309,6 +293,17 @@
       "importance": 2
     },
     {
+      "title": "The RBA has forgotten its job description and must cut rates ASAP",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmdlOE13eUpQc0lHWFBCOW1DR2dzVkFLWWpMQ3Z2TDBGckFGSWZzeXZSZXpEVnlRdHNpbC1lV3A0eUF1aEZmak1MUW82TG5ER210U0VkMndrd1c1TUNwa0RCZEZsSk1ualMteU5CeUNYSUhTeEh4S2kyTVF5NUJqMm1fRDB6SUNUNEI4bU5uYk9oY2ZidnM4QVR2dFBIZHRIOV92Rm0yQm8zTnphQzRXNFBEVHIxek5GcF9UbWszWnllOEE0SVRlMzJn?oc=5",
+      "source": "SMH.com.au",
+      "date": "2026-11-27T00:45:00.000Z",
+      "category": "rba",
+      "topics": [
+        "rates"
+      ],
+      "importance": 2
+    },
+    {
       "title": "Chalmers’ electorate facing some of nation’s highest unemployment rates",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU2F2aGVDVVNXbU9OV0VRMFJNVlJsZFk2RV9LUEpZbjBBVl9Kc3JlaEFCc1ZZMG1uNC1UZ2JlTkNSR0U0amRaajA2U2cxNjI2Tm9OUzhCYS1QZllUWVhJR2lsMC15bE1hWjlBOHNXdENqNVd1eE16anVqa2c5NWFBVnhPdHRUbEVpek1PNkNwSDJsMnNOdzJ6ZlJBUDFhZHlTcUhidUNIWm9Vd1lmX2U2ZG15RVN4VHpPNENScktoZGVmVjBsWjlCN3lvSlpyMG5acE5uSU41dl9SRXpyTkM5QlNXcmQ?oc=5",
       "source": "Brisbane Times",
@@ -318,15 +313,6 @@
         "budget"
       ],
       "importance": 2
-    },
-    {
-      "title": "Labor’s bonfire of prosperity: a tragedy in three acts",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNEZrTEo2ZGJYSGNnODFDSURXcm1abXhTMnQwNUs2S0VGbXZGbE5HYktsM1hpMXpxcnp0blNJS2YzOFFTdnd4Rlp1Y3JublV5N1lWR2o0V3FiRjdFNS0zcHN6NVRnT1hVdGRNT001blVwODR1ckNxdkRRYU5LODkyZkpvYTE0bVhCZWtSTnBwaU1QMXpmeWFPRmdLZmRPVDlhRmNodUx6a0dIaU9Ibno4cnE2VlRYMktUYlZUa044RnZ2ZlpEd0dXaG5lZ3pEY1dpWGptOEo3dTZwWW1zT2pnRnhrWVhSU1lFQldEQ1Vicy0zaEZtUEJCUlAxaU9pSlk?oc=5",
-      "source": "The Australian",
-      "date": "2026-11-26T22:09:00.000Z",
-      "category": "economy",
-      "topics": [],
-      "importance": 0.5
     },
     {
       "title": "This unexpected Australian city has overtaken Sydney as the nation’s least affordable property market",
@@ -352,6 +338,17 @@
       "importance": 1.5
     },
     {
+      "title": "WA families’ grim outlook revealed as inflation soars",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONi1sM3M4cnV6UVBaM0FpM09RNHphODI2MTNWdXhMelpscm5Wc25nZVBZNFVENUVVUEFWLUF5akZsR0ZTWU5EQk50eWRNS1pXYmFYTXN5UEZQM28tNkpaXzhWQ2ZRTlEzaUJWdGN3RmZzVkVrc1FfVEFPeVh6d19BdWQ4cUJtcXdhZ1dPZDIwaFhfNFoxQnFKMFluN2I5RXBZWjNvbE4tYkFhZzdNbGhBdUN3T1g4ZHhtZjRfSlRibWRxckt4aWlfQzAwLWIxdUpPYXNvbWh4QWxqaTdMcmV0YmhUM2ZjNVdnSmc?oc=5",
+      "source": "The West Australian",
+      "date": "2026-11-26T11:40:00.000Z",
+      "category": "economy",
+      "topics": [
+        "inflation"
+      ],
+      "importance": 2
+    },
+    {
       "title": "Housing affordability remains near record lows despite falling home prices",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGJHbnJrdEF5QUJXV0VtbkFrWGU4Zm1aQ1g4WlBObEhiVTV5WlBUOVVGM1p6YzhCSWkwdFNSTWZYWVhoRnpjR29RSy1wbjhFVnZTamFBNDNUdGYyVEI1RlFpTWVaSURfbExYOWxMZ09vMDB2RTZxRklOeEtOcHhwb1JILUlYT3ZIM3ZtdzFIb1hwSUNlc1V1VnNFUVVVakk3b1dWYU9sclM?oc=5",
       "source": "Property Update",
@@ -363,6 +360,18 @@
       "importance": 1
     },
     {
+      "title": "Inflation shock reignites debate over another RBA rate rise",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXJkOHF6czF2NFpxVk4xeVdvVng0WkhKS1FRaXNTYmpGZXpyY1J3cWJ6TDRqNVdISUtPX3N5YmRiWVV6ZjlDaXBGUnlfTHhfQXZEcURjRUlJd2twMnNZcTZlZmFhWTl1VkNkNUFoTUpWVWZTVnFMZ0VQYWgwbkVDWVlQV0s4RnlfU2lZdnZLNGVmSDdoUElTcnlpTC1tNlV2bENNdzJn?oc=5",
+      "source": "Australian Property Update",
+      "date": "2026-11-26T04:55:24.000Z",
+      "category": "rba",
+      "topics": [
+        "rates",
+        "inflation"
+      ],
+      "importance": 2
+    },
+    {
       "title": "Uneven housing market recovery tipped for 2027",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUk3aTd6MG1tZDUwcFgzRHdqMEh1LXItdHNaR3dydHhXVWxNZUZxb2pTTWlLNmt2czZaNEZ4RFBQcldZSlJncGo0V1EwdUVZajRacFZhWUZtbDZLQXVyWThqYTM1R3BhYTRhU2NDZDhVUEd1ZWlRbUN4TzkxLUJlUXBTc1E1bnVyU3c?oc=5",
       "source": "Real Estate",
@@ -372,6 +381,17 @@
         "housing"
       ],
       "importance": 1
+    },
+    {
+      "title": "Interest rates: No rate cuts from RBA in 2027, analyst predicts",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdEdDVVVKQXN2LVhuNUduM1AzUF9oOUR6cmpoQmJRVndIUUstNzNCbGM3YVRZQzZINGliNm5QRkttbHM3Q1NxYjYzY3BMUENVdE80eUNRcERoYnpySXh1SGwta3RLXzZkbDlfakFuYmVBSzNxcTZhT1o4TzlldmhlQ1lvSjZ3eDZCd04yRXIzMFVlZkZtWHdsSEo3T1k5ZWQ1bnFiT0FfMnpCOHA0ZHYzc2pQLWF2cFJhVDJSSXVrejJ6dk5ZMmwyZlNB?oc=5",
+      "source": "Nine.com.au",
+      "date": "2026-11-26T01:19:36.000Z",
+      "category": "rba",
+      "topics": [
+        "rates"
+      ],
+      "importance": 2
     },
     {
       "title": "House prices falling fastest in mid-sized capital cities",
@@ -407,28 +427,6 @@
         "adelaide"
       ],
       "importance": 1.5
-    },
-    {
-      "title": "IPF Calls on Parliament to Reject Over-Optimistic 2027 Budget Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcW0tNkRVb0ZkcFRDZE5Ddk5UbTNMenJaMEJUT3JGUUQzWGNwQlFybE9HWlZPNDlXa2lKckpxQzNGX2o1RW9NVmRwNUJyZmFaNnJuMzdxS3FOVTRYQ1VLTjNKSVNHc2NvLS1xMzM5WmtRWm1TWFRPdkw3ZzFkMExEcUdOOFFvSFpWckJyQWZHSHJSSWNEUk1JcA?oc=5",
-      "source": "Signs Tv",
-      "date": "2026-11-25T08:16:22.000Z",
-      "category": "economy",
-      "topics": [
-        "budget"
-      ],
-      "importance": 2
-    },
-    {
-      "title": "‘SA is not immune’: Kouts signals state debt blowout",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQ3FNMndHYlBtSDZlYWRscTNRbnJ0Mi1TMW96UXA4U20xWWEydV96bnFLMGJVY3NPWGI2VW5QR2tsdEpEUGp2MTR4TnFOVmEyV0ZIcEtrMmtTQ1YwTUVWN0hIbjZ4cGM2UURVSHl2cEQ4a0IzclUtZC1VZmJ2ZnFWbU1BYXNteUtYNUJId0EtdTdsM0txX0RBeWxSTHpsN1gxVVpTWDNXQU90WThNTHFlQVpPYnEzM0puWUxQdzRQNnFaN2tUcnhWQ2ZpMzFBR0RxU3pTUnNqR013d3pJM0hrcEFOU1JKTGJoazRLNTEyYU0wM2ttWXZqdC1KZHpfRmoteTYxdDFEZkxSbXN4eGc?oc=5",
-      "source": "Adelaide Now",
-      "date": "2026-11-25T08:00:00.000Z",
-      "category": "adelaide",
-      "topics": [
-        "adelaide"
-      ],
-      "importance": 1
     }
   ]
 }
