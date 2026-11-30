@@ -167,6 +167,10 @@
     "lat": -34.9555664,
     "lng": 138.6554508
   },
+  "12 sherwood terrace glen osmond sa": {
+    "lat": -34.9555664,
+    "lng": 138.6554508
+  },
   "124 220 greenhill road eastwood": {
     "lat": -34.9406657,
     "lng": 138.6231788
@@ -188,7 +192,7 @@
     "lng": 138.6079337
   },
   "13 randolph avenue fullarton": {
-    "miss": "2026-11-23T13:05:14.004Z"
+    "miss": "2026-11-30T21:00:38.986Z"
   },
   "14 east terrace beaumont": {
     "lat": -34.9475797,
@@ -723,7 +727,7 @@
     "lng": 138.6189612
   },
   "394a kensington road erindale": {
-    "miss": "2026-11-23T12:49:38.655Z"
+    "miss": "2026-11-30T21:00:38.986Z"
   },
   "39a claremont avenue netherby": {
     "lat": -34.9707032,
@@ -734,7 +738,7 @@
     "lng": 138.6395935
   },
   "39c high street kensington": {
-    "miss": "2026-11-23T12:54:41.670Z"
+    "miss": "2026-11-30T21:00:38.986Z"
   },
   "3a gladstone street fullarton": {
     "lat": -34.9483271,
@@ -775,6 +779,10 @@
   "4 463a portrush road glenside": {
     "lat": -34.9432413,
     "lng": 138.6422634
+  },
+  "4 50 cheltenham street highgate sa": {
+    "lat": -34.9590642,
+    "lng": 138.6235939
   },
   "4 6 collyer court linden park": {
     "lat": -34.9475904,
@@ -992,6 +1000,10 @@
     "lat": -34.9406657,
     "lng": 138.6231788
   },
+  "6 23 tudor street dulwich sa": {
+    "lat": -34.9389795,
+    "lng": 138.6264563
+  },
   "6 338 portrush road heathpool": {
     "lat": -34.9321991,
     "lng": 138.6418944
@@ -1128,6 +1140,10 @@
     "lat": -34.9557503,
     "lng": 138.6175998
   },
+  "8 fern avenue fullarton sa": {
+    "lat": -34.9557503,
+    "lng": 138.6175998
+  },
   "8 gilles road glen osmond": {
     "lat": -34.9573033,
     "lng": 138.6481698
@@ -1176,6 +1192,10 @@
     "lat": -34.9468926,
     "lng": 138.6444525
   },
+  "9 hay road linden park sa": {
+    "lat": -34.9468926,
+    "lng": 138.6444525
+  },
   "9 medway street fullarton": {
     "lat": -34.9526012,
     "lng": 138.6302832
@@ -1183,6 +1203,10 @@
   "9 sturt place beaumont": {
     "lat": -34.9461282,
     "lng": 138.6539239
+  },
+  "9 wheal watkins street glen osmond sa 5064": {
+    "lat": -34.9594062,
+    "lng": 138.6539469
   },
   "90 hewitt avenue toorak gardens": {
     "lat": -34.9282785,

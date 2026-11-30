@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:50:39.192Z",
+  "generatedAt": "2026-11-30T21:00:38.986Z",
   "source": "alerts",
   "listings": [
     {
@@ -28,7 +28,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -98,7 +98,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 4,
+      "daysOnMarket": 5,
       "firstSeen": "2026-11-26",
       "priceHistory": [
         {
@@ -167,7 +167,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -236,7 +236,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -305,7 +305,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -349,34 +349,109 @@
       }
     },
     {
-      "id": "rea-r1e3vmqb",
-      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_srQx6rbaeLJYst2TDepr5xsN_6Op2egTdvopPLPaZZwRyGLcviYa8isIPBN0IjSBGdwlviZaqv4UKaWhA_x_AGmRD-uDPXfKOgq20SUFJTfCwcen0HLJU0CBETWe4LQEqmrkritHqUbuVcgP1oP5b8nBK41DghrJonHG3xPRdE-azo0R_ySD8-trj08ho3g/4w1/3fgxD6pISEa-YQF4w2oBwQ/h91/h001.hZpmvZuQ9uFJSChlXwHeB8GO-WTo9ZIbweO7Gjd6ZCI",
-      "urlIsRedirect": true,
+      "id": "rea-r18nz2wb",
+      "url": null,
       "headline": null,
-      "address": "3/6 Flemington Street, Frewville SA 5063",
-      "suburb": "Frewville",
-      "postcode": "5063",
-      "lat": -34.9461993,
-      "lng": 138.6298576,
+      "address": "8/25 Bevington Road, Glenunga SA",
+      "suburb": "Glenunga",
+      "postcode": null,
+      "lat": -34.9514638,
+      "lng": 138.6406809,
       "propertyType": null,
-      "bedrooms": 3,
+      "bedrooms": 2,
       "bathrooms": 1,
-      "carspaces": 2,
+      "carspaces": 1,
       "landArea": null,
       "buildingArea": null,
-      "priceText": "$1.59m",
-      "priceLow": 1590000,
-      "priceHigh": 1590000,
+      "priceText": "$2,500,000 - $2,750,000",
+      "priceLow": 2500000,
+      "priceHigh": 2750000,
       "saleMethod": "privateTreaty",
       "auctionDate": null,
       "photos": [
-        "https://i2.au.reastatic.net/80x80,gravity=north,quality=70/ed3818801c84dced9533c39e9d2d3d5b276baae11543027a7a37c3256e8eaefb/main.jpg"
+        "https://bucket-api.domain.com.au/v1/bucket/image/2021178488_1_1_261118_102225-w4992-h3328"
       ],
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 5,
+      "daysOnMarket": 1,
       "firstSeen": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "priceText": "$2,500,000 - $2,750,000",
+          "priceLow": 2500000,
+          "priceHigh": 2750000
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": null,
+      "lastSeen": "2026-11-30",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "This 2-bedroom, 1-bathroom Glenunga property has an asking price between $2,500,000 and $2,750,000. This significantly exceeds Glenunga's 2025-2026 median price trend of $1,771,000 to $2,271,111, which is typically driven by larger family houses. In the current high interest rate environment with mortgage rates at 6.2%, this pricing represents a substantial premium for a 2-bedroom configuration.",
+        "pros": [
+          "Desirable Glenunga location near key schools",
+          "Recently listed with one day on market"
+        ],
+        "cons": [
+          "Asking price significantly exceeds suburb median",
+          "Only two bedrooms and one bathroom",
+          "Land size is not disclosed",
+          "High 6.2% mortgage rates elevate borrowing costs"
+        ],
+        "fairValueLow": 750000,
+        "fairValueHigh": 1100000,
+        "verdict": "Overpriced",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-11-30T21:00:38.986Z",
+        "priceText": "$2,500,000 - $2,750,000",
+        "inputVersion": 2
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "rea-r1e3vmqb",
+      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_srQx6rbaeLJYst2TDepr5xsN_6Op2egTdvopPLPaZZwRyGLcviYa8isIPBN0IjSBGdwlviZaqv4UKaWhA_x_AGmRD-uDPXfKOgq20SUFJTfCwcen0HLJU0CBETWe4LQEqmrkritHqUbuVcgP1oP5b8nBK41DghrJonHG3xPRdE-azo0R_ySD8-trj08ho3g/4w1/3fgxD6pISEa-YQF4w2oBwQ/h91/h001.hZpmvZuQ9uFJSChlXwHeB8GO-WTo9ZIbweO7Gjd6ZCI",
+      "urlIsRedirect": true,
+      "headline": null,
+      "address": "12 Sherwood Terrace, Glen Osmond SA",
+      "suburb": "Glen Osmond",
+      "postcode": "5063",
+      "lat": -34.9555664,
+      "lng": 138.6554508,
+      "propertyType": null,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "carspaces": 2,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "$920,000",
+      "priceLow": 920000,
+      "priceHigh": 920000,
+      "saleMethod": "privateTreaty",
+      "auctionDate": null,
+      "photos": [
+        "https://bucket-api.domain.com.au/v1/bucket/image/2021355404_1_1_261125_020652-w4239-h2826"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 6,
+      "firstSeen": "2026-11-25",
       "priceHistory": [
         {
           "date": "2026-11-25",
@@ -389,6 +464,12 @@
           "priceText": "$1.59m",
           "priceLow": 1590000,
           "priceHigh": 1590000
+        },
+        {
+          "date": "2026-11-30",
+          "priceText": "$920,000",
+          "priceLow": 920000,
+          "priceHigh": 920000
         }
       ],
       "salesHistory": [],
@@ -400,27 +481,28 @@
       ],
       "status": "active",
       "alertKind": "new",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "origin": "rea",
       "via": "alerts",
       "ai": {
-        "summary": "This three-bedroom, one-bathroom property in Frewville is offered at a fixed price of $1.59m following an initial price adjustment. The asking price is consistent with Frewville's recent median sales benchmarks, which sat at $1.64m in 2025. However, missing land details and a single bathroom warrant careful verification during inspection.",
+        "summary": "This Glen Osmond home provides 4 bedrooms, 2 bathrooms, and 2 car spaces at an asking price of $920,000. It sits substantially below the suburb's 2025 median of $1,614,500 and 2026 median of $2,107,500. While two price adjustments occurred in six days, the low entry price warrants immediate verification of title and condition.",
         "pros": [
-          "Offers three bedrooms and two car spaces.",
-          "Asking price aligns closely with suburb median trends.",
-          "Has already undergone an initial price adjustment."
+          "Substantial 4-bedroom, 2-bathroom family layout",
+          "Asking price sits well below suburb median",
+          "Two dedicated car spaces",
+          "Short commute to local schools"
         ],
         "cons": [
-          "Only one bathroom for a three-bedroom layout.",
-          "Land size and dwelling type are not disclosed.",
-          "Frewville data reflects low annual sales volumes."
+          "Two price changes within six days",
+          "Land size not disclosed",
+          "Requires due diligence to confirm condition"
         ],
         "fairValueLow": 1400000,
-        "fairValueHigh": 1650000,
-        "verdict": "Fair",
+        "fairValueHigh": 1800000,
+        "verdict": "Strong value",
         "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-25T18:33:16.663Z",
-        "priceText": "$1.59m",
+        "generatedAt": "2026-11-30T21:00:38.986Z",
+        "priceText": "$920,000",
         "inputVersion": 2
       },
       "alsoAt": [
@@ -456,7 +538,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -525,7 +607,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -575,6 +657,83 @@
       ]
     },
     {
+      "id": "rea-r1g2c07s",
+      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_srQx6rbaeLJYst2TDepr5xsN_6Op2egTdvopPLPaZZwRyGLcviYa8isIPBN0IjSBGdwlviZaqv4UKaWhA_x_AGmRD-uDPXfKOgq20SUFJTfCwcen0HLJU0CBETWe4LQEqmrkritHqUbuVcgP1oP5b8nBK41DghrJonHG3xPRdE-azo0R_ySD8-trj08ho3g/4w1/3fgxD6pISEa-YQF4w2oBwQ/h92/h001.kdp3o8wLI7zQ_w6knPKcBJEy5hO1_YQLOuZrh2QEd0c",
+      "urlIsRedirect": true,
+      "headline": null,
+      "address": "3/6 Flemington Street, Frewville SA 5063",
+      "suburb": "Frewville",
+      "postcode": "5063",
+      "lat": -34.9461993,
+      "lng": 138.6298576,
+      "propertyType": null,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "carspaces": 3,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "$1.59m",
+      "priceLow": 1590000,
+      "priceHigh": 1590000,
+      "saleMethod": "privateTreaty",
+      "auctionDate": null,
+      "photos": [
+        "https://i2.au.reastatic.net/80x80,gravity=north,quality=70/ed3818801c84dced9533c39e9d2d3d5b276baae11543027a7a37c3256e8eaefb/main.jpg"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 7,
+      "firstSeen": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "priceText": "Auction | Friday 4th Dec @ 1pm USP",
+          "priceLow": null,
+          "priceHigh": null
+        },
+        {
+          "date": "2026-11-25",
+          "priceText": "$1.59m",
+          "priceLow": 1590000,
+          "priceHigh": 1590000
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": "new",
+      "lastSeen": "2026-11-25",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "This 3-bedroom, 1-bathroom unit in Frewville is listed for $1,590,000 after one price adjustment over seven days. While close to Frewville's 2024-2025 suburb median of $1,550,000 to $1,640,000, detached houses usually drive those figures rather than single-bathroom strata units. Considering prevailing mortgage rates of 6.2%, the asking price is elevated for a 1-bathroom residence.",
+        "pros": [
+          "Three car parking spaces",
+          "Three bedrooms suitable for small families",
+          "Well-positioned in eastern suburbs"
+        ],
+        "cons": [
+          "Only one bathroom",
+          "Asking price approaches house-level suburb medians",
+          "Land size is not provided",
+          "One recent price adjustment"
+        ],
+        "fairValueLow": 750000,
+        "fairValueHigh": 950000,
+        "verdict": "Overpriced",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-11-30T21:00:38.986Z",
+        "priceText": "$1.59m",
+        "inputVersion": 2
+      }
+    },
+    {
       "id": "rea-r1khgo3e",
       "url": null,
       "headline": null,
@@ -600,7 +759,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -669,7 +828,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -738,7 +897,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -782,6 +941,81 @@
       }
     },
     {
+      "id": "rea-r1og3zxm",
+      "url": null,
+      "headline": null,
+      "address": "9 Hay Road, Linden Park SA",
+      "suburb": "Linden Park",
+      "postcode": null,
+      "lat": -34.9468926,
+      "lng": 138.6444525,
+      "propertyType": null,
+      "bedrooms": 5,
+      "bathrooms": 3,
+      "carspaces": 6,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "$690,000",
+      "priceLow": 690000,
+      "priceHigh": 690000,
+      "saleMethod": "privateTreaty",
+      "auctionDate": null,
+      "photos": [
+        "https://bucket-api.domain.com.au/v1/bucket/image/2021244579_2_1_261015_041759-w8192-h5464"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 1,
+      "firstSeen": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "priceText": "$690,000",
+          "priceLow": 690000,
+          "priceHigh": 690000
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": null,
+      "lastSeen": "2026-11-30",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "Located in Linden Park, this large 5-bedroom, 3-bathroom home with 6 car spaces carries an asking price of $690,000. This is exceptionally far below Linden Park's median price trend of $1,635,000 in 2025 and $1,950,000 in 2026. The listing represents exceptional paper value, though buyers must verify why the price is set so far below standard suburb levels.",
+        "pros": [
+          "Extensive 5-bedroom, 3-bathroom accommodation",
+          "Substantial 6-car parking capacity",
+          "Positioned directly in Linden Park",
+          "Drastically below suburb median price"
+        ],
+        "cons": [
+          "Extreme price discrepancy warrants careful inspection",
+          "Land size is not disclosed"
+        ],
+        "fairValueLow": 1600000,
+        "fairValueHigh": 2000000,
+        "verdict": "Strong value",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-11-30T21:00:38.986Z",
+        "priceText": "$690,000",
+        "inputVersion": 2
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": null
+        }
+      ]
+    },
+    {
       "id": "rea-r1t8z42h",
       "url": null,
       "headline": null,
@@ -807,7 +1041,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -883,7 +1117,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 4,
+      "daysOnMarket": 5,
       "firstSeen": "2026-11-26",
       "priceHistory": [
         {
@@ -959,7 +1193,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1030,7 +1264,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 5,
+      "daysOnMarket": 6,
       "firstSeen": "2026-11-25",
       "priceHistory": [
         {
@@ -1098,7 +1332,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1142,39 +1376,39 @@
       }
     },
     {
-      "id": "rea-r4qj92q",
+      "id": "rea-r3r0d6i",
       "url": null,
       "headline": null,
-      "address": "48 Inverness Avenue, St Georges SA",
-      "suburb": "St Georges",
+      "address": "3/6 Flemington Street, Frewville SA",
+      "suburb": "Frewville",
       "postcode": null,
-      "lat": -34.9500072,
-      "lng": 138.6494823,
+      "lat": -34.9461993,
+      "lng": 138.6298576,
       "propertyType": null,
       "bedrooms": 3,
-      "bathrooms": 2,
-      "carspaces": 1,
+      "bathrooms": 1,
+      "carspaces": 2,
       "landArea": null,
       "buildingArea": null,
-      "priceText": "Best Offer | $695,000 - $715,000",
-      "priceLow": 695000,
-      "priceHigh": 715000,
+      "priceText": "$610,000",
+      "priceLow": 610000,
+      "priceHigh": 610000,
       "saleMethod": "privateTreaty",
       "auctionDate": null,
       "photos": [
-        "https://bucket-api.domain.com.au/v1/bucket/image/2021244579_2_1_261015_041759-w8192-h5464"
+        "https://bucket-api.domain.com.au/v1/bucket/image/2021366743_1_1_261130_062948-w7008-h4672"
       ],
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
-      "firstSeen": "2026-11-24",
+      "daysOnMarket": 1,
+      "firstSeen": "2026-11-30",
       "priceHistory": [
         {
-          "date": "2026-11-24",
-          "priceText": "Best Offer | $695,000 - $715,000",
-          "priceLow": 695000,
-          "priceHigh": 715000
+          "date": "2026-11-30",
+          "priceText": "$610,000",
+          "priceLow": 610000,
+          "priceHigh": 610000
         }
       ],
       "salesHistory": [],
@@ -1186,27 +1420,28 @@
       ],
       "status": "active",
       "alertKind": null,
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "origin": "rea",
       "via": "alerts",
       "ai": {
-        "summary": "This three-bedroom home in St Georges is listed between $695,000 and $715,000, which is drastically below the suburb median exceeding $2.0M. The entry price is exceptional for the suburb, though the single car space and lack of land data suggest compact living. It offers an affordable entry into an otherwise expensive school-zone suburb.",
+        "summary": "This 3-bedroom, 1-bathroom unit in Frewville is priced at $610,000 with 1 day on the market. It offers a practical entry-level price point against Frewville's 2025-2026 medians of $1,640,000 to $2,052,500. Families will find the bedroom count functional, though the single bathroom and undisclosed land area require consideration.",
         "pros": [
-          "Entry price far below St Georges median",
-          "Three bedrooms and two bathrooms included",
-          "Very accessible price point in premier suburb"
+          "Highly accessible asking price for Frewville",
+          "Three bedrooms for family living",
+          "Two parking spaces provided",
+          "Fresh listing with low days on market"
         ],
         "cons": [
-          "Only one car parking space",
-          "Land size is not specified in listing",
-          "Property type is not specified"
+          "Only one bathroom",
+          "Land size is not specified",
+          "Macro mortgage rate of 6.2% increases holding costs"
         ],
-        "fairValueLow": 700000,
+        "fairValueLow": 650000,
         "fairValueHigh": 850000,
-        "verdict": "Strong value",
+        "verdict": "Worth inspecting",
         "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-24T19:26:17.119Z",
-        "priceText": "Best Offer | $695,000 - $715,000",
+        "generatedAt": "2026-11-30T21:00:38.986Z",
+        "priceText": "$610,000",
         "inputVersion": 2
       }
     },
@@ -1236,7 +1471,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1305,7 +1540,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1356,39 +1591,40 @@
       ]
     },
     {
-      "id": "rea-roikglp",
-      "url": null,
+      "id": "rea-rhcci1l",
+      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JIUrknRDgQ2HElw3zGaQAlTGO3I0BO5TTjlx8RbQpRlN_3CdtbJ4MVAqE_ZQ4SANKSOjkGGAxJtTq-0VcPFX6UYosENsggoe5lA7BPrr-Kn7ri8ux2rdQvhVFw_k2jQhvTptrw0ndK3ebtGeoOWjuqUIclgOLEpaEn99rnoHwnvBHQ4nBXOcZJeW8LwLDQsRC/4w6/56O_feelQ1CZn7ul0qAW-g/h43/h001.R_t2YlGpBnMzGMLmtz56i8U0wNu8hX1RL9Rj4LpgYlg",
+      "urlIsRedirect": true,
       "headline": null,
-      "address": "8/25 Bevington Road, Glenunga SA",
-      "suburb": "Glenunga",
-      "postcode": null,
-      "lat": -34.9514638,
-      "lng": 138.6406809,
+      "address": "9 Wheal Watkins Street, Glen Osmond SA 5064",
+      "suburb": "Glen Osmond",
+      "postcode": "5064",
+      "lat": -34.9594062,
+      "lng": 138.6539469,
       "propertyType": null,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "carspaces": 1,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "carspaces": null,
       "landArea": null,
       "buildingArea": null,
-      "priceText": "$1,750,000.00 - $1,850,000.00",
-      "priceLow": 1750000,
-      "priceHigh": 1850000,
-      "saleMethod": "privateTreaty",
+      "priceText": "$1.35m - Auction 19th Dec 10.30 am (USP)",
+      "priceLow": 1350000,
+      "priceHigh": 1350000,
+      "saleMethod": "auction",
       "auctionDate": null,
       "photos": [
-        "https://bucket-api.domain.com.au/v1/bucket/image/2021244014_1_1_261028_022924-w1920-h1280"
+        "https://i2.au.reastatic.net/80x80,gravity=north,quality=70/c6213167fe482def217583f05dbc4da849010d9c85dc0ba1ab3d3f941abdaaa8/main.jpg"
       ],
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
-      "firstSeen": "2026-11-24",
+      "daysOnMarket": 1,
+      "firstSeen": "2026-11-30",
       "priceHistory": [
         {
-          "date": "2026-11-24",
-          "priceText": "$1,750,000.00 - $1,850,000.00",
-          "priceLow": 1750000,
-          "priceHigh": 1850000
+          "date": "2026-11-30",
+          "priceText": "$1.35m - Auction 19th Dec 10.30 am (USP)",
+          "priceLow": 1350000,
+          "priceHigh": 1350000
         }
       ],
       "salesHistory": [],
@@ -1399,31 +1635,37 @@
         "Glenunga International High School"
       ],
       "status": "active",
-      "alertKind": null,
-      "lastSeen": "2026-11-24",
+      "alertKind": "new",
+      "lastSeen": "2026-11-30",
       "origin": "rea",
       "via": "alerts",
       "ai": {
-        "summary": "This two-bedroom, one-bathroom unit in Glenunga is priced between $1,750,000 and $1,850,000, which approaches the suburb's overall median house price. Without land size details and offering only modest accommodation, it represents poor relative value for family buyers. More suitable family-sized homes can typically be found at or near this price point.",
+        "summary": "This 4-bedroom, 2-bathroom property is guided at $1.35M for auction, placing it well below Glen Osmond's recent median sales benchmarks above $1.5M. However, crucial information such as property type, land size, and parking is completely omitted. A thorough inspection is essential to assess dwelling condition and true value prior to auction.",
         "pros": [
-          "Located in high-demand Glenunga",
-          "Includes one dedicated car space",
-          "Brand new to the market"
+          "Offers 4 bedrooms and 2 bathrooms for family living.",
+          "Auction guide sits below Glen Osmond recent median prices.",
+          "Fresh to market with only one day listed."
         ],
         "cons": [
-          "Heavily overpriced for two bedrooms",
-          "Only one bathroom provided",
-          "Land size is not disclosed",
-          "Likely too small for growing families"
+          "Land size, property type, and parking are completely unspecified.",
+          "Auction conditions may push final price above the guide.",
+          "No recent nearby sales provided to verify baseline value.",
+          "Current 6.2% mortgage rates limit household borrowing capacity."
         ],
-        "fairValueLow": 900000,
-        "fairValueHigh": 1150000,
-        "verdict": "Overpriced",
+        "fairValueLow": 1350000,
+        "fairValueHigh": 1650000,
+        "verdict": "Worth inspecting",
         "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-24T19:26:17.119Z",
-        "priceText": "$1,750,000.00 - $1,850,000.00",
+        "generatedAt": "2026-11-30T21:00:38.986Z",
+        "priceText": "$1.35m - Auction 19th Dec 10.30 am (USP)",
         "inputVersion": 2
-      }
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JIUrknRDgQ2HElw3zGaQAlTGO3I0BO5TTjlx8RbQpRlN_3CdtbJ4MVAqE_ZQ4SANKSOjkGGAxJtTq-0VcPFX6UYosENsggoe5lA7BPrr-Kn7ri8ux2rdQvhVFw_k2jQhvTptrw0ndK3ebtGeoOWjuqUIclgOLEpaEn99rnoHwnvBHQ4nBXOcZJeW8LwLDQsRC/4w6/56O_feelQ1CZn7ul0qAW-g/h44/h001.WV4f5GM09y3Mi_bEI659MtJg6qm7APQlQXw7bxmm9xA"
+        }
+      ]
     },
     {
       "id": "rea-rr6zzxy",
@@ -1451,7 +1693,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1520,7 +1762,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1589,7 +1831,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1658,7 +1900,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -1733,7 +1975,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -1802,7 +2044,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -1872,7 +2114,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -1948,7 +2190,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2023,7 +2265,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2096,7 +2338,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2170,7 +2412,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2244,7 +2486,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2317,7 +2559,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2385,7 +2627,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2453,7 +2695,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2521,7 +2763,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2595,7 +2837,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2669,7 +2911,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2737,7 +2979,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2813,7 +3055,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2889,7 +3131,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2957,7 +3199,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3033,7 +3275,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3107,7 +3349,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3181,7 +3423,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3249,7 +3491,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3323,7 +3565,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3393,7 +3635,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3467,7 +3709,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3541,7 +3783,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3614,7 +3856,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3684,7 +3926,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3757,7 +3999,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3824,7 +4066,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3899,7 +4141,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3973,7 +4215,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4041,7 +4283,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4115,7 +4357,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4189,7 +4431,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4265,7 +4507,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4339,7 +4581,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4407,7 +4649,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4481,7 +4723,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4555,7 +4797,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4629,7 +4871,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4703,7 +4945,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4777,7 +5019,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4845,7 +5087,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4913,7 +5155,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4981,7 +5223,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5049,7 +5291,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5117,7 +5359,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5185,7 +5427,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5253,7 +5495,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5322,7 +5564,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5391,7 +5633,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5460,7 +5702,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5529,7 +5771,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5598,7 +5840,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5666,7 +5908,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5734,7 +5976,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5802,7 +6044,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5870,7 +6112,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5940,7 +6182,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6010,7 +6252,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6079,7 +6321,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6147,7 +6389,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6214,7 +6456,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6282,7 +6524,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6352,7 +6594,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6422,7 +6664,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6492,7 +6734,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6562,7 +6804,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6632,7 +6874,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6700,7 +6942,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6768,7 +7010,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6836,7 +7078,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6904,7 +7146,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6972,7 +7214,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7043,7 +7285,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7114,7 +7356,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7185,7 +7427,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7256,7 +7498,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7327,7 +7569,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7397,7 +7639,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7466,7 +7708,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7536,7 +7778,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7606,7 +7848,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7676,7 +7918,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7746,7 +7988,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7816,7 +8058,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7886,7 +8128,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7955,7 +8197,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8026,7 +8268,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8097,7 +8339,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8168,7 +8410,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8240,7 +8482,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8312,7 +8554,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8383,7 +8625,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8453,7 +8695,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8523,7 +8765,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8593,7 +8835,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8663,7 +8905,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8733,7 +8975,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8805,7 +9047,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8876,7 +9118,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8947,7 +9189,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9020,7 +9262,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 3,
+      "daysOnMarket": 4,
       "firstSeen": "2026-11-27",
       "priceHistory": [
         {
