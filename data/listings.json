@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:00:38.986Z",
+  "generatedAt": "2026-12-01T09:44:05.256Z",
   "source": "alerts",
   "listings": [
     {
@@ -278,6 +278,82 @@
         "priceText": "$1,500,000 - $1,590,000",
         "inputVersion": 2
       }
+    },
+    {
+      "id": "rea-r18bwwp9",
+      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_Jjp3G518G3NUiEJ25CyeT6lODH084x5xdvNPZCZGzAKhxFKCZCfMSLn-JvZYZbnNiwGtzrc3Fht47BHnCbZK7biMu0hDLLT2yCLYBvAtDiscQV2fIaY9zazcus9ve6mu6s97QKhFVwxbrd8tFqUiZlLheu7LdYkl6Vby_l5muER_Ay_dR4gUFML5sfbbfWbIX/4w7/Ybfs5AMBQxOsiDfoMVFPRg/h67/h001.eIKQfwHr84zME8SAgLBL1poLsFQtDpSNn_G71nPWgrs",
+      "urlIsRedirect": true,
+      "headline": null,
+      "address": "1 Adnunda Place, Beaumont SA 5066",
+      "suburb": "Beaumont",
+      "postcode": "5066",
+      "lat": -34.9460693,
+      "lng": 138.6561859,
+      "propertyType": null,
+      "bedrooms": 4,
+      "bathrooms": 1,
+      "carspaces": null,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "$1.798m",
+      "priceLow": 1798000,
+      "priceHigh": 1798000,
+      "saleMethod": "privateTreaty",
+      "auctionDate": null,
+      "photos": [
+        "https://i2.au.reastatic.net/80x80,gravity=north,quality=70/9e2a69108c4ee2054dcbb55360aad562178006a1e7507d77ef8d1b24f2cac44c/main.jpg"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 0,
+      "firstSeen": "2026-12-01",
+      "priceHistory": [
+        {
+          "date": "2026-12-01",
+          "priceText": "$1.798m",
+          "priceLow": 1798000,
+          "priceHigh": 1798000
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": "new",
+      "lastSeen": "2026-12-01",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "This 4-bedroom Beaumont residence is priced at $1.798m, which aligns closely with recent suburb medians between $1.76m and $1.88m. However, the home only provides a single bathroom and lacks details on land area, parking spaces, and property type. Without nearby comparable sales provided, the asking price appears reasonably aligned with broad suburb trends.",
+        "pros": [
+          "Four bedrooms accommodate family living requirements.",
+          "Asking price aligns with Beaumont median trends.",
+          "Fresh private treaty listing with zero days on market."
+        ],
+        "cons": [
+          "Only one bathroom for a four-bedroom home.",
+          "Land size and parking capacity are not disclosed.",
+          "No recent nearby sales provided to benchmark valuation."
+        ],
+        "fairValueLow": 1650000,
+        "fairValueHigh": 1850000,
+        "verdict": "Fair",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-12-01T09:44:05.256Z",
+        "priceText": "$1.798m",
+        "inputVersion": 2
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_Jjp3G518G3NUiEJ25CyeT6lODH084x5xdvNPZCZGzAKhxFKCZCfMSLn-JvZYZbnNiwGtzrc3Fht47BHnCbZK7biMu0hDLLT2yCLYBvAtDiscQV2fIaY9zazcus9ve6mu6s97QKhFVwxbrd8tFqUiZlLheu7LdYkl6Vby_l5muER_Ay_dR4gUFML5sfbbfWbIX/4w7/Ybfs5AMBQxOsiDfoMVFPRg/h68/h001.8lU5qvhwLPF1DZWWN3TidelsUIZ88lh6LQVlhUIiUco"
+        }
+      ]
     },
     {
       "id": "rea-r18n27el",

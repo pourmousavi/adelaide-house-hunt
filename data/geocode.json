@@ -15,6 +15,10 @@
     "lat": -34.9478088,
     "lng": 138.6300717
   },
+  "1 adnunda place beaumont sa 5066": {
+    "lat": -34.9460693,
+    "lng": 138.6561859
+  },
   "1 fowlers road glenunga": {
     "lat": -34.9563262,
     "lng": 138.6409763
@@ -199,6 +203,10 @@
     "lng": 138.6597583
   },
   "14 montpelier street parkside": {
+    "lat": -34.9421366,
+    "lng": 138.6107393
+  },
+  "14 montpelier street parkside sa": {
     "lat": -34.9421366,
     "lng": 138.6107393
   },
@@ -442,11 +450,19 @@
     "lat": -34.9439138,
     "lng": 138.6564528
   },
+  "2006 421 king william street adelaide sa 5000": {
+    "lat": -34.934972,
+    "lng": 138.6000268
+  },
   "205 5 harriet lucy drive glenside": {
     "lat": -34.9410794,
     "lng": 138.6265839
   },
   "21 ailsa street fullarton": {
+    "lat": -34.9516229,
+    "lng": 138.6302076
+  },
+  "21 ailsa street fullarton sa": {
     "lat": -34.9516229,
     "lng": 138.6302076
   },
@@ -1104,6 +1120,10 @@
     "lat": -34.9487488,
     "lng": 138.6343035
   },
+  "79 statenborough street erindale sa 5066": {
+    "lat": -34.9297364,
+    "lng": 138.6617767
+  },
   "7a avenue road frewville": {
     "lat": -34.9486188,
     "lng": 138.6305535
@@ -1159,6 +1179,10 @@
   "80 cheltenham street malvern": {
     "lat": -34.9596685,
     "lng": 138.6115853
+  },
+  "805 104 north terrace adelaide sa 5000": {
+    "lat": -34.9220994,
+    "lng": 138.5951715
   },
   "805 9 banksia street glenside": {
     "lat": -34.9456974,
