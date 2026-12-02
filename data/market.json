@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-01T09:44:05.256Z",
+  "generatedAt": "2026-12-02T05:35:39.818Z",
   "model": "gemini-flash-latest",
-  "headline": "Elevated borrowing costs and tight turnover cloud outlook for Adelaide's eastern suburbs",
-  "outlook": "Adelaide's eastern suburbs present a mixed picture of premium pricing, tight turnaround times, and significant macroeconomic pressure. In 2026 to date, median sale prices remain high across Linden Park ($1,950,000), Glenunga ($2,271,111), Beaumont ($1,885,000), St Georges ($2,060,000), and Toorak Gardens ($2,920,000), while Tusmore has softened to $2,050,000 from $2,378,190 in 2025. Current listing data reveals an active stock of 131 properties moving swiftly with a median of 8 days on market and only 4 price reductions. However, these localized conditions exist alongside heavy headwinds: the RBA cash rate sits at 4.85% following steady increases through 2026, prevailing mortgage rates are 6.2%, CPI inflation is uncomfortably high at 3.9%, and unemployment is at 4.9%. Because transaction counts across several of these suburbs remain relatively thin (ranging between 8 and 28 sales across three quarters of 2026) and simple cash rate model bands range widely between 3.41% and 5.83% over the next four quarters, future price trajectories in these suburbs remain highly uncertain.",
-  "timing": "For a family evaluating when to enter these eastern suburbs, purchasing should be dictated by household borrowing headroom and personal readiness rather than trying to anticipate market movements. With properties selling in a rapid 8 median days on market, buyers must be fully prepared to act if a suitable home arises, but must not overextend. Debt servicing costs are substantial at 6.2% mortgage rates, and central bank commentary continues to warn of further economic pain and potential unemployment increases. Families should stress-test their finances against the upper boundary of cash rate projections (which reaches up to 5.83% in 2027) before committing, and consider taking a measured approach if household buffers cannot comfortably absorb higher ongoing repayments.",
+  "headline": "Elevated borrowing costs and tight eastern suburbs stock demand cautious budgeting for family buyers",
+  "outlook": "Purchasing a family home across Adelaide's eastern suburbs—such as Linden Park ($1.95m median in 2026), Glenunga ($2.27m), Tusmore ($2.05m), Toorak Gardens ($2.92m), St Georges ($2.06m), and Beaumont ($1.89m)—requires managing substantial capital outlays alongside restrictive monetary policy. The RBA cash rate sits at 4.85% following tightening throughout 2026, keeping mortgage rates near 6.20%. While headline commentary notes slowing broader economic growth, persistent inflation (CPI at 3.9%) and RBA concerns over ingrained inflation mean rate cuts are neither imminent nor guaranteed; model projections keep the cash rate near 4.80% across the next four quarters with a wide uncertainty band (3.41% to 5.83% by September 2027). On the ground, prime eastern suburbs stock remains tightly contested, reflected by a low median days on market of just 9 days across current active listings. However, some areas like Tusmore have seen medians soften from 2025 levels ($2.38m down to $2.05m), underscoring that prestige markets can see choppy quarterly pricing when borrowing capacities are stretched.",
+  "timing": "For a family seeking a long-term home, timing should be guided by household borrowing safety buffers rather than trying to anticipate the interest rate cycle. Market conditions present mixed signals: rapid turnover (9 median days on market) indicates healthy localized demand, yet higher unemployment (4.9%) and restricted borrowing power could temper price growth or prompt selective price adjustments (4 current listings have recorded price cuts). If your financing is stress-tested against potential rate increases above current mortgage rates, transacting when an appropriate home arises in your target school zones is reasonable. If borrowing capacity is tight, maintaining patience and watching how the market absorbs current rate levels into early 2027 may provide clearer transaction signals without the risk of overextending.",
   "risks": [
-    "Mortgage rates sitting at 6.2% alongside upside cash rate forecast risks that reach as high as 5.83% by September 2027.",
-    "Macroeconomic strain reflected in recession warnings, reduced investor activity, and central bank signals that unemployment (now 4.9%) may increase.",
-    "Potential volatility in suburb price benchmarks driven by low annual sales volumes (e.g., 8 sales in Tusmore and 12 in Toorak Gardens across three quarters in 2026).",
-    "Persistent consumer price inflation at 3.9%, continuing to squeeze household budgets."
+    "Mortgage rate vulnerability if inflation persists and the RBA lifts the cash rate towards upper forecast bounds (5.59%–5.83% in 2027)",
+    "High debt burden when transacting at eastern suburb price points ($1.88m to $2.92m medians) under a 6.20% prevailing mortgage rate",
+    "Rising unemployment (currently 4.9%) and broader macroeconomic slowdown weighing on high-end buyer sentiment",
+    "Low sales volumes in premium suburbs (e.g., 8 sales in Tusmore, 12 in Toorak Gardens in 2026) creating price volatility and appraisal risks"
   ],
   "watch": [
-    "RBA cash rate policy updates, monitoring whether rates track toward the 4.80% 4-quarter projection or deviate toward forecast bounds.",
-    "CPI trajectory against the 4-quarter forecast of 3.36% (with an uncertainty range of 1.69% to 5.02%).",
-    "Local listing metrics, notably shifts in the median 8 days on market and any rise in the 4 currently discounted listings.",
-    "South Australian labor market indicators, specifically if the unemployment rate rises above 4.9%."
+    "RBA cash rate determinations and guidance on whether policy has reached its terminal peak",
+    "Quarterly CPI trajectory toward the 2–3% target band against our 3.36% 4-quarter forecast",
+    "Shifts in median days on market (currently 9 days) and frequency of listing price reductions",
+    "Transaction volumes and clearing levels in key eastern school zones heading into early 2027"
   ],
   "disclaimer": "Not financial advice."
 }
