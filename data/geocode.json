@@ -218,6 +218,10 @@
     "lat": -34.9582115,
     "lng": 138.6349229
   },
+  "1407 104 north terrace adelaide sa 5000": {
+    "lat": -34.9220994,
+    "lng": 138.5951715
+  },
   "141b young street parkside": {
     "lat": -34.9440429,
     "lng": 138.6167885
@@ -369,6 +373,10 @@
   "19a woodcroft avenue st georges sa": {
     "lat": -34.9518185,
     "lng": 138.6451918
+  },
+  "1a howard court glen osmond sa": {
+    "lat": -34.963872,
+    "lng": 138.6471029
   },
   "1b hewitt ave linden park": {
     "lat": -34.9477406,
@@ -562,6 +570,10 @@
     "lat": -34.9487587,
     "lng": 138.6651453
   },
+  "28 union street beulah park sa 5067": {
+    "lat": -34.9193472,
+    "lng": 138.6424381
+  },
   "29 dunks street parkside": {
     "lat": -34.945442,
     "lng": 138.6085927
@@ -621,6 +633,10 @@
   "3 6 flemington street frewville sa 5063": {
     "lat": -34.9461993,
     "lng": 138.6298576
+  },
+  "3 6 hollard street frewville sa 5063": {
+    "lat": -34.9478088,
+    "lng": 138.6300717
   },
   "3 evelyn court beaumont": {
     "lat": -34.9480265,
@@ -1239,6 +1255,14 @@
   "92 220 greenhill road eastwood": {
     "lat": -34.9406657,
     "lng": 138.6231788
+  },
+  "92 hewitt avenue toorak gardens sa": {
+    "lat": -34.9282785,
+    "lng": 138.6371128
+  },
+  "92 hewitt avenue toorak gardens sa 5065": {
+    "lat": -34.9282785,
+    "lng": 138.6371128
   },
   "94 100 mount barker road leawood gardens": {
     "lat": -34.9700417,
