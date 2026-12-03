@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:35:01.810Z",
+  "generatedAt": "2026-12-03T10:02:20.764Z",
   "source": "alerts",
   "listings": [
     {
@@ -581,21 +581,21 @@
       "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_srQx6rbaeLJYst2TDepr5xsN_6Op2egTdvopPLPaZZwRyGLcviYa8isIPBN0IjSBGdwlviZaqv4UKaWhA_x_AGmRD-uDPXfKOgq20SUFJTfCwcen0HLJU0CBETWe4LQEqmrkritHqUbuVcgP1oP5b8nBK41DghrJonHG3xPRdE-azo0R_ySD8-trj08ho3g/4w1/3fgxD6pISEa-YQF4w2oBwQ/h91/h001.hZpmvZuQ9uFJSChlXwHeB8GO-WTo9ZIbweO7Gjd6ZCI",
       "urlIsRedirect": true,
       "headline": null,
-      "address": "12 Sherwood Terrace, Glen Osmond SA",
-      "suburb": "Glen Osmond",
+      "address": "10/463 Portrush Road, Glenside SA",
+      "suburb": "Glenside",
       "postcode": "5063",
-      "lat": -34.9555664,
-      "lng": 138.6554508,
+      "lat": -34.9432413,
+      "lng": 138.6422634,
       "propertyType": null,
-      "bedrooms": 4,
-      "bathrooms": 2,
-      "carspaces": 2,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "carspaces": 1,
       "landArea": null,
       "buildingArea": null,
-      "priceText": "$920,000",
+      "priceText": "Auction 12pm Sat 12th Dec | $920,000",
       "priceLow": 920000,
       "priceHigh": 920000,
-      "saleMethod": "privateTreaty",
+      "saleMethod": "auction",
       "auctionDate": null,
       "photos": [
         "https://bucket-api.domain.com.au/v1/bucket/image/2021355404_1_1_261125_020652-w4239-h2826"
@@ -623,6 +623,12 @@
           "priceText": "$920,000",
           "priceLow": 920000,
           "priceHigh": 920000
+        },
+        {
+          "date": "2026-12-03",
+          "priceText": "Auction 12pm Sat 12th Dec | $920,000",
+          "priceLow": 920000,
+          "priceHigh": 920000
         }
       ],
       "salesHistory": [],
@@ -634,28 +640,27 @@
       ],
       "status": "active",
       "alertKind": "new",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-03",
       "origin": "rea",
       "via": "alerts",
       "ai": {
-        "summary": "This Glen Osmond home provides 4 bedrooms, 2 bathrooms, and 2 car spaces at an asking price of $920,000. It sits substantially below the suburb's 2025 median of $1,614,500 and 2026 median of $2,107,500. While two price adjustments occurred in six days, the low entry price warrants immediate verification of title and condition.",
+        "summary": "This two-bedroom, one-bathroom unit is situated on busy Portrush Road with an asking auction guide of $920,000. While offering entry into desirable school zones, the high guide for a two-bedroom unit on an arterial road and three price revisions in eight days indicate challenging buyer interest.",
         "pros": [
-          "Substantial 4-bedroom, 2-bathroom family layout",
-          "Asking price sits well below suburb median",
-          "Two dedicated car spaces",
-          "Short commute to local schools"
+          "Positioned within high-demand eastern school zones",
+          "Low-maintenance layout suitable for smaller households"
         ],
         "cons": [
-          "Two price changes within six days",
-          "Land size not disclosed",
-          "Requires due diligence to confirm condition"
+          "Situated on heavily trafficked Portrush Road",
+          "Only two bedrooms and one bathroom",
+          "Three price changes in eight days",
+          "Land size is not disclosed"
         ],
-        "fairValueLow": 1400000,
-        "fairValueHigh": 1800000,
-        "verdict": "Strong value",
+        "fairValueLow": 760000,
+        "fairValueHigh": 870000,
+        "verdict": "Overpriced",
         "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-30T21:00:38.986Z",
-        "priceText": "$920,000",
+        "generatedAt": "2026-12-03T10:02:20.764Z",
+        "priceText": "Auction 12pm Sat 12th Dec | $920,000",
         "inputVersion": 2
       },
       "alsoAt": [
@@ -1172,20 +1177,20 @@
       "id": "rea-r1t8z42h",
       "url": null,
       "headline": null,
-      "address": "2/18 Birdwood Avenue, Frewville SA",
-      "suburb": "Frewville",
+      "address": "2 Gulfview Avenue, St Georges SA",
+      "suburb": "St Georges",
       "postcode": null,
-      "lat": -34.9474838,
-      "lng": 138.6310115,
+      "lat": -34.9495311,
+      "lng": 138.6503454,
       "propertyType": null,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "carspaces": 1,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "carspaces": 2,
       "landArea": null,
       "buildingArea": null,
-      "priceText": "$1.798m - $1.958m",
-      "priceLow": 1798000,
-      "priceHigh": 1958000,
+      "priceText": "$990,000",
+      "priceLow": 990000,
+      "priceHigh": 990000,
       "saleMethod": "privateTreaty",
       "auctionDate": null,
       "photos": [
@@ -1208,6 +1213,12 @@
           "priceText": "$1.798m - $1.958m",
           "priceLow": 1798000,
           "priceHigh": 1958000
+        },
+        {
+          "date": "2026-12-03",
+          "priceText": "$990,000",
+          "priceLow": 990000,
+          "priceHigh": 990000
         }
       ],
       "salesHistory": [],
@@ -1219,27 +1230,28 @@
       ],
       "status": "active",
       "alertKind": null,
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-03",
       "origin": "rea",
       "via": "alerts",
       "ai": {
-        "summary": "This listing shares an address with an identical unit advertised at roughly a quarter of the price, yet asks near the full suburb median of $1.8m to $2.0m. Paying detached-house prices for a two-bedroom, one-bathroom dwelling with unspecified land is not justified based on the provided data. This is heavily overpriced unless massive development potential or unstated land is included.",
+        "summary": "Offering three bedrooms, two bathrooms, and two car spaces, this home is priced at $990,000 in a suburb with a median exceeding $2,000,000. While the pricing appears very attractive for family buyers in St Georges, note the presence of an identical address listed at a higher price.",
         "pros": [
-          "Frewville offers close proximity to schools",
-          "Includes one car parking space"
+          "Three bedrooms and two bathrooms suit families",
+          "Asking price sits well below suburb median",
+          "Prestigious St Georges school catchment location",
+          "Accommodates two vehicles securely"
         ],
         "cons": [
-          "Severely overpriced for a two-bedroom dwelling",
-          "Asking price matches full detached homes",
-          "Conflicting duplicate listing exists at lower price",
-          "Limited single bathroom configuration"
+          "Land size is not specified",
+          "Conflicting listing active at higher price",
+          "Two price changes within nine days"
         ],
-        "fairValueLow": 480000,
-        "fairValueHigh": 550000,
-        "verdict": "Overpriced",
+        "fairValueLow": 1050000,
+        "fairValueHigh": 1250000,
+        "verdict": "Strong value",
         "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-26T18:16:17.928Z",
-        "priceText": "$1.798m - $1.958m",
+        "generatedAt": "2026-12-03T10:02:20.764Z",
+        "priceText": "$990,000",
         "inputVersion": 2
       }
     },
@@ -1391,6 +1403,81 @@
       }
     },
     {
+      "id": "rea-r222rge",
+      "url": null,
+      "headline": null,
+      "address": "7A Elinor Terrace, Glen Osmond SA",
+      "suburb": "Glen Osmond",
+      "postcode": null,
+      "lat": -34.9602691,
+      "lng": 138.6455529,
+      "propertyType": null,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "carspaces": 3,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "Contact Agent",
+      "priceLow": null,
+      "priceHigh": null,
+      "saleMethod": null,
+      "auctionDate": null,
+      "photos": [
+        "https://bucket-api.domain.com.au/v1/bucket/image/2021304798_1_1_261105_045522-w4500-h3000"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 0,
+      "firstSeen": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-12-03",
+          "priceText": "Contact Agent",
+          "priceLow": null,
+          "priceHigh": null
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": null,
+      "lastSeen": "2026-12-03",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "The asking price is not disclosed for this three-bedroom, one-bathroom property on Elinor Terrace. Based on Glen Osmond's recent median price trend ranging between $1.6M and $2.1M, a wide valuation range is estimated reflecting its single-bathroom configuration and unknown land parcel.",
+        "pros": [
+          "Excellent access to targeted school catchments",
+          "Ample parking with three vehicle spaces",
+          "Located in quiet residential street"
+        ],
+        "cons": [
+          "Price is not disclosed",
+          "Only one bathroom for three bedrooms",
+          "Land size is not provided"
+        ],
+        "fairValueLow": 1150000,
+        "fairValueHigh": 1500000,
+        "verdict": "Worth inspecting",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-12-03T10:02:20.764Z",
+        "priceText": "Contact Agent",
+        "inputVersion": 2
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": null
+        }
+      ]
+    },
+    {
       "id": "rea-r2h3pza",
       "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JjbY430IQBCSDRYanHTuYzvcib7Irp_Tuqm3bEipPClzxx2gg6b162QhIlNFL8PU5JEnPA-qaIPd8cCIh3C-jkw1YeR8SlxWewJVuqe1dZbR6sVn5C2GVcvIHcdpvjpBDwWiZljWHSZT5j5BHYW65zOnqAwQUEjrSRis75LWd6f25x6zFoP4jiaI9_F1-YzMm/4w1/3fgxD6pISEa-YQF4w2oBwQ/h99/h001.yfCy_F6JhdcyPF9c_nSTv8B8vO9PWH9f3xK2uJprHgA",
       "urlIsRedirect": true,
@@ -1456,75 +1543,6 @@
         "model": "gemini-flash-latest",
         "generatedAt": "2026-11-25T18:33:16.663Z",
         "priceText": "EOI - By 5PM Tuesday 15th December, USP",
-        "inputVersion": 2
-      }
-    },
-    {
-      "id": "rea-r3pimhn",
-      "url": null,
-      "headline": null,
-      "address": "7A Elinor Terrace, Glen Osmond SA",
-      "suburb": "Glen Osmond",
-      "postcode": null,
-      "lat": -34.9602691,
-      "lng": 138.6455529,
-      "propertyType": null,
-      "bedrooms": 3,
-      "bathrooms": 1,
-      "carspaces": 3,
-      "landArea": null,
-      "buildingArea": null,
-      "priceText": "Best Offers By 7th Dec @ 3pm (USP)",
-      "priceLow": null,
-      "priceHigh": null,
-      "saleMethod": null,
-      "auctionDate": null,
-      "photos": [
-        "https://bucket-api.domain.com.au/v1/bucket/image/2021340390_1_1_261119_011303-w6000-h4000"
-      ],
-      "description": "",
-      "features": [],
-      "dateListed": null,
-      "daysOnMarket": 9,
-      "firstSeen": "2026-11-24",
-      "priceHistory": [
-        {
-          "date": "2026-11-24",
-          "priceText": "Best Offers By 7th Dec @ 3pm (USP)",
-          "priceLow": null,
-          "priceHigh": null
-        }
-      ],
-      "salesHistory": [],
-      "inspections": [],
-      "agents": [],
-      "zones": [
-        "Linden Park Primary School",
-        "Glenunga International High School"
-      ],
-      "status": "active",
-      "alertKind": null,
-      "lastSeen": "2026-11-24",
-      "origin": "rea",
-      "via": "alerts",
-      "ai": {
-        "summary": "The asking price for this three-bedroom, one-bathroom home is not disclosed, being offered by best offers. Glen Osmond medians have climbed from $1.61M in 2025 to $2.11M in 2026 across recent sales. Without disclosed pricing or land area, fair value should be estimated broadly based on modest single-bathroom specifications.",
-        "pros": [
-          "Three car spaces available",
-          "Family-friendly three-bedroom configuration",
-          "Located in high-demand Glen Osmond"
-        ],
-        "cons": [
-          "Price is not disclosed by the vendor",
-          "Only one bathroom for three bedrooms",
-          "Land size and building type not provided"
-        ],
-        "fairValueLow": 1150000,
-        "fairValueHigh": 1450000,
-        "verdict": "Worth inspecting",
-        "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-24T19:26:17.119Z",
-        "priceText": "Best Offers By 7th Dec @ 3pm (USP)",
         "inputVersion": 2
       }
     },
@@ -1597,6 +1615,89 @@
         "priceText": "$610,000",
         "inputVersion": 2
       }
+    },
+    {
+      "id": "rea-r41esg6",
+      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JjbY430IQBCSDRYanHTuYzsvQD5H8jCotU5Q0S05tofL2YrwmRmQ3eQiJDBdvznAsuZL44HJQuW_iWKn0u9ccE1_RInTE1CH9eiX5iwEhgx2Wd4d1o0Hm6DVUj3USaaCnHGXMMcnpalMxRdnMrpeFrXqkFfGoVdwZavpXlgbRNbuIpweBP4R44BOKeMtNp4G0/4w9/cwDxEKTRSrWfElaMvAPsQw/h140/h001.NIGijZTNdREGiBThObHk0lEtHtZw9UJbe3_IO1IO_UI",
+      "urlIsRedirect": true,
+      "headline": null,
+      "address": "2 Gulfview Avenue, St Georges SA 5064",
+      "suburb": "St Georges",
+      "postcode": "5064",
+      "lat": -34.9495311,
+      "lng": 138.6503454,
+      "propertyType": null,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "carspaces": 2,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "$1.05m",
+      "priceLow": 1050000,
+      "priceHigh": 1050000,
+      "saleMethod": "privateTreaty",
+      "auctionDate": null,
+      "photos": [
+        "https://i2.au.reastatic.net/80x80,gravity=north,quality=70/7d52a82c9c5289bdaa84c050c5d53816f6705d949c1a701466a657626a07c749/main.jpg"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 0,
+      "firstSeen": "2026-12-03",
+      "priceHistory": [
+        {
+          "date": "2026-12-03",
+          "priceText": "Auction 12pm Sat 12th Dec | $920,000",
+          "priceLow": 920000,
+          "priceHigh": 920000
+        },
+        {
+          "date": "2026-12-03",
+          "priceText": "$1.05m",
+          "priceLow": 1050000,
+          "priceHigh": 1050000
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": "new",
+      "lastSeen": "2026-12-03",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "This three-bedroom, two-bathroom home in St Georges is marketed at $1,050,000, well below the suburb's median price of over $2,060,000. It presents an appealing option for family school zoning, though buyers should verify details given the competing $990,000 record at this address.",
+        "pros": [
+          "Priced substantially under the St Georges median",
+          "Three bedrooms with two complete bathrooms",
+          "Prime location for targeted school zones",
+          "Provides two designated parking spaces"
+        ],
+        "cons": [
+          "Land dimensions are not disclosed",
+          "Duplicate listing creates pricing ambiguity",
+          "Price recently adjusted upward"
+        ],
+        "fairValueLow": 1050000,
+        "fairValueHigh": 1250000,
+        "verdict": "Worth inspecting",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-12-03T10:02:20.764Z",
+        "priceText": "$1.05m",
+        "inputVersion": 2
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JjbY430IQBCSDRYanHTuYzsvQD5H8jCotU5Q0S05tofL2YrwmRmQ3eQiJDBdvznAsuZL44HJQuW_iWKn0u9ccE1_RInTE1CH9eiX5iwEhgx2Wd4d1o0Hm6DVUj3USaaCnHGXMMcnpalMxRdnMrpeFrXqkFfGoVdwZavpXlgbRNbuIpweBP4R44BOKeMtNp4G0/4w9/cwDxEKTRSrWfElaMvAPsQw/h139/h001.QXfhl2xgIhfowyEtyhKtNMM7xw_xaLKvxpYRhMYed-g"
+        }
+      ]
     },
     {
       "id": "rea-r7t6nwo",
@@ -1682,9 +1783,9 @@
       "carspaces": 3,
       "landArea": null,
       "buildingArea": null,
-      "priceText": "$1,100,000",
-      "priceLow": 1100000,
-      "priceHigh": 1100000,
+      "priceText": "$990,000",
+      "priceLow": 990000,
+      "priceHigh": 990000,
       "saleMethod": "privateTreaty",
       "auctionDate": null,
       "photos": [
@@ -1701,6 +1802,12 @@
           "priceText": "$1,100,000",
           "priceLow": 1100000,
           "priceHigh": 1100000
+        },
+        {
+          "date": "2026-12-03",
+          "priceText": "$990,000",
+          "priceLow": 990000,
+          "priceHigh": 990000
         }
       ],
       "salesHistory": [],
@@ -1712,28 +1819,27 @@
       ],
       "status": "active",
       "alertKind": null,
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-12-03",
       "origin": "rea",
       "via": "alerts",
       "ai": {
-        "summary": "Offering four bedrooms, two bathrooms, and three car spaces, this Glenside property has an asking price of $1,100,000. This is substantially beneath Glenside's median sales trend of $1.85M in 2025 and $2.02M in 2026. Assuming standard residential condition, it provides remarkable value for a family seeking access to nearby schools.",
+        "summary": "This four-bedroom, two-bathroom family home with three parking spots is asking $990,000 in Glenside, where the median price sits at $1.85M–$2.02M. This price point represents exceptional value for a family home in this zone, warranting prompt investigation into contract terms and property condition.",
         "pros": [
-          "Generous four bedrooms and two bathrooms",
+          "Substantial four-bedroom, two-bathroom family layout",
           "Asking price far below Glenside median",
-          "Three parking spaces available",
-          "Prime location close to desired schools"
+          "Three dedicated vehicle parking spaces",
+          "Convenient access to top-tier schools"
         ],
         "cons": [
-          "Land size is not stated",
-          "Property type is undisclosed",
-          "Elevated mortgage rates increase repayment burden"
+          "Land size is not disclosed",
+          "Unusually low price may indicate issues"
         ],
         "fairValueLow": 1350000,
         "fairValueHigh": 1650000,
         "verdict": "Strong value",
         "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-24T19:26:17.119Z",
-        "priceText": "$1,100,000",
+        "generatedAt": "2026-12-03T10:02:20.764Z",
+        "priceText": "$990,000",
         "inputVersion": 2
       },
       "alsoAt": [
@@ -1744,12 +1850,13 @@
       ]
     },
     {
-      "id": "rea-rbqk1ri",
-      "url": null,
+      "id": "rea-rdvylgv",
+      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JIUrknRDgQ2HElw3zGaQAlaGyvzq9KsTKhBZ-OYGr4EOluIYlzPjZHtqS10D-MaugXpSa8EEHMciE5GYNNT1M7TKOx7T86ia9hmYab5PDsZwQ_iSKT2BUXfPK2GptzRdUCgGIbK2VB3DAKK3N-tzWgVj6hI2xyvN_DnFSmcE_GvpbzmjA1izh1-jdwjEwJokO/4w9/cwDxEKTRSrWfElaMvAPsQw/h154/h001.ed0JwmiAx9P0YRSKw8k32L81oOzfAae2iR54FsSBwOE",
+      "urlIsRedirect": true,
       "headline": null,
-      "address": "1A Howard Court, Glen Osmond SA",
+      "address": "1A Howard Court, Glen Osmond SA 5064",
       "suburb": "Glen Osmond",
-      "postcode": null,
+      "postcode": "5064",
       "lat": -34.963872,
       "lng": 138.6471029,
       "propertyType": null,
@@ -1758,25 +1865,25 @@
       "carspaces": 2,
       "landArea": null,
       "buildingArea": null,
-      "priceText": "Auction | Monday 21st Dec @ 7pm USP",
-      "priceLow": null,
-      "priceHigh": null,
-      "saleMethod": "auction",
+      "priceText": "$475,000 - $495,000",
+      "priceLow": 475000,
+      "priceHigh": 495000,
+      "saleMethod": "privateTreaty",
       "auctionDate": null,
       "photos": [
-        "https://bucket-api.domain.com.au/v1/bucket/image/2021372594_1_1_261202_063429-w1536-h1024"
+        "https://i2.au.reastatic.net/80x80,gravity=north,quality=70/28904138cb55c8a1ec23d6cc0dcbd83470dd76b03c612b90a80ec06c35b490ef/main.jpg"
       ],
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 1,
-      "firstSeen": "2026-12-02",
+      "daysOnMarket": 0,
+      "firstSeen": "2026-12-03",
       "priceHistory": [
         {
-          "date": "2026-12-02",
-          "priceText": "Auction | Monday 21st Dec @ 7pm USP",
-          "priceLow": null,
-          "priceHigh": null
+          "date": "2026-12-03",
+          "priceText": "$475,000 - $495,000",
+          "priceLow": 475000,
+          "priceHigh": 495000
         }
       ],
       "salesHistory": [],
@@ -1787,37 +1894,30 @@
         "Glenunga International High School"
       ],
       "status": "active",
-      "alertKind": null,
-      "lastSeen": "2026-12-02",
+      "alertKind": "new",
+      "lastSeen": "2026-12-03",
       "origin": "rea",
       "via": "alerts",
       "ai": {
-        "summary": "This two-bedroom property in Glen Osmond is heading to auction without a disclosed price guide. While suburb median prices sit between $1.6M and $2.1M, a two-bedroom dwelling will sit well below those figures. Given the absence of local comparable sales and unspecified land dimensions, an inspection is recommended to assess family suitability.",
+        "summary": "This two-bedroom, one-bathroom home in Glen Osmond is listed between $475,000 and $495,000, representing an accessible entry point near sought-after school zones. However, the compact two-bedroom layout offers restricted space for family living, and property type and land area are not specified. In the absence of nearby comparable sales, the guide appears reasonable relative to typical entry-level pricing for the area.",
         "pros": [
-          "Includes two dedicated car spaces",
-          "Desirable Glen Osmond location",
-          "Fresh to market with one day listed"
+          "Affordable price point for Glen Osmond",
+          "Two designated car spaces provided",
+          "Located near high-demand eastern school zones"
         ],
         "cons": [
-          "Price guide is undisclosed prior to auction",
-          "Land size and building type are unspecified",
-          "No recent comparable sales available",
-          "Two bedrooms may limit growing family needs"
+          "Two bedrooms provide limited space for families",
+          "Land size and dwelling type are unspecified",
+          "No recent comparable sales data provided"
         ],
-        "fairValueLow": 550000,
-        "fairValueHigh": 950000,
-        "verdict": "Worth inspecting",
+        "fairValueLow": 450000,
+        "fairValueHigh": 520000,
+        "verdict": "Fair",
         "model": "gemini-flash-latest",
-        "generatedAt": "2026-12-02T16:35:01.810Z",
-        "priceText": "Auction | Monday 21st Dec @ 7pm USP",
+        "generatedAt": "2026-12-03T10:02:20.764Z",
+        "priceText": "$475,000 - $495,000",
         "inputVersion": 2
-      },
-      "alsoAt": [
-        {
-          "origin": "rea",
-          "url": null
-        }
-      ]
+      }
     },
     {
       "id": "rea-rhcci1l",
@@ -1895,6 +1995,82 @@
           "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JIUrknRDgQ2HElw3zGaQAlTGO3I0BO5TTjlx8RbQpRlN_3CdtbJ4MVAqE_ZQ4SANKSOjkGGAxJtTq-0VcPFX6UYosENsggoe5lA7BPrr-Kn7ri8ux2rdQvhVFw_k2jQhvTptrw0ndK3ebtGeoOWjuqUIclgOLEpaEn99rnoHwnvBHQ4nBXOcZJeW8LwLDQsRC/4w6/56O_feelQ1CZn7ul0qAW-g/h44/h001.WV4f5GM09y3Mi_bEI659MtJg6qm7APQlQXw7bxmm9xA"
         }
       ]
+    },
+    {
+      "id": "rea-rpay0uz",
+      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdWlySVR8d_HefEp-HlA7hyH0SDeAQYmpgajt7GzLnyKwkE24FrQpztlgvew1q1ZsNKugH-q7C1VU5wzU7O-J_HOOTUyIhPSrHdIpCAPmUmbrDi_27OWCDsovNbnZg9bPI50IvOLxoDRomrJXmu_X4-dTF1OH46TNJXFuKR6wdrukXQI4vp-lF6qYMjQSLoc7nPtdX85XABPr7sSZZLb0OKD/4w9/cwDxEKTRSrWfElaMvAPsQw/h147/h001.47S-pRPSaAjXC4kD5ziPtFTndrNQHKDUPo0E7evFID4",
+      "urlIsRedirect": true,
+      "headline": null,
+      "address": "10/463 Portrush Road, Glenside SA 5065",
+      "suburb": "Glenside",
+      "postcode": "5065",
+      "lat": -34.9432413,
+      "lng": 138.6422634,
+      "propertyType": null,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "carspaces": 2,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "$1.05m",
+      "priceLow": 1050000,
+      "priceHigh": 1050000,
+      "saleMethod": "privateTreaty",
+      "auctionDate": null,
+      "photos": [
+        "https://i2.au.reastatic.net/80x80,gravity=north,quality=70/b9f838b817e2a0f339b87ed31fb087296a4d98d9e047c79e32642c0e1e5835ba/main.jpg"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 1,
+      "firstSeen": "2026-12-02",
+      "priceHistory": [
+        {
+          "date": "2026-12-02",
+          "priceText": "Auction | Monday 21st Dec @ 7pm USP",
+          "priceLow": null,
+          "priceHigh": null
+        },
+        {
+          "date": "2026-12-03",
+          "priceText": "$1.05m",
+          "priceLow": 1050000,
+          "priceHigh": 1050000
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": "new",
+      "lastSeen": "2026-12-03",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "Positioned on busy Portrush Road, this two-bedroom, one-bathroom property carries a high asking price of $1,050,000. The layout provides tight accommodation for a family, and no land size or specific building features are detailed to justify the figure. Without comparable unit sales supporting this valuation, the property appears heavily priced for a two-bedroom dwelling.",
+        "pros": [
+          "Sought-after Glenside address near preferred schools",
+          "Two off-street parking spaces included"
+        ],
+        "cons": [
+          "High asking price for two bedrooms",
+          "Located directly on busy Portrush Road arterial",
+          "Two bedrooms limit family living suitability",
+          "Land size and building type are undisclosed"
+        ],
+        "fairValueLow": 700000,
+        "fairValueHigh": 850000,
+        "verdict": "Overpriced",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-12-03T10:02:20.764Z",
+        "priceText": "$1.05m",
+        "inputVersion": 2
+      }
     },
     {
       "id": "rea-rr6zzxy",
