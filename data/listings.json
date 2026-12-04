@@ -1,7 +1,83 @@
 {
-  "generatedAt": "2026-12-03T20:52:07.584Z",
+  "generatedAt": "2026-12-04T10:30:20.267Z",
   "source": "alerts",
   "listings": [
+    {
+      "id": "rea-r11n3g6h",
+      "url": null,
+      "headline": null,
+      "address": "15 Holton Street, Glenside SA",
+      "suburb": "Glenside",
+      "postcode": null,
+      "lat": -34.9433021,
+      "lng": 138.6402071,
+      "propertyType": null,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "carspaces": 2,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "$2,820,000 - $3,102,000",
+      "priceLow": 2820000,
+      "priceHigh": 3102000,
+      "saleMethod": "privateTreaty",
+      "auctionDate": null,
+      "photos": [
+        "https://bucket-api.domain.com.au/v1/bucket/image/2021322369_1_1_261112_123706-w1920-h1280"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 0,
+      "firstSeen": "2026-11-24",
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "priceText": "$2,820,000 - $3,102,000",
+          "priceLow": 2820000,
+          "priceHigh": 3102000
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": null,
+      "lastSeen": "2026-12-04",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "This 3-bedroom, 2-bathroom home is asking between $2,820,000 and $3,102,000, which sits dramatically above Glenside's recent median price trend of approximately $1.85M to $2.02M. With no land size, property type, or features provided, there is no disclosed evidence supporting such a steep premium. Given the lack of details and high borrowing costs, the listing appears substantially overpriced relative to the available suburb data.",
+        "pros": [
+          "Offers three bedrooms, two bathrooms, and double parking",
+          "Located in the suburb of Glenside",
+          "Fresh listing with zero days on market"
+        ],
+        "cons": [
+          "Asking price significantly exceeds Glenside median trend",
+          "Land size and property type are undisclosed",
+          "No features or description provided to justify premium",
+          "High interest rate environment increases borrowing pressure"
+        ],
+        "fairValueLow": 1800000,
+        "fairValueHigh": 2150000,
+        "verdict": "Overpriced",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-12-04T10:30:20.267Z",
+        "priceText": "$2,820,000 - $3,102,000",
+        "inputVersion": 2
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": null
+        }
+      ]
+    },
     {
       "id": "rea-r12r4zy8",
       "url": null,
@@ -211,75 +287,6 @@
       }
     },
     {
-      "id": "rea-r17mx6rv",
-      "url": null,
-      "headline": null,
-      "address": "15 Holton Street, Glenside SA",
-      "suburb": "Glenside",
-      "postcode": null,
-      "lat": -34.9433021,
-      "lng": 138.6402071,
-      "propertyType": null,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "carspaces": 2,
-      "landArea": null,
-      "buildingArea": null,
-      "priceText": "$1,500,000 - $1,590,000",
-      "priceLow": 1500000,
-      "priceHigh": 1590000,
-      "saleMethod": "privateTreaty",
-      "auctionDate": null,
-      "photos": [
-        "https://bucket-api.domain.com.au/v1/bucket/image/2021278516_9_1_261027_055907-w7008-h4672"
-      ],
-      "description": "",
-      "features": [],
-      "dateListed": null,
-      "daysOnMarket": 10,
-      "firstSeen": "2026-11-24",
-      "priceHistory": [
-        {
-          "date": "2026-11-24",
-          "priceText": "$1,500,000 - $1,590,000",
-          "priceLow": 1500000,
-          "priceHigh": 1590000
-        }
-      ],
-      "salesHistory": [],
-      "inspections": [],
-      "agents": [],
-      "zones": [
-        "Linden Park Primary School",
-        "Glenunga International High School"
-      ],
-      "status": "active",
-      "alertKind": null,
-      "lastSeen": "2026-11-24",
-      "origin": "rea",
-      "via": "alerts",
-      "ai": {
-        "summary": "This Glenside residence features three bedrooms, two bathrooms, and double parking. The asking guide of $1,500,000 to $1,590,000 compares favorably against Glenside's median prices of $1.85M in 2025 and $2.02M in 2026. It presents an attractive entry point for families seeking this school zone.",
-        "pros": [
-          "Guide is below recent suburb median",
-          "Two bathrooms offer good family convenience",
-          "Double garage or carport included"
-        ],
-        "cons": [
-          "Land size is unlisted",
-          "Building condition and features not provided",
-          "Limited to three bedrooms"
-        ],
-        "fairValueLow": 1550000,
-        "fairValueHigh": 1750000,
-        "verdict": "Worth inspecting",
-        "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-24T19:26:17.119Z",
-        "priceText": "$1,500,000 - $1,590,000",
-        "inputVersion": 2
-      }
-    },
-    {
       "id": "rea-r18bwwp9",
       "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_Jjp3G518G3NUiEJ25CyeT6lODH084x5xdvNPZCZGzAKhxFKCZCfMSLn-JvZYZbnNiwGtzrc3Fht47BHnCbZK7biMu0hDLLT2yCLYBvAtDiscQV2fIaY9zazcus9ve6mu6s97QKhFVwxbrd8tFqUiZlLheu7LdYkl6Vby_l5muER_Ay_dR4gUFML5sfbbfWbIX/4w7/Ybfs5AMBQxOsiDfoMVFPRg/h67/h001.eIKQfwHr84zME8SAgLBL1poLsFQtDpSNn_G71nPWgrs",
       "urlIsRedirect": true,
@@ -354,75 +361,6 @@
           "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_Jjp3G518G3NUiEJ25CyeT6lODH084x5xdvNPZCZGzAKhxFKCZCfMSLn-JvZYZbnNiwGtzrc3Fht47BHnCbZK7biMu0hDLLT2yCLYBvAtDiscQV2fIaY9zazcus9ve6mu6s97QKhFVwxbrd8tFqUiZlLheu7LdYkl6Vby_l5muER_Ay_dR4gUFML5sfbbfWbIX/4w7/Ybfs5AMBQxOsiDfoMVFPRg/h68/h001.8lU5qvhwLPF1DZWWN3TidelsUIZ88lh6LQVlhUIiUco"
         }
       ]
-    },
-    {
-      "id": "rea-r18n27el",
-      "url": null,
-      "headline": null,
-      "address": "4 Leslie Street, Glen Osmond SA",
-      "suburb": "Glen Osmond",
-      "postcode": null,
-      "lat": -34.9628322,
-      "lng": 138.6484142,
-      "propertyType": null,
-      "bedrooms": 3,
-      "bathrooms": 1,
-      "carspaces": 4,
-      "landArea": null,
-      "buildingArea": null,
-      "priceText": "$1,200,000 - $1,300,000",
-      "priceLow": 1200000,
-      "priceHigh": 1300000,
-      "saleMethod": "privateTreaty",
-      "auctionDate": null,
-      "photos": [
-        "https://bucket-api.domain.com.au/v1/bucket/image/2021288629_1_1_261030_042734-w1920-h1280"
-      ],
-      "description": "",
-      "features": [],
-      "dateListed": null,
-      "daysOnMarket": 10,
-      "firstSeen": "2026-11-24",
-      "priceHistory": [
-        {
-          "date": "2026-11-24",
-          "priceText": "$1,200,000 - $1,300,000",
-          "priceLow": 1200000,
-          "priceHigh": 1300000
-        }
-      ],
-      "salesHistory": [],
-      "inspections": [],
-      "agents": [],
-      "zones": [
-        "Linden Park Primary School",
-        "Glenunga International High School"
-      ],
-      "status": "active",
-      "alertKind": null,
-      "lastSeen": "2026-11-24",
-      "origin": "rea",
-      "via": "alerts",
-      "ai": {
-        "summary": "Located in Glen Osmond, this property offers three bedrooms, four vehicle spaces, and a single bathroom. The asking range of $1.20M to $1.30M is positioned well below the suburb's recent medians of $1.61M to $2.10M. The single bathroom may limit family functionality, but the entry price is competitive.",
-        "pros": [
-          "Well below prevailing Glen Osmond medians",
-          "Ample four-vehicle parking capacity",
-          "Competitive entry price into the area"
-        ],
-        "cons": [
-          "Only one bathroom for three bedrooms",
-          "Land size not disclosed",
-          "Higher mortgage rates increase financing costs"
-        ],
-        "fairValueLow": 1350000,
-        "fairValueHigh": 1550000,
-        "verdict": "Worth inspecting",
-        "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-24T19:26:17.119Z",
-        "priceText": "$1,200,000 - $1,300,000",
-        "inputVersion": 2
-      }
     },
     {
       "id": "rea-r18nz2wb",

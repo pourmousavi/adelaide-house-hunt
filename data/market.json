@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-03T20:52:07.584Z",
+  "generatedAt": "2026-12-04T10:30:20.267Z",
   "model": "gemini-flash-latest",
-  "headline": "Adelaide Eastern Suburbs Face Macro Squeeze Against Resilient Local Demand and Tight Turnaround Times",
-  "outlook": "The established family markets of Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont present a divergent picture against tightening economic headwinds. At the macro level, the RBA cash rate sits at 4.85% following successive increases throughout 2026, pushing mortgage rates to roughly 6.2% amidst slowing growth and headline unemployment at 4.9%. Across these premium eastern enclaves, 2026 median values show elevated figures—ranging from $1.885m in Beaumont and $1.95m in Linden Park to $2.92m in Toorak Gardens—though trends are mixed, with Tusmore easing from $2.38m in 2025 to $2.05m across lower transaction volumes. On-the-ground competition appears swift with a median of just 11 days on market and minimal discounting (7 price cuts across 135 listings). However, broader financial conditions, persistent inflation at 3.9%, and forecast cash rates potentially peaking near 5.00% in mid-2027 create substantial uncertainty regarding future buyer borrowing capacity.",
-  "timing": "For a family purchasing a long-term primary residence, attempting to precisely time market inflections in tightly held suburbs is fraught with uncertainty. Low stock turnover and rapid sales cycles (11 days on market) mean that suitable family homes remain scarce, yet prospective buyers should not feel compelled to overextend in an environment where borrowing costs may rise further. With economic growth flirting with recession and interest rate forecasts retaining an upper band above 5.5%, families should stress-test finances against sustained mortgage rates above current levels and negotiate prudently. If an appropriate property aligns with school zones and family requirements within a conservative financial buffer, moving forward is reasonable, but waiting for clearer borrowing certainty is equally defensible given the softening observed in broader macroeconomic indicators.",
+  "headline": "Adelaide Eastern Suburbs Show Tight Supply and Elevated Prices Amid Severe Macro Headwinds and 4.85% Cash Rate",
+  "outlook": "Purchasing a family home across Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont currently involves navigating sharp divergence between macroeconomic pressure and tight local market conditions. Following five rate hikes in 2026 that lifted the cash rate to 4.85% and mortgage rates to 6.2%, broader economic headlines warn of coin-toss recession risks, steep job losses, and unemployment rising to 4.9%. In spite of these headwinds, Adelaide's premium eastern corridor displays resilient turnover speed, evidenced by a very brief median of 11 days on market and minimal discounting across active listings. However, price trajectories remain uncertain: while medians in Glenunga ($2.27m) and Toorak Gardens ($2.92m) have shown marked increases into 2026, others like Tusmore ($2.05m) and St Georges ($2.06m) have moderated or flattened on thin transaction volumes. Given wide forecast intervals for the cash rate (peaking potentially between 4.27% and 5.72% in 2027) and headline warnings that property market pain could extend into 2027, prospective buyers must recognize that historical resilience cannot guarantee future capital performance.",
+  "timing": "Rather than attempting to time an unpredictable market cycle, families should anchor their purchasing decisions to household balance sheet capacity and long-term accommodation needs. With 95% of forecasters expecting an RBA hold in December, a near-term borrowing rate reprieve may emerge; however, models indicate potential for further policy tightening into mid-2027 before any meaningful easing arrives in 2028. Given that homes in these tightly held school zones are transacting in just 11 days, prospective purchasers need full unconditional finance pre-approvals ready to act when an appropriate dwelling surfaces. At the same time, buyers should strictly stress-test their mortgage serviceability against borrowing rates well above the current 6.2% mark, maintain conservative buffers for living expenses given inflation at 3.9%, and resist the pressure to compromise on asset quality or overbid in competitive settings.",
   "risks": [
-    "Further interest rate increases, with cash rate forecast models showing potential upside to 5.00% or higher by mid-2027, further restricting family borrowing power.",
-    "Macroeconomic contraction and weakening labor markets, marked by rising unemployment (4.9%) and wider corporate stress.",
-    "Thin transaction volumes in prestige pockets (such as Tusmore recording only 8 sales in 2026), which can amplify local price volatility.",
-    "Persistent consumer price inflation (currently 3.9%), prolonging restrictive monetary policy settings."
+    "Prolonged or higher interest rates, with cash rate forecasts projecting potential peaks up to 5.72% in 2027 that could constrain buyer borrowing power.",
+    "Macroeconomic contraction and labor market weakening, highlighted by recent steep job falls and unemployment lifting to 4.9%.",
+    "Thin sales volumes across eastern suburbs (e.g., only 8 sales recorded in Tusmore in 2026) creating high median price volatility and valuation uncertainty.",
+    "Elevated mortgage servicing burdens at 6.2% competing with persistent inflationary pressures on general household costs."
   ],
   "watch": [
-    "Upcoming RBA interest rate announcements and monetary policy statements.",
-    "Shifts in median days on market from the current 11-day baseline, indicating any change in buyer urgency.",
-    "Movement in vendor price reductions and total active listing counts across the 135 current listings.",
-    "Quarterly inflation releases relative to the 3.36% four-quarter CPI projection."
+    "RBA cash rate decisions and forward guidance throughout 2027, particularly signs of extended pauses or further hikes.",
+    "Local selling velocity, specifically changes to the current 11 median days on market and frequency of vendor discounting.",
+    "Listing supply trends against the current 134 active properties across the eastern Adelaide catchment.",
+    "National and South Australian labor market data, particularly employment shifts following recent budget revisions."
   ],
   "disclaimer": "Not financial advice."
 }
