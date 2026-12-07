@@ -216,7 +216,7 @@
     "lng": 138.6079337
   },
   "13 randolph avenue fullarton": {
-    "miss": "2026-11-30T21:00:38.986Z"
+    "miss": "2026-12-07T21:35:59.091Z"
   },
   "14 east terrace beaumont": {
     "lat": -34.9475797,
@@ -534,6 +534,10 @@
     "lat": -34.9484466,
     "lng": 138.6512769
   },
+  "21a highfield avenue st georges sa": {
+    "lat": -34.9484466,
+    "lng": 138.6512769
+  },
   "22 banksia street glenside": {
     "lat": -34.9452647,
     "lng": 138.6259638
@@ -726,6 +730,10 @@
     "lat": -34.9410794,
     "lng": 138.6265839
   },
+  "304 88 frome street adelaide sa 5000": {
+    "lat": -34.9243491,
+    "lng": 138.6083008
+  },
   "31 beatty street linden park": {
     "lat": -34.9428063,
     "lng": 138.6440608
@@ -823,7 +831,7 @@
     "lng": 138.6189612
   },
   "394a kensington road erindale": {
-    "miss": "2026-11-30T21:00:38.986Z"
+    "miss": "2026-12-07T21:35:59.091Z"
   },
   "39a claremont avenue netherby": {
     "lat": -34.9707032,
@@ -834,7 +842,7 @@
     "lng": 138.6395935
   },
   "39c high street kensington": {
-    "miss": "2026-11-30T21:00:38.986Z"
+    "miss": "2026-12-07T21:35:59.091Z"
   },
   "3a gladstone street fullarton": {
     "lat": -34.9483271,
