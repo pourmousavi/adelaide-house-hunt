@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:08:47.624Z",
+  "generatedAt": "2026-12-09T23:15:22.266Z",
   "source": "alerts",
   "listings": [
     {
@@ -28,7 +28,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 1,
+      "daysOnMarket": 2,
       "firstSeen": "2026-12-08",
       "priceHistory": [
         {
@@ -103,7 +103,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 5,
+      "daysOnMarket": 6,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -179,7 +179,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -249,7 +249,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 13,
+      "daysOnMarket": 14,
       "firstSeen": "2026-11-26",
       "priceHistory": [
         {
@@ -318,7 +318,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 8,
+      "daysOnMarket": 9,
       "firstSeen": "2026-12-01",
       "priceHistory": [
         {
@@ -393,7 +393,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -463,7 +463,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 8,
+      "daysOnMarket": 9,
       "firstSeen": "2026-12-01",
       "priceHistory": [
         {
@@ -538,7 +538,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 9,
+      "daysOnMarket": 10,
       "firstSeen": "2026-11-25",
       "priceHistory": [
         {
@@ -620,7 +620,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-12-02",
       "priceHistory": [
         {
@@ -697,7 +697,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 14,
+      "daysOnMarket": 15,
       "firstSeen": "2026-11-25",
       "priceHistory": [
         {
@@ -790,7 +790,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -859,7 +859,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -940,7 +940,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1009,7 +1009,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1078,7 +1078,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1147,7 +1147,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 9,
+      "daysOnMarket": 10,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1222,7 +1222,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1305,7 +1305,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 13,
+      "daysOnMarket": 14,
       "firstSeen": "2026-11-26",
       "priceHistory": [
         {
@@ -1381,7 +1381,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1451,7 +1451,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1527,7 +1527,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 14,
+      "daysOnMarket": 15,
       "firstSeen": "2026-11-25",
       "priceHistory": [
         {
@@ -1595,7 +1595,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 9,
+      "daysOnMarket": 10,
       "firstSeen": "2026-11-30",
       "priceHistory": [
         {
@@ -1666,7 +1666,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-12-03",
       "priceHistory": [
         {
@@ -1748,7 +1748,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1817,7 +1817,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -1899,7 +1899,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 6,
+      "daysOnMarket": 7,
       "firstSeen": "2026-12-03",
       "priceHistory": [
         {
@@ -1969,7 +1969,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 9,
+      "daysOnMarket": 10,
       "firstSeen": "2026-11-30",
       "priceHistory": [
         {
@@ -2045,7 +2045,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 2,
+      "daysOnMarket": 3,
       "firstSeen": "2026-12-07",
       "priceHistory": [
         {
@@ -2114,7 +2114,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -2183,7 +2183,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 7,
+      "daysOnMarket": 8,
       "firstSeen": "2026-12-02",
       "priceHistory": [
         {
@@ -2258,7 +2258,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -2327,7 +2327,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -2396,7 +2396,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 15,
+      "daysOnMarket": 16,
       "firstSeen": "2026-11-24",
       "priceHistory": [
         {
@@ -2465,7 +2465,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2540,7 +2540,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2609,7 +2609,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2679,7 +2679,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2755,7 +2755,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2830,7 +2830,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2903,7 +2903,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -2977,7 +2977,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3051,7 +3051,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3124,7 +3124,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3192,7 +3192,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3260,7 +3260,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3328,7 +3328,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3402,7 +3402,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3476,7 +3476,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3544,7 +3544,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3620,7 +3620,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3696,7 +3696,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3764,7 +3764,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3840,7 +3840,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3914,7 +3914,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -3988,7 +3988,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4056,7 +4056,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4130,7 +4130,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4200,7 +4200,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4274,7 +4274,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4348,7 +4348,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4421,7 +4421,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4491,7 +4491,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4564,7 +4564,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4631,7 +4631,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4706,7 +4706,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4780,7 +4780,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4848,7 +4848,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4922,7 +4922,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -4996,7 +4996,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5072,7 +5072,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5146,7 +5146,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5214,7 +5214,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5288,7 +5288,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5362,7 +5362,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5436,7 +5436,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5510,7 +5510,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5584,7 +5584,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5652,7 +5652,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5720,7 +5720,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5788,7 +5788,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5856,7 +5856,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5924,7 +5924,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -5992,7 +5992,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6060,7 +6060,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6129,7 +6129,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6198,7 +6198,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6267,7 +6267,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6336,7 +6336,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6405,7 +6405,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6473,7 +6473,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6541,7 +6541,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6609,7 +6609,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6677,7 +6677,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6747,7 +6747,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6817,7 +6817,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6886,7 +6886,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -6954,7 +6954,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7021,7 +7021,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7089,7 +7089,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7159,7 +7159,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7229,7 +7229,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7299,7 +7299,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7369,7 +7369,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7439,7 +7439,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7507,7 +7507,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7575,7 +7575,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7643,7 +7643,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7711,7 +7711,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7779,7 +7779,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7850,7 +7850,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7921,7 +7921,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -7992,7 +7992,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8063,7 +8063,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8134,7 +8134,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8204,7 +8204,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8273,7 +8273,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8343,7 +8343,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8413,7 +8413,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8483,7 +8483,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8553,7 +8553,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8623,7 +8623,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8693,7 +8693,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8762,7 +8762,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8833,7 +8833,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8904,7 +8904,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -8975,7 +8975,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9047,7 +9047,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9119,7 +9119,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9190,7 +9190,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9260,7 +9260,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9330,7 +9330,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9400,7 +9400,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9470,7 +9470,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9540,7 +9540,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9612,7 +9612,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9683,7 +9683,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9754,7 +9754,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 16,
+      "daysOnMarket": 17,
       "firstSeen": "2026-11-23",
       "priceHistory": [
         {
@@ -9827,7 +9827,7 @@
       "description": "",
       "features": [],
       "dateListed": null,
-      "daysOnMarket": 12,
+      "daysOnMarket": 13,
       "firstSeen": "2026-11-27",
       "priceHistory": [
         {
