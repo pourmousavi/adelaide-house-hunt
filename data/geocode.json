@@ -758,6 +758,10 @@
     "lat": -34.9514779,
     "lng": 138.6467769
   },
+  "32 collingwood avenue hazelwood park sa 5066": {
+    "lat": -34.9439392,
+    "lng": 138.6527057
+  },
   "32 porter street parkside sa 5063": {
     "lat": -34.9425871,
     "lng": 138.6098845
@@ -1299,6 +1303,10 @@
   "805 104 north terrace adelaide sa 5000": {
     "lat": -34.9220994,
     "lng": 138.5951715
+  },
+  "805 15 austin street adelaide sa 5000": {
+    "lat": -34.9219973,
+    "lng": 138.6048101
   },
   "805 9 banksia street glenside": {
     "lat": -34.9456974,

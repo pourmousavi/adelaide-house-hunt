@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:15:22.266Z",
+  "generatedAt": "2026-12-10T09:11:56.739Z",
   "source": "alerts",
   "listings": [
     {
@@ -8,7 +8,7 @@
       "headline": null,
       "address": "11 Sunnyside Rd, St Georges SA",
       "suburb": "St Georges",
-      "postcode": "5063",
+      "postcode": null,
       "lat": -34.9531394,
       "lng": 138.6521735,
       "propertyType": null,
@@ -289,81 +289,6 @@
         "model": "gemini-flash-latest",
         "generatedAt": "2026-11-26T18:16:17.928Z",
         "priceText": "$500,000 - 520,000",
-        "inputVersion": 2
-      }
-    },
-    {
-      "id": "rea-r15xl2l8",
-      "url": null,
-      "headline": null,
-      "address": "21A Highfield Avenue, St Georges SA",
-      "suburb": "St Georges",
-      "postcode": null,
-      "lat": -34.9484466,
-      "lng": 138.6512769,
-      "propertyType": null,
-      "bedrooms": 4,
-      "bathrooms": 3,
-      "carspaces": 2,
-      "landArea": null,
-      "buildingArea": null,
-      "priceText": "$1.8m | Auction 13/12 USP",
-      "priceLow": 1800000,
-      "priceHigh": 1800000,
-      "saleMethod": "auction",
-      "auctionDate": null,
-      "photos": [
-        "https://bucket-api.domain.com.au/v1/bucket/image/2021344058_1_1_261119_064047-w4000-h2666"
-      ],
-      "description": "",
-      "features": [],
-      "dateListed": null,
-      "daysOnMarket": 9,
-      "firstSeen": "2026-12-01",
-      "priceHistory": [
-        {
-          "date": "2026-12-01",
-          "priceText": "$1,125,000 to $1,175,000",
-          "priceLow": 1125000,
-          "priceHigh": 1175000
-        },
-        {
-          "date": "2026-12-07",
-          "priceText": "$1.8m | Auction 13/12 USP",
-          "priceLow": 1800000,
-          "priceHigh": 1800000
-        }
-      ],
-      "salesHistory": [],
-      "inspections": [],
-      "agents": [],
-      "zones": [
-        "Linden Park Primary School",
-        "Glenunga International High School"
-      ],
-      "status": "active",
-      "alertKind": "priceChange",
-      "lastSeen": "2026-12-07",
-      "origin": "rea",
-      "via": "alerts",
-      "ai": {
-        "summary": "This four-bedroom, three-bathroom home is guided at $1.8m ahead of auction. The guide sits comfortably below the St Georges suburb median of $2.04m–$2.06m, making it an attractive prospect for families. However, auction guide pricing often escalates, and land size is unspecified.",
-        "pros": [
-          "Guide price is below the suburb median",
-          "Generous four-bedroom, three-bathroom layout",
-          "Provides two secure car spaces"
-        ],
-        "cons": [
-          "Auction format risks final price exceeding guide",
-          "Land size is not disclosed",
-          "Mortgage rates remain elevated at 6.5%"
-        ],
-        "fairValueLow": 1850000,
-        "fairValueHigh": 2100000,
-        "verdict": "Worth inspecting",
-        "model": "gemini-flash-latest",
-        "generatedAt": "2026-12-07T21:35:59.091Z",
-        "priceText": "$1.8m | Auction 13/12 USP",
         "inputVersion": 2
       }
     },
@@ -1719,6 +1644,83 @@
         {
           "origin": "rea",
           "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JjbY430IQBCSDRYanHTuYzsvQD5H8jCotU5Q0S05tofL2YrwmRmQ3eQiJDBdvznAsuZL44HJQuW_iWKn0u9ccE1_RInTE1CH9eiX5iwEhgx2Wd4d1o0Hm6DVUj3USaaCnHGXMMcnpalMxRdnMrpeFrXqkFfGoVdwZavpXlgbRNbuIpweBP4R44BOKeMtNp4G0/4w9/cwDxEKTRSrWfElaMvAPsQw/h139/h001.QXfhl2xgIhfowyEtyhKtNMM7xw_xaLKvxpYRhMYed-g"
+        }
+      ]
+    },
+    {
+      "id": "rea-r61r3qe",
+      "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_Z-TJ8VmStBWdX4LW8z-QKyETzn8Z9FXrOc_1ClXyG1gaaVHMlNPoqy_GnIwEJYHsJGLWCsT9GwOu5BsDQDiBaaopoo5fxRtJbQzm3DtEbJFehWULURk0CNTlf-9mhESAnuZqEpWQdSFH4ZkPKE0bxxuYU9DIrPBIBVqqwfkf-Esitgh9vdt0tOWS5HP_x7k3jtLu2mhqneT_UxVIkY3qw/4wg/Y_nPicJ1QZajJUrI0-yMpA/h53/h001.B1erzx3K7Mnt4bxTl23kzrWC6DQAcSRnAF6oM6vJjQA",
+      "urlIsRedirect": true,
+      "headline": null,
+      "address": "32 Collingwood Avenue, Hazelwood Park SA 5066",
+      "suburb": "Hazelwood Park",
+      "postcode": "5066",
+      "lat": -34.9439392,
+      "lng": 138.6527057,
+      "propertyType": null,
+      "bedrooms": 5,
+      "bathrooms": 3,
+      "carspaces": null,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": "Best Offers | $599k - $629K",
+      "priceLow": 599000,
+      "priceHigh": 629000,
+      "saleMethod": "privateTreaty",
+      "auctionDate": null,
+      "photos": [
+        "https://i2.au.reastatic.net/80x80,gravity=north,quality=70/06e4206304f46a5095e2703b015e61cf6fa79cfe87a214d59fd4fdd35a4e106c/main.jpg"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 0,
+      "firstSeen": "2026-12-10",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "priceText": "Best Offers | $599k - $629K",
+          "priceLow": 599000,
+          "priceHigh": 629000
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": "new",
+      "lastSeen": "2026-12-10",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "This 5-bedroom, 3-bathroom listing in Hazelwood Park quotes an asking range of $599,000 to $629,000, which sits dramatically below the 2026 suburb median of $1,890,000. Critical details such as property type, land size, parking, and description are completely missing from the provided data. Due to this extreme price discrepancy and lack of specifications, cautious verification of the title and property structure is required.",
+        "pros": [
+          "Offers 5 bedrooms and 3 bathrooms for large families.",
+          "Asking guide is substantially lower than suburb median.",
+          "Fresh listing with zero days on market."
+        ],
+        "cons": [
+          "Asking price is suspiciously below the $1.89M suburb median.",
+          "Property type, land size, and parking are unspecified.",
+          "Listing lacks description and feature details.",
+          "Current 6.5% mortgage rate increases borrowing costs."
+        ],
+        "fairValueLow": 1500000,
+        "fairValueHigh": 2100000,
+        "verdict": "Worth inspecting",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-12-10T09:11:56.739Z",
+        "priceText": "Best Offers | $599k - $629K",
+        "inputVersion": 2
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_Z-TJ8VmStBWdX4LW8z-QKyETzn8Z9FXrOc_1ClXyG1gaaVHMlNPoqy_GnIwEJYHsJGLWCsT9GwOu5BsDQDiBaaopoo5fxRtJbQzm3DtEbJFehWULURk0CNTlf-9mhESAnuZqEpWQdSFH4ZkPKE0bxxuYU9DIrPBIBVqqwfkf-Esitgh9vdt0tOWS5HP_x7k3jtLu2mhqneT_UxVIkY3qw/4wg/Y_nPicJ1QZajJUrI0-yMpA/h54/h001.0o4FLtgNhwiMSBpeoy_i3ckwixPha8Edgx4JH3htMKU"
         }
       ]
     },
