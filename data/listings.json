@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:20:00.925Z",
+  "generatedAt": "2026-12-11T10:47:27.754Z",
   "source": "alerts",
   "listings": [
     {
@@ -1644,6 +1644,83 @@
         {
           "origin": "rea",
           "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_JjbY430IQBCSDRYanHTuYzsvQD5H8jCotU5Q0S05tofL2YrwmRmQ3eQiJDBdvznAsuZL44HJQuW_iWKn0u9ccE1_RInTE1CH9eiX5iwEhgx2Wd4d1o0Hm6DVUj3USaaCnHGXMMcnpalMxRdnMrpeFrXqkFfGoVdwZavpXlgbRNbuIpweBP4R44BOKeMtNp4G0/4w9/cwDxEKTRSrWfElaMvAPsQw/h139/h001.QXfhl2xgIhfowyEtyhKtNMM7xw_xaLKvxpYRhMYed-g"
+        }
+      ]
+    },
+    {
+      "id": "rea-r5hj3qu",
+      "url": null,
+      "headline": null,
+      "address": "11/463A Portrush Road, Glenside SA",
+      "suburb": "Glenside",
+      "postcode": null,
+      "lat": -34.9461919,
+      "lng": 138.6428967,
+      "propertyType": null,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "carspaces": 1,
+      "landArea": null,
+      "buildingArea": null,
+      "priceText": null,
+      "priceLow": null,
+      "priceHigh": null,
+      "saleMethod": null,
+      "auctionDate": null,
+      "photos": [
+        "https://bucket-api.domain.com.au/v1/bucket/image/2021164593_1_1_260917_035924-w1344-h904"
+      ],
+      "description": "",
+      "features": [],
+      "dateListed": null,
+      "daysOnMarket": 0,
+      "firstSeen": "2026-12-11",
+      "priceHistory": [
+        {
+          "date": "2026-12-11",
+          "priceText": null,
+          "priceLow": null,
+          "priceHigh": null
+        }
+      ],
+      "salesHistory": [],
+      "inspections": [],
+      "agents": [],
+      "zones": [
+        "Linden Park Primary School",
+        "Glenunga International High School"
+      ],
+      "status": "active",
+      "alertKind": null,
+      "lastSeen": "2026-12-11",
+      "origin": "rea",
+      "via": "alerts",
+      "ai": {
+        "summary": "Pricing is not disclosed for this two-bedroom, one-bathroom home situated on Portrush Road in Glenside. Suburb medians in Glenside have climbed steadily past $1.85M, but this compact layout represents a significantly lower entry point. In the absence of detailed property specifications and direct recent sales comparables, an expansive valuation range is warranted.",
+        "pros": [
+          "Located in high-demand Glenside with rising suburb medians.",
+          "Compact two-bedroom layout provides accessible entry point.",
+          "Includes dedicated single-car parking space.",
+          "Fresh to market with zero days listed."
+        ],
+        "cons": [
+          "Asking price is undisclosed by the vendor.",
+          "Located directly on busy Portrush Road corridor.",
+          "Property type, land size, and features are omitted.",
+          "Single bathroom limits practicality for larger families."
+        ],
+        "fairValueLow": 450000,
+        "fairValueHigh": 850000,
+        "verdict": "Worth inspecting",
+        "model": "gemini-flash-latest",
+        "generatedAt": "2026-12-11T10:47:27.754Z",
+        "priceText": null,
+        "inputVersion": 2
+      },
+      "alsoAt": [
+        {
+          "origin": "rea",
+          "url": null
         }
       ]
     },

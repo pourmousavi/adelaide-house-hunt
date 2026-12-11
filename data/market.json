@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-11T01:20:00.925Z",
+  "generatedAt": "2026-12-11T10:47:27.754Z",
   "model": "gemini-flash-latest",
-  "headline": "Adelaide Eastern Suburbs Face Tight Supply Amid 18-Year High Borrowing Costs",
-  "outlook": "Median sale prices across Adelaide's prime eastern suburbs show continued resilience into 2026, with suburbs like Toorak Gardens ($2.92m) and Glenunga ($2.27m) posting strong recorded medians, while others like Tusmore ($2.05m, down from $2.38m in 2025) and St Georges ($2.06m) exhibit volatility and plateauing. However, thin annual transaction volumes—such as just 8 recorded sales in Tusmore and 12 in Toorak Gardens through the first three quarters of 2026—mean individual median prints carry notable statistical uncertainty. Current listing metrics indicate a fast-moving local environment with a median 18 days on market across 137 active listings. This local tightness operates against clear macroeconomic headwinds, including a 4.85% cash rate, average mortgage rates of 6.5%, an unemployment rate of 4.9%, and bank commentary warning of broader housing market pressure if elevated interest rates persist.",
-  "timing": "For a family purchasing a home to live in, making a decision based on lifestyle suitability and borrowing prudence may be more reliable than trying to pinpoint market timing. With the cash rate forecast pointing to a possible peak of 5.00% in mid-2027 before any potential easing, prospective buyers should stress-test family finances against higher debt-servicing costs rather than banking on rate cuts. The rapid turnaround of properties (median 18 days on market) and low volume of discounted listings (8 with price cuts) suggest premium family homes may still face competitive interest. Families prepared to buy should secure clear finance pre-approval, evaluate each home individually against recent localized comparable sales, and maintain a conservative buffer given the wide range of economic forecasts over the coming 12 to 24 months.",
+  "headline": "Elevated borrowing costs and tight prestige supply demand cautious budgeting for eastern suburbs home buyers",
+  "outlook": "Adelaide's sought-after eastern suburbs—including Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont—continue to exhibit elevated price medians ranging from approximately $1.88M in Beaumont to over $2.92M in Toorak Gardens based on 2026 data. However, market turnover is thin across these pockets, with annual transaction volumes relatively low (such as Tusmore seeing only 8 recorded sales across three quarters of 2026). At the macro level, the Reserve Bank cash rate sits at 4.85% following sustained rises through 2026, benchmark mortgage rates stand at 6.5%, and CPI remains elevated at 3.9%. While simple model forecasts project the cash rate could crest near 5.00% by mid-2027 before easing toward 4.80% in 2028, forecast bounds span widely between 3.24% and 5.97%, illustrating notable uncertainty. In the immediate market, listing conditions remain competitive with a median of 18 days on market and just 8 price cuts across 138 active listings, but macroeconomic pressures and cost-of-living strain create genuine uncertainty around future price resilience.",
+  "timing": "For family home buyers, attempting to time price troughs in tightly held eastern suburbs is not advisable given unpredictable macro trends and volatile low-volume data. Instead, purchasing decisions should hinge on family stability and affordability stress-tested well above the current 6.5% mortgage rate. Buyers with strong, secure balance sheets can prudently inspect properties and transact when a genuinely suitable home arises, but should avoid overextending at auction. Conversely, households near their borrowing limit may prefer to wait, ensuring their financing can withstand potential rate hikes toward forecast highs (up to 5.72% in mid-2027) and monitoring whether prolonged high interest rates eventually expand inventory beyond the current 138 listings.",
   "risks": [
-    "High borrowing costs, with mortgage rates at 6.5% and cash rate forecasts projecting potential increases up to 5.00% in 2027.",
-    "Macroeconomic strain and bank forecasts warning of broader home price declines amid slowing economic growth.",
-    "Data volatility in premium eastern suburbs due to very low sales volumes (e.g. fewer than 20 sales year-to-date in Tusmore, Linden Park, and Toorak Gardens).",
-    "Persistent headline inflation (CPI at 3.9%), which may prolong restrictive monetary policy and compress household savings."
+    "Further interest rate hikes or extended high rates, with cash rate projections reaching up to 5.72% in high-bound forecasts for mid-2027.",
+    "Very thin transaction volumes across suburbs like Tusmore and Toorak Gardens, which can distort pricing signals and increase the danger of overpaying.",
+    "Household budget strain driven by 3.9% CPI inflation and 6.5% mortgage rates eroding savings buffers.",
+    "Broader economic volatility, reflected in recent share market sell-offs and fiscal budget pressures."
   ],
   "watch": [
-    "RBA cash rate decisions and updates to official inflation forecasts.",
-    "Changes in local inventory levels (currently 137 active listings) and median days on market (currently 18 days).",
-    "Frequency of vendor price reductions, currently standing at 8 listings with cuts.",
-    "Shifts in the national unemployment rate from the current 4.9% benchmark."
+    "RBA cash rate announcements and movement beyond the current 4.85% level through 2027.",
+    "Shifts in eastern suburbs inventory and median days on market from the current 18-day average.",
+    "Frequency of vendor discounting (currently 8 properties with cuts) and auction outcomes.",
+    "National unemployment figures (presently 4.9%) and annual CPI trends against the 3.36% four-quarter forecast."
   ],
   "disclaimer": "Not financial advice."
 }
