@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-12T10:52:36.818Z",
+  "generatedAt": "2026-12-12T23:53:51.969Z",
   "model": "gemini-flash-latest",
-  "headline": "Elevated borrowing costs and rising stock create a complex landscape across Adelaide's eastern suburbs",
-  "outlook": "Buyers in Adelaide's premium eastern ring face mixed conditions marked by elevated financing costs and varying local price trajectories. Across key family suburbs, 2026 median prices show solid long-term positioning—such as Glenunga at $2,271,111, Linden Park at $1,950,000, and Toorak Gardens at $2,920,000—yet suburbs with lower transaction volumes like Tusmore ($2,050,000 across 8 sales) illustrate significant data volatility and uncertainty. While active inventory remains relatively swift to move with a median of 19 days on market across 137 active listings, broader Adelaide listings have reportedly surged by nearly 50%. Simultaneously, macro headwinds remain substantial: the RBA cash rate sits at 4.85% following successive increases throughout 2026, standard mortgage rates are at 6.5%, and annual inflation remains elevated at 3.9%. With interest rate forecasts projecting a potential peak of 5.00% in mid-2027 alongside wide forecast ranges, future capital values remain uncertain.",
-  "timing": "For family home buyers, attempting to pinpoint the absolute cyclical low is not advisable given broad economic uncertainties; instead, a measured and disciplined approach is warranted. Although properties are still turning over in a median of 19 days, the reported 50% surge in broader Adelaide housing stock, paired with 8 price reductions among current listings, indicates that buyer options may be expanding. Families should prioritize long-term residential suitability and school catchments while stress-testing their finances against mortgage rates well above the current 6.5% benchmark, particularly with cash rate forecast upper bounds reaching above 5.5% in 2027. Purchasing when the right home appears within a comfortable, non-stretched budget is prudent, rather than relying on future interest rate relief or expecting guaranteed price growth.",
+  "headline": "Elevated borrowing rates and rising Adelaide inventory introduce caution for eastern suburb family buyers.",
+  "outlook": "Purchasers evaluating Adelaide's inner east—including Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont—face an uncertain macroeconomic backdrop against resilient historical pricing. The Reserve Bank of Australia cash rate sits at 4.85% following successive increases through 2026, lifting typical mortgage rates to around 6.5% while annual inflation remains elevated at 3.9% and unemployment sits at 4.9%. Across these specific prestige pockets, 2026 medians reflect sustained high valuations (ranging from $1.885m in Beaumont and $1.95m in Linden Park to $2.92m in Toorak Gardens), though thin transaction volumes in suburbs like Tusmore (8 sales) and Toorak Gardens (12 sales) create statistical volatility. Simultaneously, broader Adelaide property listings have surged nearly 50%, which may alter negotiating conditions even as current stock moves rapidly at a median of 20 days on market. With cash rate forecasts modeling a potential peak of 5.00% in mid-2027 and upper-bound projections reaching 5.72%, prospective buyers face real uncertainty regarding borrowing capacity and household cash flow.",
+  "timing": "For families seeking an established home in this school-oriented precinct, decisions should be guided by borrowing buffers and long-term utility rather than short-term price speculation. With Adelaide-wide housing stock jumping nearly 50% and local asking metrics showing isolated price cuts (8 of 137 active listings), patient buyers may experience increased choice and less competitive urgency than in previous seasons. However, because central forecasts anticipate interest rates remaining between 4.80% and 5.00% through 2027 and 2028, entering the market now requires stress-testing family finances against mortgage rates well above 6.5%. If a suitable home meets your multi-year lifestyle needs and current cash buffers can absorb extended monetary tightening, transacting remains viable; otherwise, taking time to assess whether expanding inventory softens seller expectations carries minimal structural disadvantage.",
   "risks": [
-    "Persistent interest rate pressure, with cash rate forecasts projecting a possible peak of 5.00% in mid-2027 and upper model bounds exceeding 5.7%.",
-    "Household budget strain from prevailing 6.5% mortgage rates combined with sticky inflation (CPI at 3.9%).",
-    "Inventory expansion shifting market dynamics, highlighted by headlines reporting housing stock surging nearly 50% across Adelaide.",
-    "Statistical volatility and price unpredictability in tightly held suburbs where transaction volumes are low (e.g., Tusmore recording only 8 sales through three quarters of 2026)."
+    "Further monetary tightening, with cash rate forecasts modeling a possible mid-2027 peak of 5.00% and upper confidence bands reaching 5.72%.",
+    "Rising market supply, evidenced by recent reports of Adelaide housing inventory surging nearly 50%, potentially tempering buyer competition.",
+    "Data volatility in premium eastern enclaves due to limited annual transaction volume, such as only 8 recorded sales in Tusmore and 12 in Toorak Gardens for 2026.",
+    "Persistent cost-of-living headwinds, with headline inflation at 3.9% and unemployment edging to 4.9% weighing on general household balance sheets."
   ],
   "watch": [
-    "RBA cash rate announcements to see if rates hold at 4.85% or climb toward the 5.00% forecast peak.",
-    "Changes in local days on market from the current 19-day level as new stock enters the market.",
-    "The trajectory of asking price reductions (currently 8 out of 137 active listings).",
-    "Quarterly CPI movements to verify whether inflation moderates from 3.9% toward the 3.36% four-quarter projection."
+    "RBA rate determinations throughout early 2027 against the projected 4.95%–5.00% trajectory.",
+    "Local inventory levels and whether median days on market drift beyond the current 20-day benchmark.",
+    "The prevalence of asking price reductions (currently standing at 8 listings).",
+    "Upcoming CPI releases to see if annual inflation moderates toward the 3.36% four-quarter projection."
   ],
   "disclaimer": "Not financial advice."
 }

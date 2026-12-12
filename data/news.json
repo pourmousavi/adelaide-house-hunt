@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-12T10:52:36.818Z",
+  "generatedAt": "2026-12-12T23:53:51.969Z",
   "items": [
     {
-      "title": "Credit card debt jumps $86 million before Christmas: RBA",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjM0tsN25GcWYyU2FJYVZiN0dLNjFMZFFEc2NRelliNS1MVlZ1eWxyRHZRUkhrSDVxXzRwd00wb2ZCcUpZeDlOakVaNFNlcHBrREJabjJTTDFhdm5vM21LblhOVm5YdTF1ZnJYRXpsYzR5WEp2RWxnWHdnNA?oc=5",
-      "source": "Ticker News",
-      "date": "2026-12-12T06:07:15.000Z",
+      "title": "AUD/USD Forecast: RBA Rate Decision and Economic Outlook",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORDZPenlpcUx3WEFYR0pxa1kxWVhlaTVjOW12UG5aTHozZGpPdE9JSnFRS0IxLVhZZi1GRkxSQUZDdFFnajhVQmZZS3hBVTIyU3N1cDBfWmRqci1fWTVGVkt2VWU1UDdYalF3TEFXbUJPTUU1TkJsQkFpaWY0TzFBa3VIempqSDFWMFFvQXpHNkF4cXd6SHh3dGE4MXpjVXRXUnhR?oc=5",
+      "source": "Equiti Global",
+      "date": "2026-12-12T19:21:42.000Z",
       "category": "rba",
       "topics": [
         "rates"
+      ],
+      "importance": 2.25
+    },
+    {
+      "title": "Chalmers responds after RBA’s Christmas rates call",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcFg2c0pZQnVBU09HWEVzOVBtSURoSHIzdHdKMUJUS2V4TXMtSGFOLWJSMHBFbnZJNF93bXB6TWI3YWpTWkVYNjhRbmhRRWJ1b3ZnY01ySHlyNUVKQWRSOFcyN1dZUmx4ZlNaTnJNVHZfajZxeXI3Sm1wR0lpcE5UU2doUmhwcDFCM0ZXZTlJbHJaN2NScXNlVEtCMUVpbUdZX1lEb3lFQmRHeFRQNV9DX0FOX3pyakJVR1Ztd0NjTm5SUHQyVVozcUdIU1BRZVRUZ3ROa0VxRnRaR2RfcE5nSFRwV0w?oc=5",
+      "source": "The Nightly",
+      "date": "2026-12-12T08:27:49.000Z",
+      "category": "rba",
+      "topics": [
+        "rates",
+        "budget"
       ],
       "importance": 2.25
     },
@@ -20,6 +32,17 @@
       "category": "economy",
       "topics": [],
       "importance": 0.75
+    },
+    {
+      "title": "Chalmers’ mid-year budget update is a case of some of the good – but mostly the bad and the ugly | Nicki Hutley",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQXZFQVFpRk5DMnVtdHZONDlRR1NrQnJUdW9razc5MTNaeEpsZnVRQV9JOXNmek8zYlF2SUFUU0IxX0tYbTZHZDNkUGc3YUp1c2xIYzRVbjI3Z1RfU1V1R0FKZUEzaTZCT3NVQ1h1Q1FJbmM1VGhDT0h5UGh3ZDBoUzNsYUpLRnNoYVhtd2RpaTRMd2V1ZEd2OHdfRmtvVnlIcVlYbGt6d21FU283UHBzT0lyc0c3Y19MWnd0dkVOMWx6MkVOaFlBb29RellOMXFfMjZOY05mZE1oM3RRZHJwaQ?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-12T01:43:00.000Z",
+      "category": "economy",
+      "topics": [
+        "budget"
+      ],
+      "importance": 2.25
     },
     {
       "title": "Myefo was long on politics and short on steps to repair the budget. A gas tax would be a good place to start",
@@ -111,31 +134,9 @@
       "importance": 2.25
     },
     {
-      "title": "Australian economic and financial markets update | RBA Chart Pack December 2026",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNDVDVEdkeWRmc3JCME81S2FjQ0F6dm9Ebzl4TmFYd2xtTDlCTVdGRzN1Q3ZURUFhb0Y5SGNLcFhvOFBLNTVkcUZvUi05bGxIazlvaGEyaDN1OEhwMlZ6blhnSnNBUnF5SFZJSy1kNmFLVnFHMHBWVHNSNTVDNW1ES0RRTnlTYm1UeFpfREp2QVJBLUg0MU1CN0t4U0V6NXIya2dqMEJ5czZYR2Vr?oc=5",
-      "source": "Property Update",
-      "date": "2026-12-11T09:25:34.000Z",
-      "category": "rba",
-      "topics": [
-        "rates"
-      ],
-      "importance": 2.25
-    },
-    {
-      "title": "Labor government ‘not serious’ about containing inflation pressure",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMmU1UWktdnU4cDE4M0g4RzFfM2tCdGYyRFl3Q0EzaFBBRDFpOWx2OFpBT2xkQVFfend3Qnk1U01fTF9tZF9mT0cxeEthbkdBQ1Q3b0EtOHRxaVJoZWpodlhEYTBORm56TnV0czF2dnBrRWVQajZ6V2JKS2pjYzhIQ24yc0oxVlNTZmp0X0JTbG1VQWcwUEpLVHhSOG9KQ2lfdXQxLW9kUjU0bXdVblJDY3VmSnI1SGN4bHZMRUhUZmRDY3VpMlF2N2NoWUc3T2JnekdQbXJZZjJiN0E4anRVSWlhUjVaQTBKc0tvbjFWUdIB9AFBVV95cUxOQjBUS1kxREROSTc0eDRZbzE4M3JuZ0tPRWJ0ZTZUdGFIUTlneGU2cDI3TFB4aF90TjgxNEU2RURyVnZrcE1MMG5KNWw5STVWblJuLTVTYUg4OHRELUJ4ejZXYmdlQnZGSTA0Q0lsTVJvOC1oWlFuOHhTaDRZUEFPN1R1Qms3QWhCd2hTX2JrMmhJRUVlT1prTHZJd1huSFZvOWxQbzNNS29rUWhsNlFPdFlOeUIteFpIRTRjY20waUt3Z0xfRktrSVdkUXVhYjZHNF9namU0ZEh2YjdhVHJaaVdPa1dnWUJiZUNnQ0l5SkNTU1kw?oc=5",
-      "source": "News24",
-      "date": "2026-12-11T09:09:34.000Z",
-      "category": "economy",
-      "topics": [
-        "inflation"
-      ],
-      "importance": 2.25
-    },
-    {
       "title": "‘We need action’: Chalmers MYEFO doesn’t solve Australia’s inflation",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOV9pTThsa1dfUFN0VlZjZ1lhMkhNQmlFNk1ZeEN2ckVMaHFDZUZIUDRiNGxwOEFlMmRyT2ZKX0VabmxiV1RqaU1IcUxhRVQ0enBGeTRGU203WnhfRzRVMEJzVmVOc2FmdC1RWm9NQ2x5Zm9seENSUWhHT3Ywcjh3RElQMC1WYjJCazh4dGRGSmMzcVFkU3hCSWFyYVpiemZhSlVIb182aTkzRmFFRmVuN3Zud0E5TjdXbTkxUWxlY1VlQnppRDZqbWZubTlacVlyc0JFMkdiN2tNSVVYSmhHRnFwdEc?oc=5",
-      "source": "The Weekly Times",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX0Y0QmRfUWpFOS1HVlY5MmVFaHMtRjF3SHlwSjNsN2gwS2x6eGZSNEVTRXFsQy1VUEVGemc1ZVU1XzJlUHNMbUVRcV9OLWxobnByY001RFNTaU11ZEJUMkdVaXQxWFlaaTBXY1piZHlsdjc4RWgtbjg5d3FHWFdpSTlSMnc3a0dlblJXMjNMU0x0RVZxMUxlclZRZGttNnp4S1VENlU1clM0NlBZWU4wcWJFQ285YW85T2FsRGpydUJraWdsY2NNOTJ3a2VLN1h4eWQtWEpfLXhGY2JvcTRaVjdTbDllUQ?oc=5",
+      "source": "The Australian",
       "date": "2026-12-11T08:17:33.000Z",
       "category": "economy",
       "topics": [
@@ -156,16 +157,13 @@
       "importance": 2.25
     },
     {
-      "title": "Chalmers responds after RBA’s Christmas rates call",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcFg2c0pZQnVBU09HWEVzOVBtSURoSHIzdHdKMUJUS2V4TXMtSGFOLWJSMHBFbnZJNF93bXB6TWI3YWpTWkVYNjhRbmhRRWJ1b3ZnY01ySHlyNUVKQWRSOFcyN1dZUmx4ZlNaTnJNVHZfajZxeXI3Sm1wR0lpcE5UU2doUmhwcDFCM0ZXZTlJbHJaN2NScXNlVEtCMUVpbUdZX1lEb3lFQmRHeFRQNV9DX0FOX3pyakJVR1Ztd0NjTm5SUHQyVVozcUdIU1BRZVRUZ3ROa0VxRnRaR2RfcE5nSFRwV0w?oc=5",
-      "source": "The Nightly",
-      "date": "2026-12-11T08:00:15.000Z",
-      "category": "rba",
-      "topics": [
-        "rates",
-        "budget"
-      ],
-      "importance": 2.25
+      "title": "Fleeced Navidad: Shoppers brace for rising cost of Christmas",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYmFFNkF6RGZPaVhraU55bjd4TzBZbm0wZDNyaldtb3NiZnIzT2thTHo1STZxS2JJRURjSm9xa3FyZUJQSmdEY0VvVmotVkxuZEQ4SklLb1BOeUtpa0V6NWNwMXlTVm80STJUUWkwbWk2Y0ctWTNHQTh5MDRKcFpyLTRPNGpfUVdrWlRORHdBcm1QdFlyOWxRcklud1E0UXBIVnViT1JFTG9QVlRwQ1A2YjhGcDA0SHczVkN3eW9zOElrTkltaUJZZVNrNlAxQQ?oc=5",
+      "source": "The West Australian",
+      "date": "2026-12-11T08:03:00.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.75
     },
     {
       "title": "Mini budget sees billions in funding slashed from key departments",
@@ -177,6 +175,15 @@
         "budget"
       ],
       "importance": 1.75
+    },
+    {
+      "title": "Australian shares suffer $75b wipeout as AI fears mount",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUg0SzF0QU9JMGJJX2g5aTFITC15SW9WTXJVa0JKcFhlQUdCTnV3X1BXaWN3NlJCUG5ZMzVxa2ZEUkFFWnNWTm50N282dGp6TXNLNHFOb1VUMmxZOWtVb1RXOXl1NDF5dW56SFdCU0lXdTZ2M1ZFdjlHNXVPT2FjdnNTdE02QjhZSjdhQThDZXRJSGVqcnZmZ0h0RzQwMlYtdFEwYTVpRTVOUi0wTnQwVW85NU44NURsWnRqWHVaZVp6M0Z3?oc=5",
+      "source": "Brisbane Times",
+      "date": "2026-12-11T06:51:14.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.75
     },
     {
       "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
@@ -213,15 +220,15 @@
       "importance": 1.25
     },
     {
-      "title": "‘Farce’: Jim’s mid-year budget blasted",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ2pMM0VWQWttRG45WkpFNmFUQl9yYmNwN0EzbVl6YWZYczQ5TlVuWGZ4a1E3UlMtY25DMlg4NEFjMGlNdUVQMmhVMUpNSGxNYXZMZ2J6OTRGeDRKSXpISzZuQjJlQXJUc1NZMUcxX19lbXAyRVd3UTB6STgtZGhKNjJGOVBjSUlITF9zcUhrakpaaEZreUNiRVZlb2gyeUdCbHdSbmM5aTJwNmFOcGJmM3p5QnE5QmlPdmMwd0tJTWdGWnc2R3o3bllRY3NiZ2Z4Y3JrNV9qWWdFRGFDTkJFMjkxcWZORF9oMnN2THhDVkrSAfYBQVVfeXFMTUtLcUJGRHVOYkhLVXAwZzZ5ckdJNnlzQjVfRnpDU1pYd2lvTTRBeXVERV8wT29xVFBmZk1jMTBZSE1lNWVDa0UtRVZacmEzNUFHMjRsUmM5Z1pCc0VRVVRnSVUxUzVHeVpoVWRsb2hSQVItMzdPZzBva2tRU3pWT0wwWlN3c0ZDem1kbW13Nmh6Q1NNZFBLTWJIQ0NrSXRzeG16NF9teXZMMy1pcGRJU1V2eHVCSnoxWGJrUV92VGdZdmxqY0t5ZUszWDhCaHlEQ2NSa19JR3cyUGhjM1dEc0N5MjdSc3pVMldVTUI1bzctOS1VaEpn?oc=5",
-      "source": "News.com.au",
-      "date": "2026-12-11T03:47:25.000Z",
+      "title": "Chalmers called MYEFO a box-ticking exercise. He was right",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTRLTTU0ZzVDTzE1ZGJTRHA1eTVOU3JaV0p2MjMtRXVwbC1kNXdQSUtzbE82WVIzMWJnYmtrN25qUC0zUms0OERLRWtlSUR1eDhPSVRBajhqRDRHOWFZMWhSSFVDQUlNOHViY3FISXU0bER0Ukh6ZzEyWGs1SDdncVgxQU1JZVVHNUVyNjM4M1F1Vmt0UlZ6anVQcE85ZkQ3cHVPUlllWENsVFppellZ?oc=5",
+      "source": "AFR",
+      "date": "2026-12-11T03:23:00.000Z",
       "category": "economy",
       "topics": [
         "budget"
       ],
-      "importance": 1.75
+      "importance": 2.25
     },
     {
       "title": "MYEFO 2026: Labor’s mid-year budget update could delay RBA interest rate cuts until August",
@@ -244,7 +251,18 @@
       "topics": [
         "budget"
       ],
-      "importance": 1.75
+      "importance": 1.5
+    },
+    {
+      "title": "Interest rates will go down. But, sorry to say, the real pain hasn’t hit yet",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV3N3UVJGNHRPZ3N6NnIzV0lhWDA1dXRVNWxHZG1tVi1JVlZWUnNmTGUzNkpzV010UDdCc1NqbXZaT1NVQy1ZTXVsWDRMd0k5cFlwZExrUFQtTGJhc3UySC10RzVDeHpDTk1sNWFJci1iXy1MbXpfakpPeXh5d3U3a3VHRFR4QWktb1NOSjVvRkJzeU5NeE5KLVQyMkRIRG5zcDF5V3IwVHRET2I3ekFsRWJ6NDVTMm1xQ3Q3R0dHekVfMkxkd3BxZk1nX0JwOXVHZ0ZSSw?oc=5",
+      "source": "SMH.com.au",
+      "date": "2026-12-10T18:30:00.000Z",
+      "category": "economy",
+      "topics": [
+        "rates"
+      ],
+      "importance": 2
     },
     {
       "title": "Australia Keeps Interest Rates at 18-Year High: ETFs in Focus",
@@ -255,7 +273,7 @@
       "topics": [
         "rates"
       ],
-      "importance": 2.25
+      "importance": 2
     },
     {
       "title": "What does the US Fed rate rise mean for Australia? The dollar dipped and the RBA stays at 4.85%",
@@ -276,6 +294,17 @@
       "category": "rba",
       "topics": [
         "rates"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "Budget update poised to expose Treasury’s shortcomings",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR1FjRXkzOF9oSkVRSS00RXdSQmpTSW9OUElyS3lTc0RRM3RaSWJVZUc5bUU0Qno3VXZ3ZktfYUJCcG5Qd2tMdGVUU3dhWFdmX1M0bldqNmdXTml5cUZPTzlqaDhOLVZWYlF4Ry1JVVZYamo4dlNZUjVYTDhqcDU5NjhoSUdTNDNYZVlUWTNhS2hEZVJrMUtKZVFCNzlTT0RsOVVQczVjRmJJU0Y3Rzd5Y3YzNVVfRW1OWFNsUUJFS1BYRDVVaFNkaEZHalVHOEk?oc=5",
+      "source": "The Nightly",
+      "date": "2026-12-10T08:00:00.000Z",
+      "category": "economy",
+      "topics": [
+        "budget"
       ],
       "importance": 2
     },
@@ -320,28 +349,6 @@
         "housing"
       ],
       "importance": 1
-    },
-    {
-      "title": "Fed Interest Rate Decision December 2026: Australian Time and Market Outlook",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZF9wRzluX2V5SUZoNC1iQTlXaGRxQy1ib3A4LWYtUTJrdm04NnlIa1p0RGtiV01QdnowM1hrd2ItYnprMGFKN2NOQnNBc0dZTEtpejNnWEtJZ0VFVUJNLXFmU2QxYXRzWFItbjFLOXc4RUk4RnNmZlNpakUzMU02M1pYcVFUNWctUV9KeVVmNWdGNGduRi1YMTJ0eHZuRU1KQ3c?oc=5",
-      "source": "Mitrade",
-      "date": "2026-12-09T07:36:13.000Z",
-      "category": "economy",
-      "topics": [
-        "rates"
-      ],
-      "importance": 2
-    },
-    {
-      "title": "Budget update poised to expose Treasury’s shortcomings",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR1FjRXkzOF9oSkVRSS00RXdSQmpTSW9OUElyS3lTc0RRM3RaSWJVZUc5bUU0Qno3VXZ3ZktfYUJCcG5Qd2tMdGVUU3dhWFdmX1M0bldqNmdXTml5cUZPTzlqaDhOLVZWYlF4Ry1JVVZYamo4dlNZUjVYTDhqcDU5NjhoSUdTNDNYZVlUWTNhS2hEZVJrMUtKZVFCNzlTT0RsOVVQczVjRmJJU0Y3Rzd5Y3YzNVVfRW1OWFNsUUJFS1BYRDVVaFNkaEZHalVHOEk?oc=5",
-      "source": "The Nightly",
-      "date": "2026-12-09T07:00:00.000Z",
-      "category": "economy",
-      "topics": [
-        "budget"
-      ],
-      "importance": 2
     },
     {
       "title": "The RBA’s road to relief: What’s next for interest rates as 2026 wraps up",
@@ -427,18 +434,6 @@
       "category": "property",
       "topics": [],
       "importance": 0.5
-    },
-    {
-      "title": "Major shift emerging in Adelaide’s housing market",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTVZQSG14UkxPTjZpNGFRV2QzUl9LeFYyWUZVVWlBRkI2T2JXcVF3NXI2ZXBka3l3N2pRVTNDNlFjUjZUemszcFlfNlRveWo4Z3FyQnVDdUZXWlY1dXpMS1IxZHdMUkZJUXljTmlKVnFRd29hUzhFV0EwZ1hFc0xkM3hvZEZ0TGstODh2Mg?oc=5",
-      "source": "Real Estate",
-      "date": "2026-12-08T04:22:04.000Z",
-      "category": "adelaide",
-      "topics": [
-        "housing",
-        "adelaide"
-      ],
-      "importance": 1.5
     }
   ]
 }
