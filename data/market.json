@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-12T01:19:59.563Z",
+  "generatedAt": "2026-12-12T10:52:36.818Z",
   "model": "gemini-flash-latest",
-  "headline": "High borrowing costs and emerging stock additions create a cautious backdrop for Adelaide's eastern suburbs",
-  "outlook": "Purchasing across Adelaide's blue-chip eastern fringe—including Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont—requires navigating contradictory signals and substantial macro uncertainty. While 2026 data reflects premium price levels across these suburbs, varying from around $1.885 million in Beaumont to $2.92 million in Toorak Gardens, thin transaction volumes (such as Tusmore's 8 recorded sales in 2026) introduce considerable statistical volatility. Concurrently, regional headlines point to broader Adelaide housing stock rising nearly 50%, which may gradually expand choice, even as local eastern turnover remains reasonably brisk with a median of 19 days on market. With the RBA cash rate sitting at 4.85% and headline mortgage rates at 6.5%, ongoing serviceability constraints and persistent inflation (CPI at 3.9%) suggest market conditions could face headwinds, though exact price trajectories cannot be reliably predicted.",
-  "timing": "For a family seeking a long-term principal residence, attempting to pinpoint the bottom or top of the market carries significant risk. Given that cash rate forecasts project possible increases toward 5.00% in 2027 (with upper-bound forecast ranges exceeding 5.7%), buyers should focus on strict borrowing discipline and stress-testing mortgage repayments against higher rates rather than market timing. With broader market stock expanding, prospective buyers may find improved selective choice; however, waiting solely for broad price declines may disappoint if tightly held eastern school zones remain insulated. The most sensible timing approach is to buy when personal finances accommodate high serviceability buffers and a suitable, uncompromised family home becomes available.",
+  "headline": "Elevated borrowing costs and rising stock create a complex landscape across Adelaide's eastern suburbs",
+  "outlook": "Buyers in Adelaide's premium eastern ring face mixed conditions marked by elevated financing costs and varying local price trajectories. Across key family suburbs, 2026 median prices show solid long-term positioning—such as Glenunga at $2,271,111, Linden Park at $1,950,000, and Toorak Gardens at $2,920,000—yet suburbs with lower transaction volumes like Tusmore ($2,050,000 across 8 sales) illustrate significant data volatility and uncertainty. While active inventory remains relatively swift to move with a median of 19 days on market across 137 active listings, broader Adelaide listings have reportedly surged by nearly 50%. Simultaneously, macro headwinds remain substantial: the RBA cash rate sits at 4.85% following successive increases throughout 2026, standard mortgage rates are at 6.5%, and annual inflation remains elevated at 3.9%. With interest rate forecasts projecting a potential peak of 5.00% in mid-2027 alongside wide forecast ranges, future capital values remain uncertain.",
+  "timing": "For family home buyers, attempting to pinpoint the absolute cyclical low is not advisable given broad economic uncertainties; instead, a measured and disciplined approach is warranted. Although properties are still turning over in a median of 19 days, the reported 50% surge in broader Adelaide housing stock, paired with 8 price reductions among current listings, indicates that buyer options may be expanding. Families should prioritize long-term residential suitability and school catchments while stress-testing their finances against mortgage rates well above the current 6.5% benchmark, particularly with cash rate forecast upper bounds reaching above 5.5% in 2027. Purchasing when the right home appears within a comfortable, non-stretched budget is prudent, rather than relying on future interest rate relief or expecting guaranteed price growth.",
   "risks": [
-    "Mortgage serviceability pressure, with current mortgage rates at 6.5% and cash rate models including upper paths toward 5.7% in 2027",
-    "Rising total inventory across Adelaide, which could alter buyer sentiment and soften resale values",
-    "Volatile median pricing indications driven by low annual sales counts in premium enclaves like Tusmore and Toorak Gardens",
-    "Persistent consumer price inflation (CPI at 3.9%) prolonging restrictive monetary policy settings by the RBA"
+    "Persistent interest rate pressure, with cash rate forecasts projecting a possible peak of 5.00% in mid-2027 and upper model bounds exceeding 5.7%.",
+    "Household budget strain from prevailing 6.5% mortgage rates combined with sticky inflation (CPI at 3.9%).",
+    "Inventory expansion shifting market dynamics, highlighted by headlines reporting housing stock surging nearly 50% across Adelaide.",
+    "Statistical volatility and price unpredictability in tightly held suburbs where transaction volumes are low (e.g., Tusmore recording only 8 sales through three quarters of 2026)."
   ],
   "watch": [
-    "RBA cash rate announcements, monitoring whether the cash rate climbs from the current 4.85% level toward forecast highs",
-    "Days on market and vendor discounting trends, currently at 19 days with 8 recorded price cuts across active listings",
-    "Local eastern suburbs active listing volumes to see if the broader 50% Adelaide stock surge materialises in high-demand eastern catchments",
-    "Quarterly CPI updates to gauge whether inflation decelerates toward the projected 3.36% 4-quarter forecast"
+    "RBA cash rate announcements to see if rates hold at 4.85% or climb toward the 5.00% forecast peak.",
+    "Changes in local days on market from the current 19-day level as new stock enters the market.",
+    "The trajectory of asking price reductions (currently 8 out of 137 active listings).",
+    "Quarterly CPI movements to verify whether inflation moderates from 3.9% toward the 3.36% four-quarter projection."
   ],
   "disclaimer": "Not financial advice."
 }

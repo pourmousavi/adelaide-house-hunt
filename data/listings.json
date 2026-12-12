@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:19:59.563Z",
+  "generatedAt": "2026-12-12T10:52:36.818Z",
   "source": "alerts",
   "listings": [
     {
@@ -600,21 +600,21 @@
       "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_srQx6rbaeLJYst2TDepr5xsN_6Op2egTdvopPLPaZZwRyGLcviYa8isIPBN0IjSBGdwlviZaqv4UKaWhA_x_AGmRD-uDPXfKOgq20SUFJTfCwcen0HLJU0CBETWe4LQEqmrkritHqUbuVcgP1oP5b8nBK41DghrJonHG3xPRdE-azo0R_ySD8-trj08ho3g/4w1/3fgxD6pISEa-YQF4w2oBwQ/h91/h001.hZpmvZuQ9uFJSChlXwHeB8GO-WTo9ZIbweO7Gjd6ZCI",
       "urlIsRedirect": true,
       "headline": null,
-      "address": "10/463 Portrush Road, Glenside SA",
-      "suburb": "Glenside",
+      "address": "3A Jellicoe Street, Linden Park SA",
+      "suburb": "Linden Park",
       "postcode": "5063",
-      "lat": -34.9432413,
-      "lng": 138.6422634,
+      "lat": -34.9401719,
+      "lng": 138.646014,
       "propertyType": null,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "carspaces": 1,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "carspaces": 4,
       "landArea": null,
       "buildingArea": null,
-      "priceText": "Auction 12pm Sat 12th Dec | $920,000",
-      "priceLow": 920000,
-      "priceHigh": 920000,
-      "saleMethod": "auction",
+      "priceText": "$895,000",
+      "priceLow": 895000,
+      "priceHigh": 895000,
+      "saleMethod": "privateTreaty",
       "auctionDate": null,
       "photos": [
         "https://bucket-api.domain.com.au/v1/bucket/image/2021355404_1_1_261125_020652-w4239-h2826"
@@ -623,7 +623,7 @@
       "features": [],
       "dateListed": null,
       "daysOnMarket": 17,
-      "firstSeen": "2026-11-25",
+      "firstSeen": "2026-11-24",
       "priceHistory": [
         {
           "date": "2026-11-25",
@@ -648,6 +648,12 @@
           "priceText": "Auction 12pm Sat 12th Dec | $920,000",
           "priceLow": 920000,
           "priceHigh": 920000
+        },
+        {
+          "date": "2026-12-12",
+          "priceText": "$895,000",
+          "priceLow": 895000,
+          "priceHigh": 895000
         }
       ],
       "salesHistory": [],
@@ -659,33 +665,34 @@
       ],
       "status": "active",
       "alertKind": "new",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-12",
       "origin": "rea",
       "via": "alerts",
       "ai": {
-        "summary": "This two-bedroom, one-bathroom unit is situated on busy Portrush Road with an asking auction guide of $920,000. While offering entry into desirable school zones, the high guide for a two-bedroom unit on an arterial road and three price revisions in eight days indicate challenging buyer interest.",
+        "summary": "Listed at $895,000, this three-bedroom home sits well below the Linden Park median price of $1.63M–$1.95M. However, crucial details including property type, land size, and condition are undisclosed in the listing. Having undergone four price adjustments in just 17 days, further investigation is essential to understand the property's true parameters.",
         "pros": [
-          "Positioned within high-demand eastern school zones",
-          "Low-maintenance layout suitable for smaller households"
+          "Asking price sits well below suburb median.",
+          "Provides three bedrooms and two bathrooms.",
+          "Offers ample parking for four vehicles."
         ],
         "cons": [
-          "Situated on heavily trafficked Portrush Road",
-          "Only two bedrooms and one bathroom",
-          "Three price changes in eight days",
-          "Land size is not disclosed"
+          "Land size and property type are undisclosed.",
+          "Four price adjustments within 17 days.",
+          "No property description or feature details provided.",
+          "No recent comparable sales data available."
         ],
-        "fairValueLow": 760000,
-        "fairValueHigh": 870000,
-        "verdict": "Overpriced",
+        "fairValueLow": 820000,
+        "fairValueHigh": 930000,
+        "verdict": "Worth inspecting",
         "model": "gemini-flash-latest",
-        "generatedAt": "2026-12-03T10:02:20.764Z",
-        "priceText": "Auction 12pm Sat 12th Dec | $920,000",
+        "generatedAt": "2026-12-12T10:52:36.818Z",
+        "priceText": "$895,000",
         "inputVersion": 2
       },
       "alsoAt": [
         {
           "origin": "rea",
-          "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_srQx6rbaeLJYst2TDepr5xsN_6Op2egTdvopPLPaZZwRyGLcviYa8isIPBN0IjSBGdwlviZaqv4UKaWhA_x_AGmRD-uDPXfKOgq20SUFJTfCwcen0HLJU0CBETWe4LQEqmrkritHqUbuVcgP1oP5b8nBK41DghrJonHG3xPRdE-azo0R_ySD8-trj08ho3g/4w1/3fgxD6pISEa-YQF4w2oBwQ/h92/h001.kdp3o8wLI7zQ_w6knPKcBJEy5hO1_YQLOuZrh2QEd0c"
+          "url": null
         }
       ]
     },
@@ -838,75 +845,6 @@
           "url": "https://ablink.campaign.realestate.com.au/uni/ss/c/u001.NE3lvwpckgDoHAGf9DjdBznLUkRQDXWoBLSDzBlISdUK0wTcStNt3FSHhauCbQ_J_srQx6rbaeLJYst2TDepr5xsN_6Op2egTdvopPLPaZZwRyGLcviYa8isIPBN0IjSBGdwlviZaqv4UKaWhA_x_AGmRD-uDPXfKOgq20SUFJTfCwcen0HLJU0CBETWe4LQEqmrkritHqUbuVcgP1oP5b8nBK41DghrJonHG3xPRdE-azo0R_ySD8-trj08ho3g/4w1/3fgxD6pISEa-YQF4w2oBwQ/h92/h001.kdp3o8wLI7zQ_w6knPKcBJEy5hO1_YQLOuZrh2QEd0c"
         }
       ]
-    },
-    {
-      "id": "rea-r1khgo3e",
-      "url": null,
-      "headline": null,
-      "address": "3A Jellicoe Street, Linden Park SA",
-      "suburb": "Linden Park",
-      "postcode": null,
-      "lat": -34.9401719,
-      "lng": 138.646014,
-      "propertyType": null,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "carspaces": 4,
-      "landArea": null,
-      "buildingArea": null,
-      "priceText": "$2,250,000 - $2,475,000",
-      "priceLow": 2250000,
-      "priceHigh": 2475000,
-      "saleMethod": "privateTreaty",
-      "auctionDate": null,
-      "photos": [
-        "https://bucket-api.domain.com.au/v1/bucket/image/2021320562_1_1_261111_060926-w2000-h1333"
-      ],
-      "description": "",
-      "features": [],
-      "dateListed": null,
-      "daysOnMarket": 18,
-      "firstSeen": "2026-11-24",
-      "priceHistory": [
-        {
-          "date": "2026-11-24",
-          "priceText": "$2,250,000 - $2,475,000",
-          "priceLow": 2250000,
-          "priceHigh": 2475000
-        }
-      ],
-      "salesHistory": [],
-      "inspections": [],
-      "agents": [],
-      "zones": [
-        "Linden Park Primary School",
-        "Glenunga International High School"
-      ],
-      "status": "active",
-      "alertKind": null,
-      "lastSeen": "2026-11-24",
-      "origin": "rea",
-      "via": "alerts",
-      "ai": {
-        "summary": "This three-bedroom residence in Linden Park carries an asking guide of $2,250,000 to $2,475,000 with four car spaces. The quote sits well above the suburb's historical median of $1,635,000 in 2025 and $1,950,000 in 2026. Without land size or building specifications to justify the premium, it appears priced above prevailing market benchmarks.",
-        "pros": [
-          "Generous four-car parking capacity",
-          "Prime Linden Park school zone address",
-          "Newly listed with minimal market fatigue"
-        ],
-        "cons": [
-          "Asking guide sits substantially above median",
-          "Land size is undisclosed",
-          "High price point amid 6.2% mortgage rates"
-        ],
-        "fairValueLow": 1750000,
-        "fairValueHigh": 2100000,
-        "verdict": "Overpriced",
-        "model": "gemini-flash-latest",
-        "generatedAt": "2026-11-24T19:26:17.119Z",
-        "priceText": "$2,250,000 - $2,475,000",
-        "inputVersion": 2
-      }
     },
     {
       "id": "rea-r1lpusoo",
@@ -1377,7 +1315,7 @@
       "features": [],
       "dateListed": null,
       "daysOnMarket": 9,
-      "firstSeen": "2026-11-24",
+      "firstSeen": "2026-12-03",
       "priceHistory": [
         {
           "date": "2026-12-03",
