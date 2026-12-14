@@ -234,6 +234,10 @@
   "13 randolph avenue fullarton": {
     "miss": "2026-12-07T21:35:59.091Z"
   },
+  "13 whitmore square adelaide sa 5000": {
+    "lat": -34.9323039,
+    "lng": 138.5932362
+  },
   "14 east terrace beaumont": {
     "lat": -34.9475797,
     "lng": 138.6597583
@@ -471,6 +475,10 @@
     "lng": 138.6250243
   },
   "2 barr smith drive urrbrae": {
+    "lat": -34.9682108,
+    "lng": 138.6403498
+  },
+  "2 barr smith drive urrbrae sa": {
     "lat": -34.9682108,
     "lng": 138.6403498
   },
