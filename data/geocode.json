@@ -67,6 +67,10 @@
     "lat": -34.9552265,
     "lng": 138.6411049
   },
+  "10 st albyns avenue toorak gardens sa": {
+    "lat": -34.9361025,
+    "lng": 138.6373147
+  },
   "10 taminga avenue glenunga": {
     "lat": -34.9547382,
     "lng": 138.6420414
@@ -82,6 +86,10 @@
   "102 sydney street glenunga": {
     "lat": -34.9469336,
     "lng": 138.6414638
+  },
+  "103b hill street netherby sa 5062": {
+    "lat": -34.9753272,
+    "lng": 138.6250991
   },
   "106 young street parkside": {
     "lat": -34.9440429,
@@ -1107,6 +1115,10 @@
   "53 sturdee st linden park sa 5065": {
     "lat": -34.9448385,
     "lng": 138.6487904
+  },
+  "54 cheltenham street highgate sa": {
+    "lat": -34.9590642,
+    "lng": 138.6235939
   },
   "549 fullarton road netherby": {
     "lat": -34.9663443,
