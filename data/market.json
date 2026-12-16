@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T09:25:47.290Z",
+  "generatedAt": "2026-12-16T18:46:25.295Z",
   "model": "gemini-flash-latest",
-  "headline": "High borrowing costs meet eastern Adelaide resilience, creating an uncertain environment for buyers",
-  "outlook": "Across Adelaide's eastern suburbs, recent data presents a mixed and uncertain picture against significant macroeconomic pressure. In 2026 to date, median sale prices remain historically elevated in enclaves such as Toorak Gardens ($2,920,000), Glenunga ($2,271,111), and Linden Park ($1,950,000), while Tusmore has eased from $2,378,190 in 2025 to $2,050,000, and St Georges has held steady around $2,060,000. Low sales volumes across these pockets introduce notable statistical volatility, making future price movements difficult to predict. Market activity shows continued buyer engagement, evidenced by a swift median of 23 days on market across 137 active listings. However, borrowing capacity faces clear headcurrents: the cash rate has reached 4.85%, standard mortgage rates sit at 6.5%, and simple forecasts indicate the cash rate could peak near 5.00% in mid-2027 before seeing any relief. With broader headlines highlighting recession concerns, national property turbulence, and elevated inflation (CPI at 3.9%), whether eastern suburb values maintain recent levels or face downward pressure remains uncertain.",
-  "timing": "For a family purchasing a home, attempting to precisely time this market carries substantial risk given conflicting signals between tight local turnaround times and wider macroeconomic headwinds. With borrowing costs at 6.5% and the cash rate projected to remain elevated near 4.85% to 5.00% through much of 2027, purchasing should be dictated by household borrowing buffers and long-term family requirements rather than expectations of short-term price appreciation. If your family has secure financing that can comfortably absorb potential rate increases within the forecasted upper bound, proceeding when an appropriate home appears is viable, but buyers should exercise caution, avoid stretched budgets, and closely inspect property-specific conditions rather than relying on broader market momentum.",
+  "headline": "Adelaide East Prestige Market Faces Balancing Act Between High Debt Servicing Costs and Tightly Held Supply",
+  "outlook": "Purchasing conditions in Adelaide's blue-chip eastern suburbs remain complex as macroeconomic pressures intersect with persistent local demand. The cash rate climbed sharply through 2026 to 4.85%, pushing standard mortgage rates to 6.50% while headline CPI sits elevated at 3.90%. Despite models forecasting the cash rate could peak near 5.00% in mid-2027 before gradually easing, broader indicators present mixed signals—ranging from economists projecting rate cuts to warnings of a mild recession in 2027. Across the target eastern pocket, 2026 medians reflect both resilient pricing and thin turnover volatility: Toorak Gardens reached $2,920,000 across 12 recorded sales and Glenunga achieved $2,271,111 across 25 sales, whereas Tusmore eased to $2,050,000 across 8 transactions, and Beaumont and Linden Park settled at $1,885,000 and $1,950,000 respectively. With active listings at 137 and days on market tight at 24 days alongside minimal discounting (8 price reductions), scarcity persists; however, the future direction of prices cannot be guaranteed given significant economic uncertainty.",
+  "timing": "For a family seeking a long-term home in these tightly held catchments, purchasing decisions should be guided by household solvency and borrowing buffers rather than attempts to time an unpredictable market. Current borrowing costs require stress-testing family finances well above the prevailing 6.50% mortgage rate, particularly with forecast model upper bounds reaching above 5.50% during 2027. If your household possesses stable employment, a comfortable liquidity reserve, and an intention to hold the property over many years, entering the market when a suitable family home emerges is reasonable. However, buyers should remain cautious: do not stretch beyond sensible debt limits on expectations of prompt rate relief, especially with economic growth potentially slowing into 2027.",
   "risks": [
-    "Mortgage rates remain elevated at 6.5%, with cash rate forecasts pointing to a potential peak of 5.00% in mid-2027 and upper model bounds above 5.70%.",
-    "Broader economic weakness and recession fears highlighted in recent headlines could spill over into household sentiment and high-end property demand.",
-    "Low transaction volumes in specific suburbs (such as 8 sales in Tusmore and 12 in Toorak Gardens in 2026) heighten pricing unpredictability and valuation volatility.",
-    "Persistent inflation (CPI at 3.9%) may delay anticipated monetary easing into late 2027 or 2028."
+    "Extended high borrowing costs, with current mortgage rates at 6.50% and cash rate models showing potential peaks of 5.00% in mid-2027.",
+    "Macroeconomic slowdown, including risks of a mild recession in 2027 which could impact household income security and wider buyer sentiment.",
+    "Data noise and valuation volatility in tightly traded premium suburbs where thin transaction volumes (such as 8 sales in Tusmore or 12 in Toorak Gardens) skew price medians.",
+    "Persistent domestic inflation (CPI at 3.90%) eroding real purchasing power and family disposable income."
   ],
   "watch": [
-    "RBA cash rate announcements and monetary policy guidance relative to the current 4.85% baseline.",
-    "Shifts in local selling velocity, tracking whether the 23-day median days on market begins to extend.",
-    "Increases in discounting behavior beyond the currently recorded 8 properties with price cuts.",
-    "The trajectory of the unemployment rate (currently 4.9%) and inflation figures moving toward the 3.36% forecast."
+    "RBA rate determinations through early 2027 to see if cash rates plateau at 4.85% or climb toward the forecast 5.00% ceiling.",
+    "Quarterly inflation figures to track whether headline CPI decelerates toward the 3.36% four-quarter forecast.",
+    "Local market inventory and discounting behavior, specifically whether active listings expand beyond 137 and price cuts increase from 8.",
+    "National unemployment movements (currently 4.90%) as an indicator of broader economic and labour market resilience."
   ],
   "disclaimer": "Not financial advice."
 }
