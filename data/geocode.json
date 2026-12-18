@@ -159,6 +159,10 @@
     "lat": -34.9531394,
     "lng": 138.6521735
   },
+  "1101 96 north terrace adelaide sa 5000": {
+    "lat": -34.9221243,
+    "lng": 138.5945533
+  },
   "111 devereux road beaumont": {
     "lat": -34.9492731,
     "lng": 138.6533738
@@ -790,6 +794,10 @@
     "lat": -34.9425871,
     "lng": 138.6098845
   },
+  "321 304 waymouth street adelaide sa 5000": {
+    "lat": -34.9262494,
+    "lng": 138.5902714
+  },
   "32a wootoona terrace st georges": {
     "lat": -34.9550202,
     "lng": 138.6481268
@@ -1029,6 +1037,10 @@
     "lng": 138.6515408
   },
   "49 mount osmond road mount osmond": {
+    "lat": -34.9629967,
+    "lng": 138.6570511
+  },
+  "49 mount osmond road mount osmond sa": {
     "lat": -34.9629967,
     "lng": 138.6570511
   },

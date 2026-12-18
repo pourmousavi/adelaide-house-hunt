@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:10:53.675Z",
+  "generatedAt": "2026-12-18T14:49:13.865Z",
   "cashRate": {
     "current": 4.85,
     "asOf": "2026-12-17",
@@ -1434,8 +1434,8 @@
     "label": "Owner-occupier variable, new loans, all institutions (RBA F6)"
   },
   "unemployment": {
-    "current": 4.9,
-    "asOf": "2026-10",
+    "current": 4.8,
+    "asOf": "2026-11",
     "history": [
       {
         "date": "2015-01",
@@ -1631,7 +1631,7 @@
       },
       {
         "date": "2019-01",
-        "value": 5
+        "value": 5.1
       },
       {
         "date": "2019-02",
@@ -2004,6 +2004,10 @@
       {
         "date": "2026-10",
         "value": 4.9
+      },
+      {
+        "date": "2026-11",
+        "value": 4.8
       }
     ],
     "label": "Seasonally adjusted, % of labour force (ABS via RBA H5)"

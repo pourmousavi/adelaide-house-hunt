@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-18T00:10:53.675Z",
+  "generatedAt": "2026-12-18T14:49:13.865Z",
   "model": "gemini-flash-latest",
-  "headline": "Elevated mortgage rates and macro uncertainty urge a disciplined approach in Adelaide's eastern suburbs",
-  "outlook": "Recorded 2026 median prices across the eastern suburbs reflect high entry levels, ranging from $1,885,000 in Beaumont and $1,950,000 in Linden Park to $2,050,000 in Tusmore, $2,060,000 in St Georges, $2,271,111 in Glenunga, and $2,920,000 in Toorak Gardens, though turnover remains thin with fewer than 30 sales logged per suburb across the first three quarters. Current listings show a fast median turnaround of 25 days on market, with 8 price cuts observed across 137 active listings. However, the macroeconomic landscape introduces substantial uncertainty: the cash rate has climbed to 4.85%, prevailing mortgage rates are at 6.5%, and CPI inflation stands at 3.9%. Forecast cash rates show wide forecast intervals—ranging from a low of 4.27% to a high of 5.72% by mid-2027—meaning price trajectories and borrowing power could shift unpredictably in either direction.",
-  "timing": "For a family purchasing a long-term home, decisions should be anchored to borrowing capacity and balance sheet resilience rather than expectations of capital appreciation or market timing. While recent headlines report economist predictions of potential RBA rate cuts in May 2027, simple baseline models indicate rates could remain elevated near 4.85% to 5.00% across 2027. Buying now requires comfortable affordability under 6.5% mortgage rates and stress-testing against potential forecast highs near 5.75% to 5.83%. If the household has secure financing and finds a home meeting specific family requirements, transacting is viable, but waiting is equally valid if suitable stock is constrained or borrowing buffers feel narrow.",
+  "headline": "Adelaide Eastern Suburbs Hold High Medians Amid Tight Stock, Though Heavy Financing Costs Pose Lingering Uncertainty",
+  "outlook": "Adelaide's premier eastern suburbs (Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont) continue to demonstrate high median values, with recent 2026 sales figures ranging from approximately $1.88m in Beaumont to upwards of $2.9m in Toorak Gardens, despite some year-to-year volatility in thinner volumes such as Tusmore's retreat to $2.05m. The local market remains comparatively tight, evidenced by a modest pool of 137 active listings across broader tracking, a rapid median 26 days on market, and just 8 recorded price reductions. However, macro headwinds remain a serious consideration for buyers. The RBA cash rate sits elevated at 4.85%—with prevailing mortgage rates around 6.50% and simple forecasts pointing toward potential terminal cash rates touching 5.00% mid-2027—meaning serviceability will test family balance sheets even as headline inflation shows signs of cooling toward 3.36% over the coming year.",
+  "timing": "For a family seeking a long-term home in these tightly held eastern catchments, buying should be dictated by budget durability and finding the right property rather than attempting to time market fluctuations. The persistence of high borrowing costs (6.5%) and forecasts indicating the cash rate could range anywhere between 3.68% and 5.75% by late 2027 mean financial stress remains a risk if stretching capacity. However, because transaction volumes in suburbs like Toorak Gardens (12 sales in 2026) and Linden Park (16 sales) remain structurally limited and days on market are low (26 days), quality stock rarely lingers. Families with pre-approved finance and ample borrowing buffers may proceed cautiously when suitable stock appears, while those reliant on anticipated rate cuts in 2027 should hold off until household cash flows are fully insulated against persistent higher borrowing rates.",
   "risks": [
-    "High borrowing costs with standard mortgage rates at 6.5% and cash rate forecast highs reaching up to 5.72%–5.83% in 2027.",
-    "Low sales volume across the target eastern suburbs (e.g., Tusmore recording only 8 sales and Toorak Gardens 12 sales in 2026), creating high volatility and limited price visibility.",
-    "Macroeconomic vulnerabilities, including ongoing inflation (CPI at 3.9%) and public discussion around stagflation and economic uncertainty.",
-    "Potential changes to purchasing power if unemployment (currently 4.9%) continues to show signs of softening."
+    "Mortgage rates hovering at 6.50% alongside cash rate projections that allow for upside risk up to 5.72% in mid-2027, maintaining acute serviceability strain.",
+    "Very thin transaction volumes in high-end suburbs (e.g., Tusmore recording 8 sales and Toorak Gardens 12 in 2026), which can mask underlying volatility in achievable asset prices.",
+    "Weakening broader economic metrics, including rising unemployment (4.8%) and media reports highlighting rising full-time job losses and pressures on parental financial support ('Bank of Mum and Dad').",
+    "Stagflationary risks and persistent underlying inflation (CPI at 3.9%), which may delay any anticipated central bank monetary easing."
   ],
   "watch": [
-    "RBA cash rate announcements and revisions to the current 4.85% cash rate.",
-    "Listing market dynamics, specifically active supply (137 listings), median days on market (25 days), and listings with price cuts (currently 8).",
-    "Inflation trend data, particularly whether the CPI moves towards the 3.36% 4-quarter forecast or stays elevated.",
-    "Unemployment figures following the latest 4.9% reported rate to gauge labor market stability."
+    "RBA monetary policy decisions and movements in the 4.85% cash rate through early-to-mid 2027.",
+    "Shifts in local inventory depth, particularly changes in the current 137 active listings and the frequency of price discounts (presently 8).",
+    "Median days on market creeping upwards from the current 26 days as an early signal of seller concession.",
+    "Unemployment rate trends and labor market stability, currently sitting at 4.8%."
   ],
   "disclaimer": "Not financial advice."
 }
