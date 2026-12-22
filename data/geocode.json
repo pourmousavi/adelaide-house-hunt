@@ -244,7 +244,7 @@
     "lng": 138.6079337
   },
   "13 randolph avenue fullarton": {
-    "miss": "2026-12-15T04:45:56.861Z"
+    "miss": "2026-12-22T15:41:17.564Z"
   },
   "13 whitmore square adelaide sa 5000": {
     "lat": -34.9323039,
@@ -714,6 +714,14 @@
     "lat": -34.9492753,
     "lng": 138.6561152
   },
+  "2b marlborough street fullarton sa": {
+    "lat": -34.9585521,
+    "lng": 138.6130208
+  },
+  "2b marlborough street fullarton sa 5063": {
+    "lat": -34.9585521,
+    "lng": 138.6130208
+  },
   "3 22 seaforth avenue hazelwood park": {
     "lat": -34.9440854,
     "lng": 138.6563854
@@ -887,7 +895,7 @@
     "lng": 138.6189612
   },
   "394a kensington road erindale": {
-    "miss": "2026-12-15T04:45:56.861Z"
+    "miss": "2026-12-22T15:41:17.564Z"
   },
   "39a claremont avenue netherby": {
     "lat": -34.9707032,
@@ -898,7 +906,7 @@
     "lng": 138.6395935
   },
   "39c high street kensington": {
-    "miss": "2026-12-15T04:45:56.861Z"
+    "miss": "2026-12-22T15:41:17.564Z"
   },
   "3a gladstone street fullarton": {
     "lat": -34.9483271,
@@ -1359,6 +1367,10 @@
   "80 cheltenham street malvern": {
     "lat": -34.9596685,
     "lng": 138.6115853
+  },
+  "801 5 regent street north adelaide sa 5000": {
+    "lat": -34.9302228,
+    "lng": 138.6084977
   },
   "805 104 north terrace adelaide sa 5000": {
     "lat": -34.9220994,
