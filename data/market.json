@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T15:41:17.564Z",
+  "generatedAt": "2026-12-23T01:00:39.337Z",
   "model": "gemini-flash-latest",
-  "headline": "Elevated borrowing costs and mixed eastern suburb performance create a challenging, uncertain buying environment for 2027.",
-  "outlook": "Prospective buyers in Adelaide's eastern suburbs face an intricate combination of high financing costs and varied local price patterns. The cash rate ended 2026 at 4.85% following successive increases, with current mortgage rates averaging 6.50% and central forecasts anticipating a possible peak of 5.00% by mid-2027 within a wide range of uncertainty (4.27% to 5.72%). Across the target suburbs, 2026 median prices show divergent conditions on restricted volumes: Glenunga ($2,271,111 across 25 sales) and Toorak Gardens ($2,920,000 across 12 sales) posted increases, while St Georges remained flat ($2,060,000 across 13 sales) and Tusmore softened to $2,050,000 across 8 sales. With active market supply sitting at 139 listings, a median 30 days on market, and 8 listings recording price reductions, demand remains steady but operates under tightening broader household budgets and record mortgage repayment burdens.",
-  "timing": "For a family purchasing an owner-occupier home, precise market timing remains highly uncertain given competing macroeconomic signals and thin localized sales volumes. Rather than waiting for potential rate cuts—which simple models project may not materialize until late 2027 or 2028, and remain subject to inflation pressures—buyers should focus on financial durability. If purchasing in the near term, ensure mortgage commitments are stress-tested against the forecast cash rate upper bound of 5.72%. If suitable family properties are unavailable or borrowing buffers are thin, waiting for inventory to broaden or for policy clarity in mid-2027 can provide greater stability, provided one accepts the risk of ongoing price variability.",
+  "headline": "Elevated Borrowing Costs and Thin Turnover Signal Caution for Adelaide's Eastern Suburbs",
+  "outlook": "Prospective buyers in Adelaide's premium eastern suburbs—including Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont—face a complex environment defined by high borrowing costs and low transaction volumes. With the RBA cash rate at 4.85%, prevailing mortgage rates at 6.5%, and inflation remaining stubborn at 3.9%, macroeconomic pressures continue to constrain household budgets. While 2026 recorded medians remain elevated across these blue-chip pockets—ranging from approximately $1.89M in Beaumont to $2.92M in Toorak Gardens—sales numbers are thin (e.g., just 8 sales recorded in Tusmore and 12 in Toorak Gardens through three quarters), meaning local median data carries high statistical uncertainty. With broader headlines noting housing downturn pressures nationally and the cash rate projected to test 5.00% by mid-2027, the eastern market exhibits signs of resilience but cannot be viewed in isolation from tight credit conditions.",
+  "timing": "For family home buyers, current conditions favour thorough financial stress-testing rather than rushing to preempt market movements. The presence of 139 active listings, a modest median of 30 days on market, and 8 price reductions suggest that while demand has not evaporated, urgency has tempered. Given that official forecasts model the cash rate remaining between 4.80% and 5.00% across 2027 before any potential easing, waiting for borrowing costs to fall carries no guarantee. Buyers should prioritize finding a long-term home within a conservative borrowing limit that accounts for potential further rate hikes, rather than attempting to time cyclical peaks or troughs in tightly held, low-turnover pockets.",
   "risks": [
-    "Monetary policy headwinds, with cash rate forecasts projecting potential increases up to 5.00% (upper forecast bound reaching 5.72% in mid-2027), adding pressure to mortgage serviceability.",
-    "Household budget strain, with broader indicators highlighting that mortgage repayments are consuming a record share of disposable income alongside an unemployment rate of 4.8%.",
-    "High volatility in premium suburb medians driven by low sales volumes, as seen in Tusmore (8 sales) and Toorak Gardens (12 sales) through three quarters of 2026.",
-    "Persistent consumer inflation (currently 3.90% year-ended) which could keep interest rates elevated longer than anticipated."
+    "Further monetary tightening, with forecasts projecting cash rates potentially reaching 5.00% by mid-2027 and maintaining mortgage rates at or above 6.5%.",
+    "Sticky inflation (CPI currently 3.9%) outstripping real wage growth and tightening family balance sheets.",
+    "Small sample sizes and low transaction volumes in suburbs like Tusmore (8 sales) and Toorak Gardens (12 sales), creating volatile median pricing signals.",
+    "Downside risk from broader national downturn dynamics leading to increased vendor concessions and softer demand."
   ],
   "watch": [
-    "RBA cash rate decisions throughout early 2027 to see if the policy rate holds at 4.85% or climbs toward the 5.00% forecast.",
-    "Shifts in local inventory metrics, particularly changes in median days on market (currently 30) and the frequency of price cuts (currently 8).",
-    "Quarterly sales transaction volumes in Linden Park, Glenunga, and Beaumont to gauge whether buyer depth is sustaining current pricing tiers.",
-    "Headline CPI trajectory toward the 3.36% four-quarter forecast as an indicator of broader financial relief."
+    "RBA cash rate movements and policy announcements throughout early to mid-2027 for confirmation of peak rates.",
+    "Shifts in local inventory and discounting, particularly changes in days on market (currently 30 days) and price cut frequency (currently 8 listings).",
+    "Quarterly headline CPI trajectories against the 3.36% 4-quarter forecast.",
+    "Sales volume patterns across eastern school-zone suburbs to gauge whether listing supply expands or contracts."
   ],
   "disclaimer": "Not financial advice."
 }
