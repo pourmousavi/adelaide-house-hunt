@@ -231,6 +231,10 @@
     "lat": -34.9406657,
     "lng": 138.6231788
   },
+  "129 young street parkside sa 5063": {
+    "lat": -34.9440429,
+    "lng": 138.6167885
+  },
   "12a adnunda place beaumont": {
     "lat": -34.9460693,
     "lng": 138.6561859
@@ -586,6 +590,10 @@
     "lat": -34.9452647,
     "lng": 138.6259638
   },
+  "22 campbell road parkside sa 5063": {
+    "lat": -34.9480667,
+    "lng": 138.6232605
+  },
   "22 cator street glenside": {
     "lat": -34.9426018,
     "lng": 138.6382213
@@ -753,6 +761,14 @@
   "3 6 hollard street frewville sa 5063": {
     "lat": -34.9478088,
     "lng": 138.6300717
+  },
+  "3 76 northumberland street tusmore sa": {
+    "lat": -34.937645,
+    "lng": 138.6507143
+  },
+  "3 76 northumberland street tusmore sa 5065": {
+    "lat": -34.937645,
+    "lng": 138.6507143
   },
   "3 evelyn court beaumont": {
     "lat": -34.9480265,
@@ -1000,6 +1016,10 @@
     "lat": -34.9456974,
     "lng": 138.6256978
   },
+  "408 185 morphett street adelaide sa 5000": {
+    "lat": -34.934871,
+    "lng": 138.5943428
+  },
   "41 lomandra avenue glenside": {
     "lat": -34.9409525,
     "lng": 138.6287626
@@ -1147,6 +1167,10 @@
   "54 cheltenham street highgate sa": {
     "lat": -34.9590642,
     "lng": 138.6235939
+  },
+  "54 corryton street adelaide sa 5000": {
+    "lat": -34.9327991,
+    "lng": 138.6131118
   },
   "549 fullarton road netherby": {
     "lat": -34.9663443,
