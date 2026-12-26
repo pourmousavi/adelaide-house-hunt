@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-12-26T00:53:06.752Z",
+  "generatedAt": "2026-12-26T14:46:51.370Z",
   "items": [
-    {
-      "title": "Proof you’re being totally ripped off",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRm5wT1JwcE5ZdlpNbzVfeTJZdUc1VzZUVFNTeS1MQ0hoa3hxOHdGeHB5RG9iOTRxcEtPN203TUpsUmkyUXRUVG9YZUM4NVJtRkpvZkVKTU9xQjlUZjgtUFVPMU1lbFh4eGN0cTM5blNJYjlrbWVpdURwemVXTTR2STVydGlZU2wzR3VyU2Z3YzVJWEJ6TS1EZG1PVG9MRGRRVkZoT3MtN3o2SUpCQVdsNmc0Tnk5c3dqU09hX0RzMDlEaGJrakxlQTYyWGVLTThhcTlKa052aVVuV1d6el80alI5UGxYRzhHVFJZNm5IWG5SeGxOekpv0gH8AUFVX3lxTE1tQ21UeW5sQUtjZGtpMEhQYjExcXJndzE1bzhJM21BWXFPQVdOcTRibmJGZmp4UTZoSDZHUGtRVHEwQVpMdHFhcEkwQ25XSXpDUlN6LU01RnV1dGQ5N1V0U1pOb2lvaGFKN2RpQnJEOW9xUW1JazFSWjVnMnd0VU1xWG9WbTlJOWtjNE9ReU93YUlZN3EwRF8wMnhnMFhzYjl4ZzNfU3dWcW9KbWUtTVBGSHJVTmsteHpnR2Noc2JYcE5MWlQxRDdFanR0aXJkdVV3R05FU3VHZUo3cDJYejN0N0lpM2ZTU1VsMGFya194UEt3TUdzbGxKNlF2OQ?oc=5",
-      "source": "News.com.au",
-      "date": "2026-12-25T20:15:47.000Z",
-      "category": "economy",
-      "topics": [],
-      "importance": 0.75
-    },
     {
       "title": "Australia's housing crisis pushes would-be home owners overseas",
       "link": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726",
@@ -22,16 +13,13 @@
       "importance": 1.25
     },
     {
-      "title": "Adelaide House Prices in 2027: The Median, Six Monthly Falls and a Still-Positive Year",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXhfN1V1TXlaTm12NFViU3Z1czR4b1YydFRfYWcxVERENzR1eGxwVUNOOXVDSHVzd2pVSzVyZEtldi1VUDVMd2VyNHVvbjRBYzBDUGZzeXNvQlUyTnRRZTNxYWY2amE0THJicVZlZ1FjNm5KdGdQTHo3U2tyRE9odVNyV080Uk0yTi1IT0tCbDFMVzdDcUgxZUhhUUR2R0tnZl9mWE9wSEVRcC0tOEdTWjYyM0FVNkZRY3FRRXZwUVU?oc=5",
-      "source": "stupidDOPE",
-      "date": "2026-12-25T05:59:50.000Z",
-      "category": "adelaide",
-      "topics": [
-        "housing",
-        "adelaide"
-      ],
-      "importance": 1.75
+      "title": "Proof you’re being totally ripped off",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRm5wT1JwcE5ZdlpNbzVfeTJZdUc1VzZUVFNTeS1MQ0hoa3hxOHdGeHB5RG9iOTRxcEtPN203TUpsUmkyUXRUVG9YZUM4NVJtRkpvZkVKTU9xQjlUZjgtUFVPMU1lbFh4eGN0cTM5blNJYjlrbWVpdURwemVXTTR2STVydGlZU2wzR3VyU2Z3YzVJWEJ6TS1EZG1PVG9MRGRRVkZoT3MtN3o2SUpCQVdsNmc0Tnk5c3dqU09hX0RzMDlEaGJrakxlQTYyWGVLTThhcTlKa052aVVuV1d6el80alI5UGxYRzhHVFJZNm5IWG5SeGxOekpv0gH8AUFVX3lxTE1tQ21UeW5sQUtjZGtpMEhQYjExcXJndzE1bzhJM21BWXFPQVdOcTRibmJGZmp4UTZoSDZHUGtRVHEwQVpMdHFhcEkwQ25XSXpDUlN6LU01RnV1dGQ5N1V0U1pOb2lvaGFKN2RpQnJEOW9xUW1JazFSWjVnMnd0VU1xWG9WbTlJOWtjNE9ReU93YUlZN3EwRF8wMnhnMFhzYjl4ZzNfU3dWcW9KbWUtTVBGSHJVTmsteHpnR2Noc2JYcE5MWlQxRDdFanR0aXJkdVV3R05FU3VHZUo3cDJYejN0N0lpM2ZTU1VsMGFya194UEt3TUdzbGxKNlF2OQ?oc=5",
+      "source": "News.com.au",
+      "date": "2026-12-25T17:08:26.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.75
     },
     {
       "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
@@ -53,29 +41,7 @@
       "topics": [
         "adelaide"
       ],
-      "importance": 1.25
-    },
-    {
-      "title": "Australian And New Zealand Dollars Slip As US Inflation Rises",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczlPOHFCdnVRdFJhZGhOWk45YktESjRGRWl0Q2xSbS1UU25sbXNkemxicXZFc1lNbUFTOGtQVVljYjlKR2ZxanltbDhWRmo5c3pjVmVFMmJESVVvRmtFM2VFa01oTVJvazhzRkhhR1QzSkcyaEJGY0YtN3ZuWFI5U1ExOUhHZUx1T3F6RGdKV2VCWnVW?oc=5",
-      "source": "Finimize",
-      "date": "2026-12-23T23:32:25.000Z",
-      "category": "economy",
-      "topics": [
-        "inflation"
-      ],
-      "importance": 2
-    },
-    {
-      "title": "Australia, NZ dollars pressured as US core inflation picks up",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2hGbDNKSExOLUVqQWtOcEk2QnAzOGVJWGtKMERrZWNLODJtb1BENGQ2V0Z6R2VpSnBRdkFTZ2J0ZVBIb0pLUmJhYzB4Um1hQXJucVpYT1EtQzByZjNTWWtBYzdWcm50dEpmbXctQnNvSFpGY2l4bk5ZMVctZy1sZzBSUFEzUVEzbF9TRnJqQUJyVkVIb2oyeU9WMmdKOUE4Q3hrLXFfeFpLUGo3NHNuYWRiaw?oc=5",
-      "source": "marketscreener.com",
-      "date": "2026-12-23T23:29:17.000Z",
-      "category": "economy",
-      "topics": [
-        "inflation"
-      ],
-      "importance": 2
+      "importance": 1
     },
     {
       "title": "Australian Dollar hits pause after a rally, US PCE Inflation takes centre stage",
@@ -89,6 +55,17 @@
       "importance": 2
     },
     {
+      "title": "Mark Humphery-Jenner: Don’t fall for Jim Chalmers’ economic gaslighting",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRG4yOVcxV2h1TkVoWG9YSUVvLTRwRzYyV0xOTWFHU1FhWW5yLWY1eWg3b3h0UlFENWE3ZGVxdzh4N0FtZFR2bVRXc3ltSVotWlRNbkVZc25jOU5aR1hFU014bDNvMlRLbXdiX3l2aERoSFB1UTFPSjJQTUl4SG1FRjVkekllQ2tKMW5fSmFpbWVwT2pjdkVQMmN4RFZON3pzRVNia2M5SVNBOUtHZmNsS3hUWQ?oc=5",
+      "source": "The Nightly",
+      "date": "2026-12-23T10:35:09.000Z",
+      "category": "economy",
+      "topics": [
+        "budget"
+      ],
+      "importance": 2
+    },
+    {
       "title": "Former RBA executive warns of more pain",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVjlmTDlGWXFhOEpQdERrUGhtd0VJeWh3N1pob3BJQWZTamd6M3FTTWxRZGhkcFJYVTNaQ29ncnJVVVByTXcyWVBLRlVyeFNCWFdCbXpVWThKX2lUSExwMlFfWVZ1TzFIT3hOQXVGazhaOGZ5WWswdmtkM2tlNWI3RnByR09peVJUQlFkMWk3UTlqV1dBb3hSMTB3UlZMcFNFOGEtXzE3T0hmc1RqSDdqTTdPVXdwZlZoRThYZ3BIMkprMEJVclJrbnRMYTVuWUFlUkdTcGdjWjUxR21vV19USTBId2hGQQ?oc=5",
       "source": "The Nightly",
@@ -98,18 +75,6 @@
         "rates"
       ],
       "importance": 2
-    },
-    {
-      "title": "RBA leaves door open to further rate hikes as housing downturn clouds outlook",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVzNUUmo3YklXakYzZk13T2JNNlp3V3YwdWNULUhPejdYYUFZaXNiVEpQcEstYjVpSG1pVDZxd0FUUDhPMFRkQzhQN0NvT1lEUlVMd0VmVVdVNFNWZlJXWjhPMHVtRGljSDRTV2d0dFhkSGNPZjNKcmt0Qng5Um9FZ2ZTZlBGYzRQeWlMRGpZZi1EakRSWkhCRDVFenNCbDBYb3B2Q3FhdElGZWJfaWRHSTViNC0xemVMaUxEM0VB?oc=5",
-      "source": "Proactive Investors Australia",
-      "date": "2026-12-23T03:37:30.000Z",
-      "category": "rba",
-      "topics": [
-        "rates",
-        "housing"
-      ],
-      "importance": 2.5
     },
     {
       "title": "Australian Dollar holds steady above 0.6500 as traders await US PCE inflation release",
@@ -143,6 +108,15 @@
         "rates"
       ],
       "importance": 2
+    },
+    {
+      "title": "Why can’t Labor accept basic laws of economics?",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMVNDX0d4Qmw5NDBUYjB2MmwxSG5meGtMamNtemZCa0ZLZzhCZ1BBeUVvcFYyTUFZclh3Wlgtd2tRX1Jfdkl5V3RyN3RNR2tBMWR6bDAxUzZIb3ZQQ28yVi1QVnMtdkxfT3lzZEx5cm5RR0dfTWhXUVd3OWdoVE9BanhzZHpSNUxiaVk5b0lKXy1fUmhQZkZncDFKQ09vbnd6UGMzNWpuSmNUblY0YTJJN0NIbnZ6ejVzQVJTRnRVS0tjZEV2UlRQSVE3S2l5UXc5YVBMOHdZSko2QmtUNVE1bkRkeEpmc3UzTHc5X0tZakVHQlhMbVI5MGVxWXBVRUlYbWUyT1d3MA?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-22T22:10:00.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.5
     },
     {
       "title": "RBA interest rate cuts tixpped as experts predict early relief",
@@ -266,26 +240,6 @@
       "importance": 2
     },
     {
-      "title": "RBA Paused to Wait for New Data, Assess Impact of Earlier Hikes",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc0c3MWVzcmJJUm5CQnlXNVFTRVQ4czhsX2Ztek5razJrN2NXUnlSVXFzaWlXNVowTjkwMWN1Rm9USGNUSTdHaVpZc0NPOUxQZFoxYnBhaFFWRzZVbGFyRjlaNS1hMHNoTlk1UTBJTVJhaDk0Snl5ZTJXUGUxOUhTNnVyTmw4b1gyc0tqaHQ1WFc3WWx6Y2l3enlneTV1dlhaa0NuZmMzX0FpazBEUk5HQ0tFRQ?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-22T00:30:00.000Z",
-      "category": "rba",
-      "topics": [
-        "rates"
-      ],
-      "importance": 2
-    },
-    {
-      "title": "Why can’t Labor accept basic laws of economics?",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMVNDX0d4Qmw5NDBUYjB2MmwxSG5meGtMamNtemZCa0ZLZzhCZ1BBeUVvcFYyTUFZclh3Wlgtd2tRX1Jfdkl5V3RyN3RNR2tBMWR6bDAxUzZIb3ZQQ28yVi1QVnMtdkxfT3lzZEx5cm5RR0dfTWhXUVd3OWdoVE9BanhzZHpSNUxiaVk5b0lKXy1fUmhQZkZncDFKQ09vbnd6UGMzNWpuSmNUblY0YTJJN0NIbnZ6ejVzQVJTRnRVS0tjZEV2UlRQSVE3S2l5UXc5YVBMOHdZSko2QmtUNVE1bkRkeEpmc3UzTHc5X0tZakVHQlhMbVI5MGVxWXBVRUlYbWUyT1d3MA?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-21T23:15:00.000Z",
-      "category": "economy",
-      "topics": [],
-      "importance": 0.5
-    },
-    {
       "title": "Australian property prices tipped to bottom out in 2027 as rate rises peak",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmowMGI3ZlpCRG1aTWlJdF9xaXc3WXZsRG1xTXUxY3BSdVFuOWhIQ3lKaUhmWWVOYmxyRnQ0aXRQa2lzcXJicVRocko0VjZVSE1FSXphbXV5VTFXLUl2TVkzbUVsMVljRTFSRmpLN3FScUh3ZVdmWnl0RjdTUjc2TTU5QUNuRVZndWc3bUpvQ0RYUEViM212RldFYS1tTnliRDFySDhQdkJlTWFnMnpJ?oc=5",
       "source": "Real Estate",
@@ -307,15 +261,25 @@
       "importance": 0.5
     },
     {
-      "title": "Experts claim Australia’s $304b investment in hospitals could help housing prices bounce back",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdWNtQzBWRnp1U0dqZ3JKZnN0enZJUFFtOWI1VS15Z1JBcUM4dHNRTzlOeGtyVzhybHhuZEpueWc0a21aazd1b1FxZ3Q5ZUF2ekM5WkQ0R01NZWswNC1pRzFJcHRpTExpaVJra3JSQWx5alczVEU0TjVfbHozcmdvaURicFEzUktzcGh5YVlMaGktMm5heDFLU3pqUnlpekpyLU5yMjliTkczRzZJLUdJWnpEbERHQnFwUGJCNl8xQmRaelpFVGc?oc=5",
-      "source": "Real Estate",
-      "date": "2026-12-21T02:42:07.000Z",
-      "category": "property",
+      "title": "RBA Interest Rate Forecast: Inflation Could Delay Cuts as Growth Slows",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTHFIZEVGMEo0TnNuRG4yMjh2aVRtREFKeUJ4RmVHT3BlVmlIVTd6R2xPUDVNMjFleGxwT2oyQjF6LUVGOENlODhpVV9FMW5Pa0JsM2RjVjZBcndNeWlIY2dNTXlzMnc0T1B2eEMzbkE2RENrQlhjOGtfZFhQT29XRmhDNEZmRHJZWko5WFNYNExUN3ptN2tVeFFtQWxDY3oyRUxSZDhXQktVYUNZdDJ3T01NRHdfUDZVMlZ5dw?oc=5",
+      "source": "FXEmpire",
+      "date": "2026-12-21T02:01:00.000Z",
+      "category": "rba",
       "topics": [
-        "housing"
+        "rates",
+        "inflation"
       ],
-      "importance": 1
+      "importance": 2
+    },
+    {
+      "title": "Aussie homeowners and businesses told to do what the government won't",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeDZmNk1LUTkwZWV3MEtyRUVWR0FzSnpPbzRsSU9ONnJqdXlxS2NLZmJmQWpNZm8xYnRTTFJNSjF3a0ZrTXdGVF90U2JwZUduZmJNelNUTzdwVHdJaVBqUU1NaXlCR0dtVW8ycURMODEwWVRhSFZfeC1CaGlLNmc4NVRjUVE5djVJMWNTSHVuYngtU2c5dmdPLXliVkFSdDZqY01LU1BFdnU5X3dsRVJmM1p0dTdpeXpGd0ZpMElkSlJTcExDR0FxQnlUVWlPaUlOQXc?oc=5",
+      "source": "Yahoo Finance Australia",
+      "date": "2026-12-19T18:00:00.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.5
     },
     {
       "title": "Everything you need to know about the state of Australia’s property markets in 20 charts – December 2026",
@@ -326,7 +290,7 @@
       "topics": [
         "housing"
       ],
-      "importance": 1
+      "importance": 0.75
     },
     {
       "title": "National Weekly Auction Report – December 19th 2026 | 2026 Home Auction Markets End with Generally Record Low Clearance Rates",
@@ -337,7 +301,7 @@
       "topics": [
         "housing"
       ],
-      "importance": 1
+      "importance": 0.75
     },
     {
       "title": "SA battlers slugged as hidden catch keeps council rates inflated",
@@ -348,7 +312,7 @@
       "topics": [
         "adelaide"
       ],
-      "importance": 1
+      "importance": 0.75
     },
     {
       "title": "G20 cringe and MYEFO dud show Albo and Chalmers are done",
@@ -367,6 +331,15 @@
       "source": "Property Update",
       "date": "2026-12-18T08:31:12.000Z",
       "category": "property",
+      "topics": [],
+      "importance": 0.25
+    },
+    {
+      "title": "A 0.05 per cent spending cut? You can’t be serious, Jim",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTBCd1NPN3Y0MmJCZlJhMGdVR1RVbzZLUHQxd01mWS0xUDBGdUttV2l5b043dDhqZkhPNXVIYkVFNUdIOUdxZU9lLU5zVUMyaFMxcDdCRFYwd0ZBbHVTZ2w5eGYteFVyTF9JWnRFOTByYVBZS3hGZmdXTGhpdkpVc0pWaHR5cF9lbjVMbEJJRlBGeFNLbWlVeDdOVzYyS24xNWRDQVhkQ3FVSHczaXJuZVJfVG5uaTlFNHh6UEdvUTRUejB6cXhpay0wSGdYRE9TNnlnV05n?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-17T18:17:00.000Z",
+      "category": "economy",
       "topics": [],
       "importance": 0.25
     },
@@ -434,6 +407,29 @@
       "category": "economy",
       "topics": [
         "budget"
+      ],
+      "importance": 1.75
+    },
+    {
+      "title": "Why housing is one of the safest forms of investment",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHBLcjZZSjhmeHBqVzZJWXJGaUdjUGR1Z1B5Vm8xUlpPeWhPanFwbzctQzRwUGt6cnlLYmo4dm1Sb2o1c1IzSVBVSmExQks3NTFSUUtlQ0VDTDRSbkxKT0lNTnUydmNNQVdmbzUtd1N5U0k1YjROVlJxQVhqbkxwN1JrTTNuQlBlZ0ZZ?oc=5",
+      "source": "Property Update",
+      "date": "2026-12-16T06:31:06.000Z",
+      "category": "property",
+      "topics": [
+        "housing"
+      ],
+      "importance": 0.75
+    },
+    {
+      "title": "The RBA's inflation strategy could undermine Australia's productivity",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORTZJZmxZN1hfcUNlMVBMZGNFTnlHMDZEbWxPS192a04tcDhWN3NUc0UwLW1vRlVwMklDTGVpV1A5UGFpR3YyOE1tem5kNi1FZTZ4dXZ5UlZrY2VpVUV0TGhJYnpqT0Q2azhCeEpyQ1c4MHRRenZDZ1FyTThtalpxdi01dUNLUW5pcU9iRFZNa0JwSmlBbU1ObjF4MHJrS0NZZUZMdnQ2d1VPQXM?oc=5",
+      "source": "thepoint.com.au",
+      "date": "2026-12-16T03:56:48.000Z",
+      "category": "rba",
+      "topics": [
+        "rates",
+        "inflation"
       ],
       "importance": 1.75
     }
