@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-26T14:46:51.370Z",
+  "generatedAt": "2026-12-27T00:20:57.821Z",
   "items": [
+    {
+      "title": "No more rate hikes, urges NSW treasurer amid warning of economy ‘evenly poised’",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT3A1UWZPM0VMR2RrZmRGQ0Z0V2RSaU1fTV93Tzh3dkZLdXNJQ2g4Q09uUFV3d0pmVTkxYmVnTzVvbF9PMndacTY3aFh3V1k5ZXBrbGdONkZjVTlRZWtETXVBcjZ2OE4tTF9OWVBEbV83cVZ0MzZEbWtwWGo4T0I0b0hvNXBWcHAyeXg3LTZKVVB1Z1FneHhZQjlWWVRwZmhrV0JPenpYUXUweEdrMGp2M2g2ZE1DQkRUTjBSbFZTbXF6Q0Q1WXZtb0tGelRFQQ?oc=5",
+      "source": "SMH.com.au",
+      "date": "2026-12-26T18:00:00.000Z",
+      "category": "rba",
+      "topics": [
+        "rates"
+      ],
+      "importance": 2.25
+    },
     {
       "title": "Australia's housing crisis pushes would-be home owners overseas",
       "link": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726",
@@ -30,7 +41,7 @@
       "topics": [
         "housing"
       ],
-      "importance": 1.25
+      "importance": 1
     },
     {
       "title": "Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA",
@@ -42,6 +53,29 @@
         "adelaide"
       ],
       "importance": 1
+    },
+    {
+      "title": "Dow Jones opens higher as US inflation data clouds Santa Claus rally outlook",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmRQTVFEZngxOFJiNE1WRHFUYS1KODI0eGlsQkVnZzdBY2ROUGdVSThYaERralRFajJ2dFlpYnFaaEo3ekR2aEVhazhXbVl0c25uTFJvUl80UmRITFhsM2tmdnQtVlRDMllRNE9wQkVlZXFwbE9hLWIwSDVXTlYzdVdFTW41bUk2Si0ydURGd216TmpuYzM2VTRwWmZBWVRfbFhQYUhLQ090WmhxOWFocHNaWWFHUQ?oc=5",
+      "source": "Invezz",
+      "date": "2026-12-23T15:11:00.000Z",
+      "category": "economy",
+      "topics": [
+        "inflation"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnkzYjB3VUNWNEw2QWE4eElJbmdZVnZ0WUduWmZWWWtMUmtVeGxoazlnTHlmT21rZlN5dHMzUlJERmR4Q0U4WUY2WVpKSTdhS3VJS2hIOFprd25ZZE96ZkE5V01ERzcyRXo2NFVjelpWeTRDN0RITlZ0V05Hd1pMQ2YwQ0RRa2EzWjE4VW92X3VnakZ2cVNQUW45WnlTQkdvUGVRalB3ckFsa2xXVEZieA?oc=5",
+      "source": "Invezz",
+      "date": "2026-12-23T14:24:47.000Z",
+      "category": "rba",
+      "topics": [
+        "rates",
+        "inflation"
+      ],
+      "importance": 2
     },
     {
       "title": "Australian Dollar hits pause after a rally, US PCE Inflation takes centre stage",
@@ -66,15 +100,24 @@
       "importance": 2
     },
     {
-      "title": "Former RBA executive warns of more pain",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVjlmTDlGWXFhOEpQdERrUGhtd0VJeWh3N1pob3BJQWZTamd6M3FTTWxRZGhkcFJYVTNaQ29ncnJVVVByTXcyWVBLRlVyeFNCWFdCbXpVWThKX2lUSExwMlFfWVZ1TzFIT3hOQXVGazhaOGZ5WWswdmtkM2tlNWI3RnByR09peVJUQlFkMWk3UTlqV1dBb3hSMTB3UlZMcFNFOGEtXzE3T0hmc1RqSDdqTTdPVXdwZlZoRThYZ3BIMkprMEJVclJrbnRMYTVuWUFlUkdTcGdjWjUxR21vV19USTBId2hGQQ?oc=5",
-      "source": "The Nightly",
-      "date": "2026-12-23T03:42:31.000Z",
-      "category": "rba",
+      "title": "Australian dollar retreats ahead of crucial US inflation data",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWNvdUNIRkY4eTRuTFpfdHZQdjZSOUQtTlJma05qcDVlTkc2am43cGtyMHJNTThWSlpwVnBSNzVoRzNNbHREYklyQ2NONmxLeE9mb0xNb05BTlRqRlBHei1WLVRxR1IzNDB6ZWgzZWlTWU11UnpUVzJpSzBaYWtkbTNMSDlNdUpWNUp0cmxGT19yN1lTOV9jTG5qSHMyMzh4MHBhRUF3enZRdS1TVGlBOXF3?oc=5",
+      "source": "Economies.com",
+      "date": "2026-12-23T08:10:21.000Z",
+      "category": "economy",
       "topics": [
-        "rates"
+        "inflation"
       ],
       "importance": 2
+    },
+    {
+      "title": "Sad number of Aussies ‘cancelling’ Christmas",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOGN6Zk1aTWxMc2p5ZnN5b3M0bzhTbjhlLXVSVUVFWjZUcWtkSjNxcUNyY0JMc1I4UWtlYVZmbFQ1SFRENkVWZUQyejFRcHc3bzhJdkhiTnRWV05DdVJSMUNFQkVaVEdfT0JiaW9HRkVDQmZPekpWdkpoSmlWWTI4UXotTUpfUkZrbGhac3pZOGlYcXZlMkFmLWxtakRDeGdMbmF6WTlBaUI1UWRvME1fRG9xdENoenRhb0cwQV90VjBXMDlxaWRvSFhHWVpxdEU2NjBLT0N0WjFDY2tBU1p6T1JYZzY0cTRWR21vWVdUNzJLRGNEbHN5OEl3eERhMm5sbDZ0ZtIBigJBVV95cUxPOXZ2aVdsaDBtUDVLVXdGY3BWSGRsZmtvbmhUbjlSSmR3U2hRNllXeURIU0hGUnR4QUVKa2RIakdFblJOc19ydzhBb3RTRURUVkwxTnBhWnA0amF2bmpiSHk5eTVYQ2xxeGdMNXRwaURKOFA1R3FUZjJZQ3VfMWNhU196cXR3VHRLbUxWYTF3cWR1cjRaSkVocjJPMko0MllsYWY2UUtXd0xIRjhGcnVGdWhVVmhlTjNzSFdzbVJRUHg3eTdOcmFBaEM2bVJSVjllemlHR0tEdncxX2dBeTgyUWk5bUlOQUNFRGd5R0NMeUF4V2VyaWJwa2ZhODN1R0hBZ1o2dlZlX3FtUQ?oc=5",
+      "source": "News.com.au",
+      "date": "2026-12-23T07:36:05.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.5
     },
     {
       "title": "Australian Dollar holds steady above 0.6500 as traders await US PCE inflation release",
@@ -184,21 +227,21 @@
       "importance": 0.5
     },
     {
-      "title": "‘No painless way’: RBA’s grim 2027 warning",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUW5EVGpLMEpKeXN6R1UyRW9yVkFoSGlCYnlpODBuNUFKUW0tWk5KbWNicm83UVBLc29DQTlranNya1R4eS1SVTBVUWdTQXM5NkdkS0JmZFZleFBWQ1JBajFWcUdWZl80dW5NM3lSaFNOOVRIbGYwOVNiR1N4Z3d1V3g3ZFloX2E1N0FDczhJZWlwZkd5QVhWeG9aQlo3WmNITWNVWGs4dWZKSGNZOTF2NDhkOUhiYkFZc3FnU1dRLXRmY3NWUjVEeXctVW9mb0lQbDlza0RWajB0WUI5c0M0X2F6MGFTUkZUMEtwX0tQWmVmbUxuZmw2ZXJIRU50dUgtUUNVTUQ2VGZvZ9IBjwJBVV95cUxPZHVzZk9TaGkycHVsZEQ5aktsNUdGMWVOM1ZFQnVCZ3FZQzloeGlXb1hTM1hvWWZvbl9yeEdXR0VZOWw2bHJrSC1UZWljbnQ4aW9XcnNUaU5QLUJHMzV2UEZwVHN4SVFKWEVNWkpOa0pOQjI5SFExZHdVbzJUajJNcU9rSTlkdU5QbWJocDMxc0VYdEcyYzFaVFI2dWdkTlJRVUVJaFBBMTMxZ052YVU3aldWRXB0VzNoZG44dk5FWG5MeVYyYnVRbUFpa0cyTEt1VElDQmFiQWJjSm1odHJSYXNsamphY3g4bjU2Sm80bm9JVnlURG1zdGpyTUVQTEZneFpsR3JORzVzTlZMNms4?oc=5",
-      "source": "News.com.au",
-      "date": "2026-12-22T05:41:14.000Z",
-      "category": "rba",
+      "title": "Australian Dollar holds recent recovery against US Dollar in countdown to US inflation",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSExHd1V1UXVrYWU4RURDMDZvWFI2bHdZdWpkSmRCaXNMb0pTSzZ4UXlKUU9LQWNtUEstdmZ4eUdrUGlCUl9MZXN5T25laWlaaVozdE1XZm1HQllnZzB6akc4MHRiRjJRU1BGSlVNWWJxMExNVE01VU1ySUUybDdaU05Od01yNG1DLU1WTG1VYk80UXJuX1VTODdmVHAzVTVTdHV2ZHMzUjZtelBBalVkUG4yQmU4OGN1QjhmdmJOSDgtMU42OTZlSw?oc=5",
+      "source": "FXStreet",
+      "date": "2026-12-22T06:40:12.000Z",
+      "category": "economy",
       "topics": [
-        "rates"
+        "inflation"
       ],
       "importance": 2
     },
     {
-      "title": "RBA tips multiple rate cuts for 2027 as Australia bucks global trend",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFMzSXZPQmw2N3hxZ1U0VXdCdm4yTXQxb0hvSnFHY09LR0N6TnR5dFpjbG1GNnViT3FyZmNLWFZEQXl5WE5Hb1VEbWhHa25tQlJMUFpFeGllLXdLTFZaTGNhVmxpa1dzSERsdmZIWmdTVU9iV3Z6aHo2QUdfNlB4NHlXdkhIbUx3NzJjZnJ5XzNlekFOa2JJMzVmb0dXZTRJNzB4cmtxVQ?oc=5",
-      "source": "Real Estate",
-      "date": "2026-12-22T03:20:16.000Z",
+      "title": "‘No painless way’: RBA’s grim 2027 warning",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUW5EVGpLMEpKeXN6R1UyRW9yVkFoSGlCYnlpODBuNUFKUW0tWk5KbWNicm83UVBLc29DQTlranNya1R4eS1SVTBVUWdTQXM5NkdkS0JmZFZleFBWQ1JBajFWcUdWZl80dW5NM3lSaFNOOVRIbGYwOVNiR1N4Z3d1V3g3ZFloX2E1N0FDczhJZWlwZkd5QVhWeG9aQlo3WmNITWNVWGs4dWZKSGNZOTF2NDhkOUhiYkFZc3FnU1dRLXRmY3NWUjVEeXctVW9mb0lQbDlza0RWajB0WUI5c0M0X2F6MGFTUkZUMEtwX0tQWmVmbUxuZmw2ZXJIRU50dUgtUUNVTUQ2VGZvZ9IBjwJBVV95cUxPZHVzZk9TaGkycHVsZEQ5aktsNUdGMWVOM1ZFQnVCZ3FZQzloeGlXb1hTM1hvWWZvbl9yeEdXR0VZOWw2bHJrSC1UZWljbnQ4aW9XcnNUaU5QLUJHMzV2UEZwVHN4SVFKWEVNWkpOa0pOQjI5SFExZHdVbzJUajJNcU9rSTlkdU5QbWJocDMxc0VYdEcyYzFaVFI2dWdkTlJRVUVJaFBBMTMxZ052YVU3aldWRXB0VzNoZG44dk5FWG5MeVYyYnVRbUFpa0cyTEt1VElDQmFiQWJjSm1odHJSYXNsamphY3g4bjU2Sm80bm9JVnlURG1zdGpyTUVQTEZneFpsR3JORzVzTlZMNms4?oc=5",
+      "source": "News.com.au",
+      "date": "2026-12-22T05:41:14.000Z",
       "category": "rba",
       "topics": [
         "rates"
@@ -252,23 +295,13 @@
       "importance": 2.5
     },
     {
-      "title": "Why Albanese isn’t solely to blame for high public spending",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVlsQktzaC13YlhaT3drR01KZWJjWTg0NWhwd2RNdmdlTHJTbFBfTE9oSXVyX3JhdmVSMllRa0xJQkEzMGpWQ0tZbnpaMmQ0X25FR2tEUnluUkRJd1hWa01aWG1pemRIVVhjeWw2Rmh2TnA2NzBlOXNkZUpxRXlTTUdaMjZRcVljMVJ0VGd2allDVnkzWnJZN2h3Z0JuMG8xSTJ0a0N1Z1hNVmJkTzZnakx0NWJ2dGRuWUM0d2FRcVhNN2x0eXY3Zw?oc=5",
-      "source": "The Nightly",
-      "date": "2026-12-21T08:43:58.000Z",
-      "category": "economy",
-      "topics": [],
-      "importance": 0.5
-    },
-    {
-      "title": "RBA Interest Rate Forecast: Inflation Could Delay Cuts as Growth Slows",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTHFIZEVGMEo0TnNuRG4yMjh2aVRtREFKeUJ4RmVHT3BlVmlIVTd6R2xPUDVNMjFleGxwT2oyQjF6LUVGOENlODhpVV9FMW5Pa0JsM2RjVjZBcndNeWlIY2dNTXlzMnc0T1B2eEMzbkE2RENrQlhjOGtfZFhQT29XRmhDNEZmRHJZWko5WFNYNExUN3ptN2tVeFFtQWxDY3oyRUxSZDhXQktVYUNZdDJ3T01NRHdfUDZVMlZ5dw?oc=5",
-      "source": "FXEmpire",
-      "date": "2026-12-21T02:01:00.000Z",
+      "title": "Relief for mortgage holders as major banks predict multiple RBA rate cuts in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVVERnpoamFnelNMVHNuQ3ZEZnhjMnk2eUUybGd5MDRTUlBLYThabkdIWUtsdFljUklfU1pRSllwcDhFYnZWaDhYSVdKUWxDSjZLalVISnNpVmZJZ1hNbFBOYmVaNmRMNVhNXzMyOGVkcGtJdEw5bDVLOV9RSndJcllURWE3WkE3TDFub2hZN3g2b3lqa1VIc3JKbnRiOXo3OFRQQUxWaDNlNGE4azBKSWhxWXQ0VFpo?oc=5",
+      "source": "Real Estate",
+      "date": "2026-12-20T22:41:48.000Z",
       "category": "rba",
       "topics": [
-        "rates",
-        "inflation"
+        "rates"
       ],
       "importance": 2
     },
@@ -279,7 +312,7 @@
       "date": "2026-12-19T18:00:00.000Z",
       "category": "economy",
       "topics": [],
-      "importance": 0.5
+      "importance": 0.25
     },
     {
       "title": "Everything you need to know about the state of Australia’s property markets in 20 charts – December 2026",
@@ -335,6 +368,17 @@
       "importance": 0.25
     },
     {
+      "title": "Employment warning: RBA interest rate cuts closer as full-time job losses accelerate",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZjNhTjdaY2dWcHdZTmsyUzlFUkFoYVY1YkdXa3ByYU1OMkZHWi1wRTB1NndFZkE0TzBEWGNiRHQ5QktjWjFHN1Vua1lHRmJKN1ZkOWlWWkJERk4zdGNjWWs3RkdCRlNBZWMyanZVRnc5bVJVekNRWkV0bF9LM3ROMDlZRndtVFR5N3d3OUN5eDJOQjI1WWotVE5ISkJweDhfc2daMENLVDNHMmxvV3pUdnlQYmp2MkIzWVlj?oc=5",
+      "source": "Market Index",
+      "date": "2026-12-18T04:48:53.000Z",
+      "category": "rba",
+      "topics": [
+        "rates"
+      ],
+      "importance": 1.75
+    },
+    {
       "title": "A 0.05 per cent spending cut? You can’t be serious, Jim",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTBCd1NPN3Y0MmJCZlJhMGdVR1RVbzZLUHQxd01mWS0xUDBGdUttV2l5b043dDhqZkhPNXVIYkVFNUdIOUdxZU9lLU5zVUMyaFMxcDdCRFYwd0ZBbHVTZ2w5eGYteFVyTF9JWnRFOTByYVBZS3hGZmdXTGhpdkpVc0pWaHR5cF9lbjVMbEJJRlBGeFNLbWlVeDdOVzYyS24xNWRDQVhkQ3FVSHczaXJuZVJfVG5uaTlFNHh6UEdvUTRUejB6cXhpay0wSGdYRE9TNnlnV05n?oc=5",
       "source": "The Australian",
@@ -384,51 +428,6 @@
       "date": "2026-12-16T08:00:00.000Z",
       "category": "economy",
       "topics": [
-        "inflation"
-      ],
-      "importance": 1.75
-    },
-    {
-      "title": "MYEFO: Jim Chalmers’ budget update was a damp squib. That’s why it was good",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkk4RmxLNmVtVFVnd192eHpBbWVPT091TFRuZVFpaVFFUVFFU0xYSl90RFRJMndLYnQ2eU5BRldDdFBSdFF4MWNyZGR1WnV6WHdSNTI2MFRrTmkyZUI0Z0tKbm1pSURGOHA4bVc2ajM3YmZjaFRWX0NBX1gyRzNsVDRtMEFnWlVNQmxqQmR1aVlFd0JqVnBHaWhoakFDZzIyeXBvSllSaFd6dkFMZ3p6SVctZEV0NlYzUE9ab1ZyakFZdks3MFZhRDZJMA?oc=5",
-      "source": "SMH.com.au",
-      "date": "2026-12-16T08:00:00.000Z",
-      "category": "economy",
-      "topics": [
-        "budget"
-      ],
-      "importance": 1.75
-    },
-    {
-      "title": "Jim Chalmers on Australia’s Age of Uncertainty",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDVneW1KbXdCV2xna3ZlNURpM3lPOVRoZEstWERuNmlfaTQ4Q1ZPYjh2X0pob0k4WnNrSjdCTlJ6WjdTaDdjU1hyRnlJSDlwZEg5aENNblF5cGRNLUlCWTRrV2JtSXhXbVB4VjJVa1BaS3h1TEEwTzVzTFVrQmQ0Ym56Z1haaWJGUzFSMGticy1qczR0OE95YWExbjVQd3FFOV90cnBhX252S3N6MWlNRzlpeTU2b2hPOVdhZ0RWaWZ1YkhTRlMyYQ?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-16T08:00:00.000Z",
-      "category": "economy",
-      "topics": [
-        "budget"
-      ],
-      "importance": 1.75
-    },
-    {
-      "title": "Why housing is one of the safest forms of investment",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHBLcjZZSjhmeHBqVzZJWXJGaUdjUGR1Z1B5Vm8xUlpPeWhPanFwbzctQzRwUGt6cnlLYmo4dm1Sb2o1c1IzSVBVSmExQks3NTFSUUtlQ0VDTDRSbkxKT0lNTnUydmNNQVdmbzUtd1N5U0k1YjROVlJxQVhqbkxwN1JrTTNuQlBlZ0ZZ?oc=5",
-      "source": "Property Update",
-      "date": "2026-12-16T06:31:06.000Z",
-      "category": "property",
-      "topics": [
-        "housing"
-      ],
-      "importance": 0.75
-    },
-    {
-      "title": "The RBA's inflation strategy could undermine Australia's productivity",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORTZJZmxZN1hfcUNlMVBMZGNFTnlHMDZEbWxPS192a04tcDhWN3NUc0UwLW1vRlVwMklDTGVpV1A5UGFpR3YyOE1tem5kNi1FZTZ4dXZ5UlZrY2VpVUV0TGhJYnpqT0Q2azhCeEpyQ1c4MHRRenZDZ1FyTThtalpxdi01dUNLUW5pcU9iRFZNa0JwSmlBbU1ObjF4MHJrS0NZZUZMdnQ2d1VPQXM?oc=5",
-      "source": "thepoint.com.au",
-      "date": "2026-12-16T03:56:48.000Z",
-      "category": "rba",
-      "topics": [
-        "rates",
         "inflation"
       ],
       "importance": 1.75
