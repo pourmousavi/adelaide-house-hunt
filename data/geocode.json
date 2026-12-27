@@ -163,6 +163,10 @@
     "lat": -34.9221243,
     "lng": 138.5945533
   },
+  "1105 10 balfours way adelaide sa 5000": {
+    "lat": -34.9271573,
+    "lng": 138.5928691
+  },
   "111 devereux road beaumont": {
     "lat": -34.9492731,
     "lng": 138.6533738
@@ -215,6 +219,10 @@
     "lat": -34.9496444,
     "lng": 138.6487018
   },
+  "12 hewitt avenue st georges sa 5064": {
+    "lat": -34.9496444,
+    "lng": 138.6487018
+  },
   "12 sherwood terrace glen osmond": {
     "lat": -34.9555664,
     "lng": 138.6554508
@@ -242,6 +250,10 @@
   "12a adnunda place beaumont": {
     "lat": -34.9460693,
     "lng": 138.6561859
+  },
+  "12a jenkins avenue myrtle bank sa 5064": {
+    "lat": -34.9631435,
+    "lng": 138.6296451
   },
   "13 15 prosser avenue norwood sa 5067": {
     "lat": -34.9168691,
@@ -465,6 +477,10 @@
   "1b hewitt ave linden park": {
     "lat": -34.9477406,
     "lng": 138.6488417
+  },
+  "2 1 aveland avenue trinity gardens sa 5068": {
+    "lat": -34.9109474,
+    "lng": 138.6437853
   },
   "2 135 allinga avenue glenunga": {
     "lat": -34.9501214,
@@ -1183,6 +1199,9 @@
   "549 fullarton road netherby": {
     "lat": -34.9663443,
     "lng": 138.6266287
+  },
+  "55 delamere avenue springfield sa 5062": {
+    "miss": "2026-12-27T15:12:45.886Z"
   },
   "55 l estrange street glenside": {
     "lat": -34.9411418,
