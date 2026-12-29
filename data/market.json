@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28T18:47:23.903Z",
+  "generatedAt": "2026-12-29T03:28:22.689Z",
   "model": "gemini-flash-latest",
-  "headline": "Adelaide Eastern Suburbs Face Tight Supply and Rate Pressures Amid National Downturn",
-  "outlook": "Adelaide’s premium eastern suburbs—including Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont—present a complex picture as of late 2026. While broader headlines report national capital city home prices declining by 12% and real wages losing ground, several eastern suburbs have exhibited varied resilience. Through the first three quarters of 2026, median prices in Glenunga ($2,271,111) and Toorak Gardens ($2,920,000) reached multi-year highs on modest sales volumes, while Tusmore softened to $2,050,000 (down from $2,378,190 in 2025) and St Georges remained largely flat at $2,060,000. However, thin annual transaction counts across these pockets mean individual sale composition can sway medians significantly. With the RBA cash rate sitting at 4.85% following successive hikes throughout 2026, prevailing mortgage rates at 6.5%, and headline inflation still elevated at 3.9%, household borrowing capacity faces sustained headwinds that create genuine uncertainty for future price trajectory.",
-  "timing": "For a family purchasing a long-term home in these tightly held catchments, attempting to pinpoint the absolute market floor carries high uncertainty. Macroeconomic forecasts project the cash rate could edge higher to 5.00% by mid-2027 before easing toward 4.85% late in the year, though wide forecast intervals (3.68% to 5.75% by late 2027) underscore persistent volatility. With current market indicators showing modest total active listings (141) and an average of 36 days on market, high-quality family homes remain limited. Rather than waiting for potential rate cuts or risking being priced out if localized demand holds, buyers should prioritize long-term family utility and borrow well within their means, strictly stress-testing budgets against potential mortgage rate rises above today's 6.5% level.",
+  "headline": "Adelaide Eastern Suburbs Show Resilience Amid High Interest Rates and Macroeconomic Headwinds",
+  "outlook": "Through late 2026, Adelaide's premier eastern suburbs have continued to post resilient median prices, with areas such as Toorak Gardens ($2,920,000), Glenunga ($2,271,111), and Linden Park ($1,950,000) showing strong nominal sales figures despite broader national headlines reporting a 12% fall across capital city house prices. However, macroeconomic conditions present substantial headwinds: the RBA cash rate has risen from 3.60% in January to 4.85% in December 2026, standard mortgage rates are at 6.5%, and forecast models show cash rates potentially peaking around 5.00% in mid-2027 (with upper-bound forecast ranges reaching 5.72%). Furthermore, transaction volumes in these tightly held suburbs remain relatively thin—such as just 8 recorded sales in Tusmore and 12 in Toorak Gardens across three quarters of 2026—meaning medians can be volatile and future localized price trajectory remains highly uncertain, particularly as headlines warn of a slowing wider economy in 2027.",
+  "timing": "For a family purchasing an established long-term home, decision-making should be driven by lifestyle horizon and rigorous borrowing capacity rather than trying to time cyclical price movements. Active market conditions currently show measured demand, with a median of 36 days on market, 4 scheduled auctions, and 9 price reductions across 141 active listings. With mortgage rates at 6.5% and persistent inflation (CPI at 3.9%), prospective buyers should ensure their household budget is stress-tested against the potential for additional cash rate increases in early-to-mid 2027. If an appropriate property in a preferred school catchment or neighbourhood comes to market within your conservative borrowing limits, purchasing now avoids the risk of thin turnover leaving you without suitable options, but patience is warranted if properties appear stretched beyond clear valuation metrics.",
   "risks": [
-    "Further monetary tightening, with cash rate forecasts projecting potential peaks of 5.00% in mid-2027 and upside model scenarios reaching up to 5.72%.",
-    "Spillover from the broader 12% national capital city price correction eroding buyer sentiment and high-end demand in Adelaide.",
-    "Household budget strain caused by 3.9% CPI inflation running ahead of wages alongside a 4.8% unemployment rate.",
-    "Thin transaction volumes across premium eastern suburbs leading to unpredictable pricing swings and appraisal volatility."
+    "Potential for further cash rate increases in 2027 (forecast upper bounds reach 5.72%), increasing borrowing costs above the current 6.5% mortgage rate.",
+    "Broader economic slowdown and recession warnings that could weaken overall buyer confidence and capacity.",
+    "Spillover effects from the wider national market, where capital city prices have already fallen 12%.",
+    "Thin transaction volumes across Beaumont, Tusmore, and Linden Park, which can lead to unpredictable pricing outcomes and market illiquidity."
   ],
   "watch": [
-    "RBA cash rate decisions and the trajectory of average mortgage rates currently sitting at 6.5%.",
-    "Changes in local inventory levels beyond the current 141 active listings and movements in median days on market (currently 36 days).",
-    "Trends in vendor discounting and whether the number of listings with price cuts (currently 9) rises.",
-    "Quarterly sales volume and median stability in target school zones like Linden Park and Glenunga."
+    "RBA cash rate announcements throughout the first half of 2027 against the 4.85%–5.00% forecast range.",
+    "Local listing metrics, specifically changes in the median 36 days on market and the proportion of listings with price cuts (currently 9 of 141).",
+    "Quarterly CPI updates to see if annual inflation moderates toward the projected 3.36% target.",
+    "National and local unemployment rates, currently sitting at 4.8%, for signs of broader labor market cooling."
   ],
   "disclaimer": "Not financial advice."
 }
