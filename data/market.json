@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T01:29:49.265Z",
+  "generatedAt": "2026-12-31T16:09:34.053Z",
   "model": "gemini-flash-latest",
-  "headline": "Elevated Eastern Suburbs Prices Meet Tightening Monetary Conditions and Macro Headwinds",
-  "outlook": "Purchasing a family home across Adelaide’s premium eastern suburbs—including Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont—presents a complex landscape defined by tight transaction volumes and elevated price points. Current 2026 suburb medians range from approximately $1.89 million in Beaumont up to $2.92 million in Toorak Gardens, though smaller annual sales volumes (e.g., 8 sales in Tusmore and 12 in Toorak Gardens) create noticeable statistical volatility. Concurrently, the macroeconomic backdrop is restrictive: the RBA cash rate sits at 4.85% following successive hikes throughout 2026, pushing mortgage rates to roughly 6.50%. With inflation still elevated at 3.9% and simple cash rate projections showing potential peaks near 5.00% (with an upper forecast bound of 5.72% in 2027), family borrowing power faces severe constraints. Wider economic headlines point to recession concerns and affordability squeezes, meaning high-tier eastern suburb values face substantial macroeconomic friction and uncertain future direction.",
-  "timing": "For a family purchasing an owner-occupier home, decisions should be anchored to borrowing capacity and lifestyle requirements rather than trying to time market swings. With regional days on market sitting at 38 days and only modest discounting observed (9 price cuts among 141 active listings), quality stock remains competitive, yet buyers face maximum debt servicing strain. A prudent strategy is to enter only when a home genuinely satisfies long-term family needs and can be stress-tested against interest rates well above current 6.50% levels. If your household budget has limited headroom, patience may allow time for interest rate trajectories to clarify as the RBA navigates sticky inflation and sluggish economic growth through 2027.",
+  "headline": "Eastern Adelaide family markets hold high valuations, but 6.5% mortgage rates and macro uncertainty present clear headwinds",
+  "outlook": "Median price data for premium eastern suburbs—including Linden Park ($1.95M), Glenunga ($2.27M), Toorak Gardens ($2.92M), St Georges ($2.06M), and Beaumont ($1.89M) in 2026—reflects strong multi-year capital levels, though volume remains thin (e.g., 8 sales in Tusmore and 12 in Toorak Gardens across three recorded quarters). Market conditions now intersect with restrictive monetary policy: the cash rate sits at 4.85% following successive increases across 2026, mortgage rates average 6.5%, and unemployment stands at 4.8%. Current listings indicate an active pool of 141 properties with a median asking price of $1.36M and 39 median days on market, alongside modest discounting (9 price reductions). Macro forecasts show substantial uncertainty, projecting the cash rate could peak near 5.00% in mid-2027 within a wide range (4.27% to 5.72%), while economic headlines warn of slowing momentum and recession risks. Consequently, it is unclear whether premium eastern suburb values will consolidate, face downward pressure, or continue their resilience.",
+  "timing": "For a family purchasing a long-term primary residence, the decision to buy should depend on household financial headroom rather than expectations of short-term price direction. With mortgage rates at 6.5% and cash rate forecast models allowing for further tightening toward mid-2027 before potential plateauing in 2028, financing costs are likely to remain restrictive. Given the low turnover in tightly held pockets like Tusmore, Linden Park, and Toorak Gardens, waiting for a hypothetical price correction risks missing scarce, appropriately configured homes. However, committing in the immediate term requires stress-testing serviceability against cash rate scenarios above 5.00% and being prepared for potential paper-valuation swings if wider economic headwinds dampen buyer demand.",
   "risks": [
-    "Further interest rate hikes, with forecast models indicating a potential peak cash rate range up to 5.72% in 2027.",
-    "Macroeconomic slowdown and elevated domestic recession risks dampening broader buyer demand.",
-    "Subdued purchasing power as 6.50% mortgage rates limit borrowing capacity on multi-million dollar homes.",
-    "Low sales volume in tightly held suburbs like Tusmore and St Georges leading to price volatility and unpredictable auction outcomes."
+    "Further interest rate pressure, with baseline forecasts anticipating a 5.00% cash rate by mid-2027 and upper model bounds reaching up to 5.72%.",
+    "Persistent mortgage borrowing costs at or above 6.5%, limiting purchasing power as headline inflation remains elevated at 3.9%.",
+    "Broader economic deceleration, highlighted by headlines citing rising recession risks and weak equity performance.",
+    "Low transaction volume across target suburbs (e.g., 8 sales in Tusmore in 2026), creating high volatility and unreliability in localized pricing benchmarks."
   ],
   "watch": [
-    "Quarterly CPI updates to see if inflation tracks down toward the 3.36% forecast target.",
-    "RBA cash rate announcements throughout 2027 against the 4.85% baseline.",
-    "Shifts in local inventory (currently 141 active listings) and changes in median days on market (currently 38 days).",
-    "Trends in vendor discounting and whether price reductions increase from current modest levels."
+    "RBA cash rate decisions and updates to the official tightening path beyond the current 4.85% setting.",
+    "Changes in local inventory dynamics, specifically shifts in median days on market (currently 39) and the frequency of listing price reductions (currently 9).",
+    "CPI trajectory over upcoming quarters to confirm whether inflation decelerates toward the projected 3.36% by late 2027.",
+    "Unemployment figures moving from the current 4.8% level, which may signal wider labor market strain."
   ],
   "disclaimer": "Not financial advice."
 }
