@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2027-01-01T01:47:23.849Z",
+  "generatedAt": "2027-01-01T16:29:18.753Z",
   "model": "gemini-flash-latest",
-  "headline": "Adelaide Eastern Suburbs Market Stays Resilient Amid Elevated Rates and Sticky Inflation",
-  "outlook": "Prospective buyers in Adelaide's premium eastern suburbs—including Linden Park, Glenunga, Tusmore, Toorak Gardens, St Georges, and Beaumont—face an intricate landscape shaped by higher debt costs and persistent local demand. The Reserve Bank of Australia cash rate closed 2026 at 4.85% following steady increases, pushing prevailing mortgage rates to roughly 6.50% alongside annual inflation at 3.90%. Despite broader economic headwinds and a cooling national equity market, 2026 median prices across several target suburbs reached high marks, including $2,920,000 in Toorak Gardens and $2,271,111 in Glenunga, while others like Tusmore ($2,050,000) and St Georges ($2,060,000) showed more moderate or fluctuating trajectories on reduced transaction volumes. Current listing metrics reflect steady turnover, with median days on market at 39 days and minimal price discounting across active stock, yet macroeconomic forecasts project significant policy uncertainty, with the cash rate potentially testing 5.00% by mid-2027.",
-  "timing": "For a family purchasing a long-term home, timing should be dictated by household borrowing stability rather than trying to anticipate price peaks or troughs. With baseline forecasts indicating the cash rate may hold around 4.85% to 5.00% across 2027—and upper scenario bands extending above 5.70%—borrowing buffers must be stress-tested well beyond today's 6.50% mortgage rate. While established eastern pockets offer scarce turnover and lasting amenity, thin sales volumes (such as only 8 sales in Tusmore and 12 in Toorak Gardens over three recorded quarters in 2026) mean individual sale results can fluctuate widely. Proceeding makes sense when the right family home emerges and finances can comfortably absorb further interest rate shifts or prolonged inflation, while avoiding bidding aggressively under the assumption of imminent rate relief.",
+  "headline": "Adelaide Eastern Suburbs Market View: Elevated Rates and Low Turnover Demand Caution for Family Buyers",
+  "outlook": "The Adelaide eastern suburbs family housing market—spanning Beaumont, Glenunga, Linden Park, St Georges, Toorak Gardens, and Tusmore—faces a conflicting environment of high borrowing costs and constrained supply. The Reserve Bank cash rate sits at 4.85% with prevailing mortgage rates around 6.5%, while economic commentary highlights faltering growth and recession concerns alongside persistent inflation (CPI at 3.9%). Across 2026, recorded median prices showed varied movement—such as Glenunga ($2,271,111) and Toorak Gardens ($2,920,000) posting higher medians, while Tusmore pulled back to $2,050,000 and St Georges remained relatively flat at $2,060,000. However, these figures are derived from small transaction samples (often fewer than 15 to 25 annual sales per suburb), creating high statistical uncertainty. Current listings indicate moderate liquidity with 141 active listings, 40 median days on market, and 9 price cuts, meaning future price trajectories in these tightly held pockets remain genuinely uncertain under ongoing macroeconomic strain.",
+  "timing": "For a family seeking a long-term home, purchasing decisions should be driven strictly by borrowing serviceability and specific property suitability rather than trying to time market cycles. With RBA cash rate projections indicating a potential bump to 5.00% by mid-2027 and a model high band reaching 5.72%, buyers should stress-test their mortgage capacity well above current 6.5% lending rates. If a well-located home in preferred school zones (such as Linden Park or Glenunga) appears within comfortable borrowing margins, proceeding is defensible for family stability; however, stretching to top-of-budget limits ahead of unresolved interest rate moves and growing domestic economic slowdown risks would be imprudent.",
   "risks": [
-    "Potential for further monetary tightening, with cash rate forecasts projecting an interim rise to 5.00% in mid-2027 and high-range models reaching up to 5.72%.",
-    "Persistent inflationary pressures (CPI at 3.90%) coupled with rising unemployment (4.80%) testing broader economic stability and household budgets.",
-    "Significant carrying costs on high-value prestige properties under prevailing 6.50% mortgage rates.",
-    "Low transaction volumes across select suburbs (such as 8 sales in Tusmore in 2026) increasing volatility and valuation uncertainty."
+    "Monetary policy risk: Forecast models show cash rates could peak near 5.00% in mid-2027 with upper bands reaching 5.72%, which would place further upward pressure on 6.5% mortgage rates.",
+    "Economic downturn risk: Multiple current economic reports warn of emerging recession risks and stagnant growth, which could dampen broader employment stability and buyer demand.",
+    "Low-liquidity data distortion: Thin transaction volumes across Beaumont, Tusmore, and St Georges (8 to 28 sales in 2026) mean median price movements may reflect idiosyncratic property mixes rather than genuine market-wide direction.",
+    "Persistent inflation: Year-ended CPI remains elevated at 3.9%, continuing to squeeze household budgets and borrowing capacities."
   ],
   "watch": [
-    "RBA cash rate decisions across early to mid-2027 against the 4.85%–5.00% trajectory.",
-    "Quarterly CPI releases to verify whether inflation tracks down toward the 3.36% four-quarter forecast.",
-    "Local inventory dynamics, particularly changes in median days on market (currently 39) and the volume of listings requiring price reductions.",
-    "Unemployment rate trends beyond the current 4.80% level as higher interest rates bite into the wider economy."
+    "RBA rate determinations in the first half of 2027 to see if the cash rate holds at 4.85% or climbs toward the 5.00% projection.",
+    "Shifts in local inventory and days on market (currently 40 days) across the 5064, 5065, and 5066 postcodes.",
+    "The proportion of listings undergoing price reductions (presently 9 out of 141 active listings).",
+    "Quarterly CPI updates (forecast to moderate toward 3.36% by late 2027) and national unemployment data (currently 4.8%)."
   ],
   "disclaimer": "Not financial advice."
 }
