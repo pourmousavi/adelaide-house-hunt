@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:49:00.747Z",
+  "generatedAt": "2027-01-02T15:13:45.002Z",
   "items": [
     {
       "title": "Australia buckles, worst numbers in years",
@@ -23,7 +23,16 @@
       "title": "How to deal with dependency in 2027’s low to no growth economy",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQjdwVVdBU1RPU0NkY3E1QUZsQ1JLVzNKRUFpWWMwZEp0VHJCV04takFrcnd3b05mMTZtVm5IMnZLOFZaUzhwa0lqTXQ3Slo0YXZtYVNBekNzTm1DRFhLcmhRYVZxbTVDbEV3U3ZXN1M1Zm9WdlFyc0xkZ2ZrR2VhaFA4aVFCdW5ubW5hRFl5R2FsZjFBSXd5dE9NNmZ3SzJQQ3RkUm04QV95eTk2OUZ6N3o1T0ZOdXh2VENyWHlOWVFueDA3d0d2WFdNLWhMZlFKZGt6SXVJT2VraFJmbU5PYzg5UjFkajg4Rm12SnNzVEdYMjFEcXp5dVJyQ093X3JSWS1rdlpSZzA?oc=5",
       "source": "The Australian",
-      "date": "2027-01-01T13:14:52.000Z",
+      "date": "2027-01-01T13:00:00.000Z",
+      "category": "economy",
+      "topics": [],
+      "importance": 0.75
+    },
+    {
+      "title": "Australia's Economy Stumbles as Recession Fears Intensify",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzBDZDh1cEExeExwcjdqYVQwa3J0YjI3R1A4bTB2RnI3cHpYTGtmVU5qRkVPdVpNTFhmc2VlMC1ESnhiZXV5ZEZSSU5hUkhYVzRVLTM1U3ZKSXR5YWpxOGFWbk54QnhvWnZ5VGQ2RHl3eXBEV0preEdhUEJ1MDV6ZERUeE1kT3VSV3BuWFpQbi0tSS1TYnVsc0NrRUN6OXU1VEJfVW1oZ0hDWmJBdUlSQ0hkMGV6a0JxMHAzVg?oc=5",
+      "source": "TradingView",
+      "date": "2027-01-01T07:57:00.000Z",
       "category": "economy",
       "topics": [],
       "importance": 0.75
@@ -32,7 +41,7 @@
       "title": "Australia’s national economic illusion has been shattered",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNGdIeFZvMWFsNFN1R0VNMGVpSlVmQ1dGVnFPR2t3Z0VsWGgxUnNVcDBreVhPTEFYTlFiUUVuVEYtUEE4b1dZWkI2SUJBdHBjZ1YwWmMtNE5QVlV3VkFGMGU4TzVpX0lkYW84aHF4bDQ1R25xdFhfbkprT0VSRTVGWU1lWDk5QTlZS05CTFJkdDhoX0kxa09pUHpUamt6VWpEYlkyWlhSdW5mbW14bFhIWVd0MDRwWXBNb3k2MEF0Nlg2VGhqMkJ5QkdyZ0RLN1NHN3NNUTZZdVQ5ZHJnUUJCR0NoUUR2SkIxejlfcVJtSThrWS1vd3Z6ZU0xNA?oc=5",
       "source": "The Australian",
-      "date": "2027-01-01T05:30:07.000Z",
+      "date": "2027-01-01T05:26:00.000Z",
       "category": "economy",
       "topics": [],
       "importance": 0.75
@@ -69,15 +78,6 @@
       "importance": 2.25
     },
     {
-      "title": "10 things that could become more expensive in 2027",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ucEt5VE1OcVh6RUF5ZVVRM3FOZDNDOVAwT1kzVUZxaTZ6RHFuZFcyOUxWQTFaY3RvWnlGZ1RvcURubENzTkZhUFFjVTNLQ0syVmt6dGxFaVdkWGhEYzRWZElzVmEwZThrWk9RRXc4Q2xaSVhHQXlWbFI0eTgydw?oc=5",
-      "source": "Ticker News",
-      "date": "2026-12-31T22:55:26.000Z",
-      "category": "economy",
-      "topics": [],
-      "importance": 0.75
-    },
-    {
       "title": "Why the RBA desperately needs the government’s help to bring down interest rates in 2027",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2NwVkNoQTYyNDJkUGZLVXh6SDM0SVpKU0V6MUpjd3cxLUx3NkFiMjJCcndDV1RaT3dzMDI4UEpZMm9HN2k4NTBrMFkyNXk4X3N5VVBwdkpOYzFLZEFCLVREU25hOFlicXBjaVVOUXR2VlRIT1JkdXVXWTV1RDU5STM3a1VJMkJWbElYTXU1bDRLbzdEQzdKbW1SNUFrY3BKckFWcENEaGxqa2N0TEN3?oc=5",
       "source": "Ticker News",
@@ -100,6 +100,18 @@
       "importance": 2.25
     },
     {
+      "title": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY2FEbFBoSk45RGUwMEJFNWFVekx3eTd6d1VWanFoX3F4ZENraG4wLWNVQllEekRMNi0wMDZTU2RNdnp4bV9VbEMxeEFzZmstMllFcHJZaS13cHU1eDBBZU9lWS1QcmFnV0xaaEZsWTltOGY5LVpUam9pcnpzNC1sMlIzN1BUSEVmRm5RS2FnLWFmT3h5b3JLZnFvaVBkajh3Mnd2akRfdHhCMjIwd3NNWEx3?oc=5",
+      "source": "Invezz",
+      "date": "2026-12-31T21:13:27.000Z",
+      "category": "rba",
+      "topics": [
+        "rates",
+        "inflation"
+      ],
+      "importance": 2.25
+    },
+    {
       "title": "Why global shocks and stubborn inflation mean 2027 tests Australia",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT083eFB5aWJ0SWlXd0d4TDJPOUJFWm94Zm5VOTJJcnpvMEc2a3Q5M0NHejE2ZzdSbmlocXl0WXk3X3pMVC1sUm83T3ZNT1N1M1VBVmN0cEV5WU9hUG9uajdmVmE4b2dyWW1VODhjT0duWF9mRko3clB1T0lEY2s2c2JpNXRoT3l0TG9YS0hWei1IMDJIRUZJdFNtU3pab2FqSWU2Y1Jpdnc?oc=5",
       "source": "The Canberra Times",
@@ -114,24 +126,12 @@
       "title": "It’s the inflation fight, not recession, we should fear most",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVk1qamhxeUJuc2wta3FZTlRWVjBjSmZRTzUzbmhPeUY2YXlrRVhhSWNBYjZmNEtacmk1Ulo5SVZzVEZPaHdmVWxPYVJNSXVXZlRGa2E2bFI4UjRVTG9lS2JtMWZzX3h6Rk55R3VtMVZBVG83Q3J3eTRMUUI1MkNaYjNUcmZ4U25vMlFWWENKWlJaTXllRG5TX0pYSG9INGk1bXQ3cmZkWGxzNGdhUGI5REZaWWM4aU9Rb1FrNXNMc0VoaUlsQm9nWm95N0xPdnBsTGxpVVZnRHNrQk5leXc?oc=5",
       "source": "The Australian",
-      "date": "2026-12-31T18:02:55.000Z",
+      "date": "2026-12-31T18:00:00.000Z",
       "category": "economy",
       "topics": [
         "inflation"
       ],
       "importance": 2.25
-    },
-    {
-      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-31T00:20:00.000Z",
-      "category": "rba",
-      "topics": [
-        "rates",
-        "inflation"
-      ],
-      "importance": 2
     },
     {
       "title": "Here’s what falling oil prices mean for interest rates",
@@ -186,6 +186,17 @@
       "importance": 2.5
     },
     {
+      "title": "Australian Dollar recovery stalls as doubts over further RBA rate hikes linger",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVElBbkJFV3Q2Q0ROdW1CRGxFQ0VZcXg1MUE2Ri00RFBvSmJDa1RpU0NaTmRJVFVTS0V0NXhzYWo3OVhtS3NvRkVOX3h4cnJCQWhuemVuVkNYR251T1pYNkgxZXpGcXVYV1FsMl8yRHVQRkEzQmUwQl92Yk1sUlZWOFRaM3VQMzdESGJyZ1FxS1VLNWZOOHFLZ1ltWHFYaUtxMWJIWmJQbVJ5YVBuMmhKUXBsOUtuRDV6WnRaM3NB?oc=5",
+      "source": "FXStreet",
+      "date": "2026-12-30T16:08:56.000Z",
+      "category": "rba",
+      "topics": [
+        "rates"
+      ],
+      "importance": 2
+    },
+    {
       "title": "The Latest Australian Housing Market Stats",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RR3hSbTFrOXlKU1RsejdydFduNTJTdGpfOFZNSjdGWi1Kd29NUTRaRm1oamdaczNCX2FHX2dEM2dxWUN6NU5WbTZqUXBudkktV1lHOVkzRGxFMjJOYWNOM2M1Tnc5N01mRGctWFpEQ2NCTmhTc0hCUHZucnVPYnc?oc=5",
       "source": "Property Update",
@@ -228,17 +239,6 @@
       "importance": 2
     },
     {
-      "title": "The real estate year in review: how property defied rising rates in 2026",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3lpV0NzUk1KeGpDMFJkUTdJV09kZzFhSmVCWVdwSl9uN01QTVJiUEp3UUFhV1RRN2NRYllTRlAyZFdEQ3NEeVpnclhpNXNEZnY0ZWhVSkZISmZHZ21yM254VEtuOTVkSDBobW5Ham9DNnVNbUJvLTZ5aklOQ2FaXzV5SllDZw?oc=5",
-      "source": "Mail & Guardian",
-      "date": "2026-12-28T03:00:00.000Z",
-      "category": "property",
-      "topics": [
-        "housing"
-      ],
-      "importance": 1
-    },
-    {
       "title": "Australian capital city house prices fall 12%",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTBGdGF1NE55WEhoV2x6ZFpQcWhMMERjUlgwd1l4NVo0Ulo5SWJKMV9UT0o0OHkzMUhkYnlwSVZxZWpXWnN0cHRtUEt6Q0x3dUJMSGtzTlRaR0Rha3Y4VXJkd1VkT0JmZEtNMlVhMWdQRnQ5aHduR08zREExb1VQN3REOUNEUmk3RkNob3huMA?oc=5",
       "source": "MacroBusiness",
@@ -272,13 +272,16 @@
       "importance": 2
     },
     {
-      "title": "Financial Review quiz: Can you beat our experts’ 21 predictions for 2027?",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc1JvazVxaGJpYzRHcXprckc1MHBjbmptVlljX0F3S0xKbU9sN1FpMlg0SVg4UnJmdm1QcjBZSTZMcXZmSUxNOHRjT2hTU2dqTXAtcGhzSWJYSE0wbDVvbVFyYVVldDBRb19xMkJqUmEwNFM2UFUxZUZUOWFCX3FCd1o5MXE1a2U3QTcxSG5zTF9XUlZURmxmeVFiZ1lPamJtZzNyU2FpM25tRnVETzdoNXdMUFhqVmliRHc?oc=5",
-      "source": "AFR",
-      "date": "2026-12-27T18:00:00.000Z",
-      "category": "economy",
-      "topics": [],
-      "importance": 0.5
+      "title": "Adelaide House Prices in 2027: The Median, Six Monthly Falls and a Still-Positive Year",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXhfN1V1TXlaTm12NFViU3Z1czR4b1YydFRfYWcxVERENzR1eGxwVUNOOXVDSHVzd2pVSzVyZEtldi1VUDVMd2VyNHVvbjRBYzBDUGZzeXNvQlUyTnRRZTNxYWY2amE0THJicVZlZ1FjNm5KdGdQTHo3U2tyRE9odVNyV080Uk0yTi1IT0tCbDFMVzdDcUgxZUhhUUR2R0tnZl9mWE9wSEVRcC0tOEdTWjYyM0FVNkZRY3FRRXZwUVU?oc=5",
+      "source": "stupidDOPE",
+      "date": "2026-12-25T05:59:50.000Z",
+      "category": "adelaide",
+      "topics": [
+        "housing",
+        "adelaide"
+      ],
+      "importance": 1.25
     },
     {
       "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
